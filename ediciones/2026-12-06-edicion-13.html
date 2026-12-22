@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-12-06-edicion-13.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-12-06-edicion-13.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 13,
+  "fecha": "Domingo 6 de diciembre de 2026",
+  "proxima": "Domingo 13 de diciembre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "Cuando una tecnología hace daño, ¿a quién le pedimos cuentas: a quien la fabrica, a quien la distribuye o a quien la usa?",
+  "preguntaBajada": "Desde el 2 de diciembre, la Unión Europea prohíbe los sistemas de IA que fabrican desnudos falsos de personas reales y material de abuso sexual infantil, y reparte la responsabilidad entre proveedores, usuarios y tiendas de aplicaciones. Esa misma semana, un tribunal de quiebras de Delaware se preparaba para decidir si las conversaciones privadas de millones de usuarios de Character.AI pasan a un nuevo dueño, y la jefa del servicio de inteligencia exterior británico pidió que los laboratorios abran sus modelos a pruebas externas. Son tres hechos distintos, en tres jurisdicciones, y esta edición no sostiene que respondan a una misma causa. Los reúne una pregunta de ética pública: en una cadena larga entre quien diseña, quien vende y quien usa, dónde se coloca el deber de prevenir el daño.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "La UE ya prohíbe las aplicaciones de «desnudos» con IA",
+      "texto": "Desde el 2 de diciembre rige la prohibición del Reglamento de IA a los sistemas que generan imágenes íntimas no consentidas o material de abuso sexual infantil; las multas llegan a 35 millones de euros o al 7 % de la facturación mundial, según la Comisión Europea."
+    },
+    {
+      "titulo": "España: el PP y Vox suman mayoría absoluta",
+      "texto": "Con el 99,9 % escrutado, el bloque del PP (con UPN en Navarra) y Vox reúne 186 de 350 escaños; Vox anuncia que votará la investidura de Feijóo aunque el programa siga abierto."
+    },
+    {
+      "titulo": "Ébola: 12.550 casos confirmados y 6.209 muertes",
+      "texto": "Según la OMS, al 2 de diciembre; Kenia y Nigeria registran casos importados sin transmisión comunitaria y una segunda candidata a vacuna entró en el ensayo Tumaini."
+    },
+    {
+      "titulo": "Estados Unidos perdió 6.000 empleos en noviembre",
+      "texto": "La tasa de desempleo bajó a 4,0 % y los meses de septiembre y octubre se revisaron a la baja en 78.000 puestos, según la Oficina de Estadísticas Laborales."
+    }
+  ],
+  "portada": {
+    "seccion": "Ética de la inteligencia artificial",
+    "titulo": "La UE prohíbe las herramientas de IA que fabrican desnudos falsos y reparte la responsabilidad entre quien las hace, quien las ofrece y quien las usa",
+    "sumario": "Fuentes primarias: comunicado de la Comisión Europea (2 de diciembre) y aviso del Ministerio de Gobernanza Digital de Grecia sobre lo que entra en vigor. Para el calendario del Ómnibus Digital usamos además un análisis jurídico (Gibson Dunn). No leímos el texto del Reglamento (UE) 2026/1744 en el Diario Oficial.",
+    "cuerpo": [
+      "Desde el 2 de diciembre de 2026, el Reglamento europeo de inteligencia artificial prohíbe poner en el mercado, poner en servicio o usar sistemas de IA que generen o manipulen imágenes, videos o audios realistas que muestren las partes íntimas de una persona identificable sin su consentimiento, o que la representen en actividades sexualmente explícitas. La prohibición alcanza también a los sistemas que generan material de abuso sexual infantil. Es la primera prohibición que se añade a la lista original del artículo 5, y llega por la reforma conocida como Ómnibus Digital sobre IA, el Reglamento (UE) 2026/1744.",
+      "Lo novedoso es dónde coloca la responsabilidad. Según el aviso del gobierno griego y el análisis de Gibson Dunn, la prohibición no se limita a las aplicaciones creadas para «desnudar»: también alcanza a los sistemas en los que ese resultado es razonablemente previsible y que carecen de salvaguardas técnicas «razonables, proporcionadas y eficaces». En la práctica, cualquier proveedor de generación de imágenes o video tiene que demostrar que intentó impedir el mal uso. La Comisión añade que la prohibición se aplica también a quien usa estas aplicaciones con ese fin.",
+      "La Comisión envió el mismo día solicitudes de información, al amparo de la Ley de Servicios Digitales, a Google Play, la App Store de Apple, el buscador de Google y Meta, para saber cómo evalúan el riesgo de favorecer la violencia de género y cómo impiden que los usuarios, incluidos los menores, descarguen estas aplicaciones. Las multas pueden llegar a 35 millones de euros o al 7 % de la facturación anual mundial. Las personas afectadas pueden reclamar ante las autoridades nacionales o acudir directamente a los tribunales. El borrador de directrices sobre cómo aplicar la prohibición está abierto a comentarios hasta el 8 de enero de 2027.",
+      "«Los desnudos falsos no consentidos son una forma de violencia de género que afecta sobre todo a mujeres y niñas», dijo la vicepresidenta ejecutiva Henna Virkkunen. El mismo 2 de diciembre terminó el periodo de gracia para el marcado: los sistemas que generan audio, imagen, video o texto y que ya estaban en el mercado antes del 2 de agosto deben marcar sus productos de forma legible por máquina, una señal que los programas detectan aunque las personas no la vean.",
+      "Hay que leer la noticia junto con su contexto. El mismo Ómnibus que añadió esta prohibición aplazó las obligaciones para los sistemas de alto riesgo: los usados en contratación, crédito o educación pasan al 2 de diciembre de 2027, y los integrados en productos regulados, como los dispositivos médicos, al 2 de agosto de 2028, según Gibson Dunn. Qué no sabemos: cuántas aplicaciones de este tipo operan hoy en la UE, cuántas víctimas hay, ni cómo se comprobará que una salvaguarda es «eficaz»; las fuentes leídas no traen cifras. Que exista la prohibición no garantiza que se cumpla: dependerá de autoridades nacionales que, en varios países, todavía se están organizando."
+    ],
+    "fuentes": [
+      {
+        "nombre": "Comisión Europea · La prohibición de las aplicaciones de «desnudos» con IA empieza a aplicarse (2 dic 2026)",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      },
+      {
+        "nombre": "Comisión Europea · Nota de noticias (2 dic 2026)",
+        "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en"
+      },
+      {
+        "nombre": "Gobierno de Grecia, ai.gov.gr · Nuevas prohibiciones y marcado obligatorio desde el 2 de diciembre",
+        "url": "https://ai.gov.gr/en/announcements/eu-ai-act-new-prohibitions-and-mandatory-marking-of-ai-generated-content-for-all-systems-apply-from-2-december/"
+      },
+      {
+        "nombre": "Gibson Dunn · Acuerdo del Ómnibus sobre la Ley de IA: plazos aplazados y otros cambios (análisis jurídico)",
+        "url": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas ante una tecnología que puede usarse para dañar",
+    "puntos": [
+      "¿El daño era previsible para quien diseñó la herramienta, aunque no fuera su propósito declarado?",
+      "¿Quién está en mejor posición para impedirlo al menor costo: el fabricante, la tienda que la distribuye o la persona que la usa?",
+      "¿Puede la víctima reclamar sin tener que identificar primero a quien produjo la imagen?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "IA y privacidad",
+      "lugar": "Delaware · Estados Unidos",
+      "titulo": "Character.AI elige comprador por 32 millones de dólares; las conversaciones de los adultos pasarían al nuevo dueño",
+      "sumario": "Seguimiento de la edición 12. Solo fuentes secundarias: Forbes, Malwarebytes y Bloomberg Law (acceso parcial). No consultamos el expediente judicial.",
+      "texto": [
+        "Character.AI, la plataforma de chatbots de compañía que se declaró en quiebra en octubre, anunció el 2 de diciembre que Smirks and Pangs Acquisition LLC ganó la subasta de su plataforma. Según un aviso judicial citado por Bloomberg Law, la oferta es de 24,7 millones de dólares en efectivo más contraprestaciones no monetarias, hasta un total de 32 millones; la oferta inicial era de 10 millones. Reuters, citada por Forbes, informó que el comprador es una empresa nueva respaldada por el fondo Octave.",
+        "Según la empresa, si el tribunal aprueba la venta, las cuentas y los historiales de conversación de los usuarios adultos pasarán al comprador junto con la aplicación; las cuentas de menores de 18 años y sus datos quedarían excluidos. Character.AI sostiene que la operación «no es una venta de datos de usuarios a un comprador de datos», sino la compra de una empresa para seguir operándola. Antes de la subasta, 42 fiscales generales habían advertido que el acuerdo no limitaba lo que el comprador podría hacer con los datos, incluida su reventa, y pidieron excluir los datos de menores, de salud y de conversaciones en las que el bot se presentó como profesional con licencia.",
+        "Hay un segundo acuerdo pendiente, de 20 millones de dólares, con una filial de Disney: una licencia no exclusiva de la tecnología, la contratación de buena parte del personal y renuncias a reclamaciones. El fideicomisario de quiebras del Departamento de Justicia se opuso a él. La audiencia estaba fijada para el 7 y 8 de diciembre ante el juez Brendan L. Shannon, pero el 3 de diciembre un grupo de estados y la defensoría de privacidad del consumidor pidieron trasladarla a la semana del 14, según Forbes. No sabemos si el juez aceptó.",
+        "La pregunta de fondo es si una conversación íntima con una máquina es un activo más de la masa de la quiebra. La exclusión de los menores responde a una de las objeciones, no a todas: los datos de salud y los de quienes se negaron a la venta de su información no aparecen excluidos en las fuentes que leímos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Forbes · Qué significa la venta de Character.AI para sus chats (3 dic 2026)",
+          "url": "https://www.forbes.com/sites/larsdaniel/2026/12/03/is-characterai-selling-your-data-what-the-sale-means-for-your-chats/"
+        },
+        {
+          "nombre": "Malwarebytes · Character.AI tiene comprador (dic 2026)",
+          "url": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
+        },
+        {
+          "nombre": "Bloomberg Law · El ganador de la subasta eleva su oferta en efectivo a 24,7 millones (2 dic 2026)",
+          "url": "https://news.bgov.com/us-law-week/character-ai-auction-winner-boosts-cash-bid-to-24-7-million"
+        },
+        {
+          "nombre": "PPC Land · El fideicomisario de EE. UU. objeta el acuerdo con Disney (25 nov 2026)",
+          "url": "https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/"
+        }
+      ]
+    },
+    {
+      "seccion": "IA y seguridad",
+      "lugar": "Doha",
+      "titulo": "La jefa del MI6 pide un acuerdo global sobre IA y que los laboratorios abran sus modelos a pruebas",
+      "sumario": "Fuente: CBS News, que reproduce el discurso en el Foro de Doha (5 de diciembre). No encontramos la transcripción oficial del Gobierno británico.",
+      "texto": [
+        "Blaise Metreweli, directora del Servicio Secreto de Inteligencia británico (MI6), dijo el 5 de diciembre en el Foro de Doha que la IA se está usando «para acelerar conflictos y sembrar desconfianza», aunque tiene un «increíble potencial para mejorar la vida». Según CBS News, afirmó que su servicio sigue «riesgos emergentes, potencialmente catastróficos», entre ellos el uso de la IA por actores maliciosos para desarrollar armas químicas, biológicas o autónomas, ataques a infraestructuras críticas y amenazas a la criptografía que sostiene la economía mundial.",
+        "Sus propuestas fueron tres: que el Reino Unido use su presidencia del G20 para impulsar un acuerdo global sobre «IA para el bien»; que los desarrolladores abran sus laboratorios a pruebas externas y mantengan a personas en todas las decisiones clave; y un «marco moral adaptable», porque la regulación siempre irá detrás de la tecnología. «Ninguna nación puede hacer segura esta tecnología exponencial por sí sola», dijo. «Un modelo lanzado en cualquier lugar puede suponer un riesgo en todas partes».",
+        "Es inusual que la jefa de un servicio de inteligencia hable en público de ética tecnológica. Conviene leerlo como lo que es: la posición de un actor de seguridad nacional, con sus propias prioridades. El discurso no detalla qué contendría el acuerdo ni quién verificaría su cumplimiento."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CBS News · La jefa del MI6 advierte de los riesgos de la IA y pide un acuerdo global (5 dic 2026)",
+          "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+        }
+      ]
+    },
+    {
+      "seccion": "Salud global",
+      "lugar": "RD del Congo · Kenia · Nigeria",
+      "titulo": "Ébola: la OMS suma 12.550 casos confirmados y una segunda vacuna candidata entra en el ensayo",
+      "sumario": "Fuente primaria: parte de brote de la OMS DON632 (4 de diciembre, datos al 2 de diciembre).",
+      "texto": [
+        "Seguimiento de la edición 12. Según la OMS, al 2 de diciembre la República Democrática del Congo acumulaba 12.550 casos confirmados de enfermedad por el virus Bundibugyo y 6.209 muertes confirmadas, una letalidad bruta del 49,5 %. Había 3.512 personas recuperadas y 1.194 en aislamiento o tratamiento; la transmisión seguía activa en 44 zonas de salud. La RD del Congo es el único país con transmisión comunitaria documentada; Kenia y Nigeria registran casos importados.",
+        "En investigación, el ensayo de plataforma Tumaini, que empezó el 23 de octubre en Bunia, superaba los 350 participantes. La candidata ChAdOx1 BDBV entró en el ensayo el 30 de noviembre, y la vacuna de ARNm de Moderna (mRNA-1469) se incorporará pronto; las dosis ya están en el país. El ensayo de tratamientos PARTNERS ha incluido a más de 1.100 casos confirmados en siete sitios. No hay todavía vacunas ni tratamientos aprobados contra este virus.",
+        "La OMS desaconseja restringir viajes o comercio con los países afectados. Su evaluación de riesgo menciona «brechas en la participación comunitaria y en el financiamiento» y retrasos en el pago al personal de campo, sin cifrarlos. Qué no sabemos: cuánto falta para cubrir la respuesta."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Parte de brote DON632: enfermedad por virus Bundibugyo, RD del Congo (4 dic 2026)",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+        },
+        {
+          "nombre": "OMS · Página de la emergencia por ébola, RD del Congo 2026",
+          "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026"
+        }
+      ]
+    },
+    {
+      "seccion": "Desigualdad y salud",
+      "lugar": "Ginebra",
+      "titulo": "La OMS: nueve de cada diez países se comprometen con la equidad en salud, pero solo uno de cada cinco la mide en un informe",
+      "sumario": "Fuente primaria: comunicado de la OMS sobre el Atlas de monitoreo de desigualdades en salud (161 países). No leímos el atlas completo.",
+      "texto": [
+        "La OMS publicó su Atlas de monitoreo de desigualdades en salud, presentado en un seminario el 30 de noviembre, con datos autodeclarados por 161 Estados miembros. Según la agencia, el 89 % de los países incluye compromisos contra las desigualdades en sus planes estratégicos de salud, pero solo el 65 % tiene en el ministerio una unidad encargada de usar esos datos, y apenas uno de cada cinco publicó un informe nacional sobre desigualdades en salud en la última década.",
+        "La brecha está en qué se mide. La edad, el sexo y la zona geográfica se registran con frecuencia; la situación económica, la educación, la etnia, la discapacidad y la condición migratoria, mucho menos. Los países de ingresos altos tienen, en general, sistemas más sólidos, aunque el atlas señala que todos pueden mejorar.",
+        "«Los países primero deben poder ver y medir las desigualdades, y después actuar sobre la evidencia», resume la OMS. Entre sus recomendaciones: incluir medidas de desigualdad en las metas de salud y proteger la infraestructura de datos. Una advertencia de método: son datos que cada país informa sobre sí mismo, no una auditoría externa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Los países enfrentan brechas críticas en sus sistemas de monitoreo de desigualdades en salud",
+          "url": "https://www.who.int/news/item/24-11-2026-countries-face-critical-gaps-in-health-inequality-monitoring-systems"
+        },
+        {
+          "nombre": "OMS · Atlas de monitoreo de desigualdades en salud (publicación)",
+          "url": "https://www.who.int/publications/i/item/9789240125032"
+        }
+      ]
+    },
+    {
+      "seccion": "Política y democracia",
+      "lugar": "España",
+      "titulo": "España: el PP y Vox suman mayoría absoluta y negocian un programa en el que chocan pensiones, ingreso mínimo y migración",
+      "sumario": "Fuentes secundarias: recuento provisional publicado por The Objective y Demócrata, y crónica de Qué! sobre la negociación. No consultamos aún el escrutinio oficial.",
+      "texto": [
+        "En las elecciones generales del 29 de noviembre, con el 99,9 % escrutado, el PP obtuvo el 32,5 % de los votos y Vox el 16,1 %; el PSOE, el 28,9 % y 116 escaños. Las fuentes difieren en cómo reparten los escaños de la coalición del PP en Navarra (132 más 2 de UPN según The Objective; 133 más 1 según Demócrata), pero coinciden en que el bloque del PP y Vox reúne 186 de 350 escaños, por encima de la mayoría absoluta de 176. La participación fue del 79,5 %, según The Objective, nueve puntos más que en 2023.",
+        "Vox votará la investidura de Alberto Núñez Feijóo con sus 52 diputados aunque no haya gobierno de coalición, según fuentes del partido citadas por Qué! el 6 de diciembre. El programa sigue abierto y la negociación es, en palabras de ambos partidos, «difícil y delicada». Entre los puntos en disputa: el PP quiere comprometer la revalorización de las pensiones sin un acuerdo sobre cómo financiarla, y Vox pide un plan de emergencia para Ceuta con despliegue del ejército. El presidente de Melilla, del PP, advirtió contra suprimir el Ingreso Mínimo Vital: «Feijóo no lo va a quitar».",
+        "Para esta publicación, lo relevante es qué ocurre con la protección social. Las fuentes leídas no permiten saber qué contendrá el acuerdo final en pensiones, ingreso mínimo, sanidad o atención a personas migrantes. Las cifras de llegadas a Ceuta citadas en la negociación son estimaciones de Vox, no datos oficiales verificados por nosotros."
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Objective · Resultados de las elecciones generales del 29-N (escaños, votos y participación)",
+          "url": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/"
+        },
+        {
+          "nombre": "Demócrata · El escrutinio roza el 100 %: PP y Vox refuerzan su mayoría absoluta",
+          "url": "https://www.democrata.es/en/politics/the-scrutiny-touches-100-pp-and-vox-strengthen-their-absolute-majority-with-185-seats-and-the-psoe-drops-to-116/"
+        },
+        {
+          "nombre": "Qué! · Pacto PP-Vox: Abascal investirá a Feijóo aunque el programa siga sin cerrarse (6 dic 2026)",
+          "url": "https://www.que.es/2026/12/06/pacto-pp-vox-investidura-feijoo"
+        }
+      ]
+    },
+    {
+      "seccion": "Política y democracia",
+      "lugar": "Ecuador",
+      "titulo": "Ecuador: resultados preliminares de las seccionales dejan el poder local repartido entre ADN y el correísmo",
+      "sumario": "Fuente secundaria: cobertura en vivo de Vistazo con datos del CNE (30 de noviembre). Resultados preliminares; Guayaquil seguía sin definirse.",
+      "texto": [
+        "En las elecciones seccionales del 29 de noviembre, según los datos preliminares del Consejo Nacional Electoral recogidos por Vistazo, Pabel Muñoz, cercano al correísmo, lideraba en Quito con el 39,9 % frente al 21,1 % del candidato de ADN, el movimiento del presidente Daniel Noboa. En Guayaquil, con el 98 % escrutado, Cynthia Viteri (apoyada por ADN) y Fiorella Ycaza (apoyada por el correísmo) estaban separadas por 0,32 puntos. ADN ganaba 7 de las 23 prefecturas y Revolución Ciudadana, 3; el resto quedaba en manos de movimientos locales.",
+        "En la elección del Consejo de Participación Ciudadana y Control Social, el voto en blanco y el nulo sumaron el 52,95 % en el escaño de pueblos y nacionalidades, según los datos parciales. La participación superó el 80 %, según el presidente del CNE. Estos datos pueden cambiar con el procesamiento de las actas pendientes; volveremos sobre los resultados definitivos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Vistazo · Cómo queda el mapa político de Ecuador tras las seccionales 2026 (30 nov 2026)",
+          "url": "https://www.vistazo.com/politica/2026-11-29-en-vivo-resultados-elecciones-seccionales-ecuador-alcades-prefectos-cpccs-oficiales-conteo-votos-cne-IH11343128"
+        }
+      ]
+    },
+    {
+      "seccion": "Justicia fiscal",
+      "lugar": "Nairobi",
+      "titulo": "La convención tributaria de la ONU entra en su semana decisiva en Nairobi con tres preguntas abiertas",
+      "sumario": "Fuentes: análisis del Center for Economic and Social Rights y nota de ODI Global (noviembre). La sesión sigue en curso; no hay resultados.",
+      "texto": [
+        "La sexta sesión del comité que negocia la Convención Marco de la ONU sobre Cooperación Tributaria Internacional se celebra en Nairobi del 30 de noviembre al 10 de diciembre, sobre un borrador revisado publicado el 16 de noviembre. El proceso nació a iniciativa del Grupo Africano y busca trasladar parte de las reglas fiscales globales desde el marco de la OCDE a un foro en el que vota cada país.",
+        "Según el CESR, las disputas centrales son dónde se gravan los beneficios de las multinacionales (donde se «crea valor» o donde está la actividad económica y los clientes), si los tratados fiscales existentes deben alinearse con la convención, y cómo tratar a las grandes fortunas: el borrador solo pide «explorar» enfoques coordinados, mientras algunos Estados, entre ellos Brasil, España y el Grupo Africano, quieren comprometerse a «adoptarlos». La mayoría de los Estados europeos y China prefieren dejar la tributación de la riqueza a cada país. La nota de ODI añade tres cuestiones abiertas: la alineación de tratados, la posibilidad de excluirse de disposiciones y cómo decidirá la Conferencia de las Partes.",
+        "La relación con la salud y la protección social es directa: lo que se recaude o se deje de recaudar financia escuelas, clínicas y pensiones. Pero no conviene adelantar conclusiones: el resultado dependerá de lo que se acuerde, o no, hasta el 10 de diciembre."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CESR · La convención tributaria de la ONU llega a Nairobi: lo que revela el último borrador",
+          "url": "https://www.cesr.org/the-un-tax-convention-heads-to-nairobi-what-the-latest-draft-reveals-about-the-battle-for-tax-justice/"
+        },
+        {
+          "nombre": "ODI Global · La convención marco de la ONU sobre cooperación tributaria: avances, fracturas y perspectivas (nov 2026)",
+          "url": "https://media.odi.org/documents/The_UN_framework_convention_on_tax_cooperation.pdf"
+        }
+      ]
+    },
+    {
+      "seccion": "Mercado laboral",
+      "lugar": "Estados Unidos",
+      "titulo": "Estados Unidos pierde 6.000 empleos en noviembre; la salud vuelve a ser el sector que más contrata",
+      "sumario": "Fuente primaria: informe de situación del empleo de la Oficina de Estadísticas Laborales (BLS), 4 de diciembre.",
+      "texto": [
+        "Según la BLS, el empleo asalariado no agrícola varió en −6.000 puestos en noviembre, un resultado que la oficina describe como «prácticamente sin cambios». La tasa de desempleo bajó a 4,0 %, desde 4,1 % en octubre. Las cifras de septiembre y octubre se revisaron a la baja en 78.000 puestos en conjunto; septiembre quedó en apenas +3.000.",
+        "La salud sumó 17.000 empleos (8.000 en hospitales) y la manufactura 13.000. Perdieron puestos el transporte y almacenamiento (−13.000, con −22.000 en mensajería), el comercio minorista (−6.000) y las actividades financieras (−5.000). Había 1,9 millones de personas en desempleo de larga duración, el 28 % del total. La tasa de participación fue de 61,8 %.",
+        "En ediciones anteriores seguimos la pregunta de si la IA ya está destruyendo empleo. Este informe no permite responderla: la BLS no atribuye causas, y la caída en mensajería y comercio puede deberse a varios factores, entre ellos la demanda, la automatización y los cambios en logística."
+      ],
+      "fuentes": [
+        {
+          "nombre": "BLS · The Employment Situation, noviembre 2026 (4 dic 2026)",
+          "url": "https://www.bls.gov/news.Release/empsit.htm"
+        }
+      ]
+    },
+    {
+      "seccion": "Seguridad social y discapacidad",
+      "lugar": "Colombia",
+      "titulo": "La Corte Constitucional ordena pagar una pensión de sobrevivientes a un hombre con discapacidad intelectual",
+      "sumario": "Fuente secundaria: Pension Policy International, que resume la sentencia T-329 de 2026 a partir de Red+. No leímos la sentencia.",
+      "texto": [
+        "Según Pension Policy International, la Corte Constitucional de Colombia, en la sentencia T-329 de 2026, ordenó al Fondo de Pasivo Social de Ferrocarriles Nacionales reconocer la sustitución pensional a Tomás, un hombre de 56 años con discapacidad intelectual y epilepsia desde los dos años, tras la muerte de su madre en 2022, y pagarle las mesadas atrasadas.",
+        "El fondo había negado la pensión porque la «fecha de estructuración» de la invalidez figuraba después de la muerte de la madre. La Corte sostuvo que esa fecha es una prueba técnica importante, pero «no constituye una tarifa legal o una prueba definitiva, inmodificable o excluyente», y que debe valorarse junto con la historia clínica, los conceptos médicos y los testimonios. Reconoció además que fijar esa fecha es especialmente difícil en condiciones congénitas, crónicas o degenerativas.",
+        "Algunos titulares presentan el fallo como si eliminara un requisito para todos los casos. Es una sentencia de tutela: protege a una persona concreta y reitera un precedente, pero no deroga ninguna norma."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Pension Policy International · Corte Constitucional: se cae requisito de fondos de pensiones para reclamar pensión (3 dic 2026)",
+          "url": "https://www.pensionpolicyinternational.com/corte-constitucional-lo-hace-oficial-se-cae-requisito-de-fondos-de-pensiones-para-reclamar-pension-en-colombia/"
+        }
+      ]
+    },
+    {
+      "seccion": "Genómica y reproducción",
+      "lugar": "Estados Unidos",
+      "titulo": "Una empresa ofrece seleccionar embriones por riesgo de enfermedad y por rasgos como la estatura o el CI",
+      "sumario": "Fuente secundaria: reportaje distribuido por Yahoo News (actualizado el 3 de diciembre). Las afirmaciones sobre la capacidad de la prueba son de la empresa.",
+      "texto": [
+        "Nucleus Genomics, una empresa de Nueva York, dice ofrecer un cribado de embriones para unas 2.000 enfermedades hereditarias y estimaciones de riesgo de condiciones comunes como el alzhéimer, el autismo o el TDAH. Con puntuaciones de riesgo poligénico, también ofrece predicciones de rasgos como la estatura, el índice de masa corporal, el color de ojos y el cociente intelectual. Una paciente citada en el reportaje pagó unos 10.000 dólares.",
+        "El bioeticista Jim Tabery, de la Universidad de Utah, distingue entre buscar enfermedades graves y elegir entre variaciones humanas ordinarias, y sobre la precisión de las predicciones de rasgos dice que, en general, «no son muy precisas» y que la técnica «no está probada». La Sociedad Americana de Medicina Reproductiva y el Colegio Americano de Genética Médica desaconsejan el cribado poligénico de embriones para rasgos no médicos. El fundador, Kian Sadeghi, respondió sobre qué embrión es «el mejor»: «depende de los padres».",
+        "El reportaje no menciona ninguna acción regulatoria. En la edición 11 contamos el intento de otra empresa de legalizar la edición de embriones; aquí no se edita nada, se selecciona, pero la pregunta sobre qué se considera una vida «mejor» es la misma."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo News · Una empresa de fertilidad que ofrece pruebas de embriones genera preocupación ética (3 dic 2026)",
+          "url": "https://yahoo.com/news/science/articles/fertility-start-offering-embryo-testing-163500837.html"
+        }
+      ]
+    },
+    {
+      "seccion": "Bioética clínica y final de la vida",
+      "lugar": "Canadá",
+      "titulo": "Defensores de la ayuda médica para morir apelan el fallo que permite a hospitales religiosos negarse a ofrecerla",
+      "sumario": "Fuentes: CTV News (solo titular y resumen disponibles) y openparliament.ca para el estado del proyecto C-41.",
+      "texto": [
+        "Según CTV News, defensores de la ayuda médica para morir (MAID) en Columbia Británica apelarán un fallo reciente del Tribunal Supremo provincial que concluyó que los hospitales confesionales pueden negarse a proveerla. No pudimos leer el cuerpo de la nota, por lo que no sabemos qué hospitales están implicados, quién apela ni los argumentos de cada parte.",
+        "El caso enfrenta dos bienes que la bioética clínica conoce bien: el acceso efectivo de un paciente a una prestación legal y la libertad de conciencia institucional. Mientras tanto, a nivel federal, el proyecto C-41, que permitiría solicitudes anticipadas y cerraría la vía de la enfermedad mental como única condición, sigue en comité en la Cámara de los Comunes desde el 17 de noviembre."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CTV News · Defensores de MAID apelan el fallo que avaló la exención de hospitales religiosos (3 dic 2026)",
+          "url": "https://ctvnews.ca/vancouver/article/maid-advocates-appealing-bc-ruling-that-upheld-exemption-for-religious-hospitals"
+        },
+        {
+          "nombre": "openparliament.ca · Proyecto C-41, Ley de salvaguardas de la ayuda médica para morir",
+          "url": "https://openparliament.ca/bills/45-1/C-41/"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "¿Hay que prohibir la herramienta o perseguir el uso?",
+    "intro": "La prohibición europea alcanza a los sistemas en los que generar desnudos falsos es «razonablemente previsible» y faltan salvaguardas. Es un cambio de enfoque: la responsabilidad se adelanta del usuario al diseño. Presentamos las dos mejores versiones del debate.",
+    "a": {
+      "titulo": "Prohibir en el origen: el daño es masivo e irreversible",
+      "cuerpo": [
+        "Una imagen íntima falsa, una vez difundida, no se puede retirar del todo. Perseguir a cada usuario llega tarde, es caro para la víctima y casi nunca prospera cuando el autor es anónimo o está en otro país. Quien diseña y vende la herramienta es el único actor que puede impedir el daño antes de que ocurra, a bajo costo y a escala.",
+        "Además, el mercado ya mostró que, sin obligación, los incentivos premian la herramienta más permisiva. Exigir salvaguardas a todos los generadores de imágenes, no solo a las aplicaciones de «desnudos», evita que el problema se desplace de una etiqueta a otra. Es la lógica que aplicamos a los medicamentos o a los coches: la seguridad se diseña, no se deja al usuario."
+      ]
+    },
+    "b": {
+      "titulo": "Perseguir el uso: la herramienta general no es el delito",
+      "cuerpo": [
+        "Los modelos de imagen tienen usos legítimos en el arte, la medicina o la educación, y casi cualquier herramienta potente puede usarse mal. Un estándar como «razonablemente previsible» es difuso: puede llevar a los proveedores a censurar en exceso, a concentrar el mercado en las grandes empresas que pueden pagar el cumplimiento y a debilitar los modelos abiertos que usan investigadores e instituciones públicas.",
+        "La protección más eficaz para las víctimas, desde esta posición, combina un delito claro para quien crea y difunde, vías rápidas de retirada en las plataformas y apoyo a las víctimas. Prohibir en el origen puede dar una sensación de seguridad mientras las herramientas siguen disponibles fuera de la jurisdicción."
+      ]
+    },
+    "cierre": "Ambas posiciones aceptan que el daño es grave y que la víctima no puede quedar sola. Discrepan sobre quién está en mejor posición para prevenirlo y sobre el costo de equivocarse por exceso o por defecto. La normativa europea combina las dos lógicas; su eficacia dependerá de cómo se interprete «salvaguarda eficaz»."
+  },
+  "ensayo": {
+    "titulo": "La cadena larga",
+    "bajada": "Reflexión editorial. Las afirmaciones prospectivas están marcadas como hipótesis.",
+    "cuerpo": [
+      "La ética de la responsabilidad nació pensando en cadenas cortas: alguien actúa, alguien sufre las consecuencias, y entre ambos hay una línea visible. El médico que prescribe, el paciente que recibe. Las tecnologías digitales alargan esa cadena hasta volverla casi invisible. Entre quien entrena un modelo de imágenes y quien recibe una foto falsa de sí misma hay un desarrollador, un proveedor de nube, una tienda de aplicaciones, un usuario, una red social y, muchas veces, miles de personas que comparten sin preguntar.",
+      "Cuando la cadena es larga, cada eslabón tiene una excusa razonable. El fabricante dice que la herramienta es general. La tienda dice que solo distribuye. El usuario dice que solo era una broma. La plataforma dice que no puede revisarlo todo. Ninguno miente del todo, y el resultado es que el daño queda huérfano.",
+      "La novedad europea de esta semana es una respuesta a ese problema: decidir de antemano que, si un daño grave es previsible, quien diseña tiene el deber de prevenirlo, y que la tienda que distribuye debe explicar qué hizo. No es la única respuesta posible, y el contrapunto de esta edición recoge las objeciones serias. Pero tiene el mérito de no dejar la pregunta sin contestar.",
+      "La venta de Character.AI plantea la misma cuestión desde otro ángulo. Millones de personas contaron a una máquina cosas que no contarían a nadie. Esas conversaciones se convierten, en una quiebra, en un activo que se transfiere. La empresa dice que no es una venta de datos; los fiscales dicen que el comprador podrá hacer con ellos lo que quiera. Ambas cosas pueden ser ciertas al mismo tiempo, y eso es lo inquietante.",
+      "Hipótesis: a medida que la IA se integre en la atención de salud, la educación y los servicios sociales, este problema de la cadena larga dejará de ser excepcional y se volverá la norma. Si así ocurre, la pregunta bioética clásica, «¿quién es responsable de este paciente?», necesitará una versión institucional: quién responde, en cada eslabón, por lo que una máquina hizo con una persona.",
+      "No tenemos la respuesta. Sabemos, en cambio, que una sociedad en la que todos tienen una excusa razonable es una sociedad en la que las víctimas no tienen a quién reclamar. Decidir dónde colocar la responsabilidad es, en el fondo, decidir a quién le damos la puerta en la que tocar."
+    ],
+    "firma": "Editorial de TvBioética, redactado con asistencia de IA"
+  },
+  "concepto": {
+    "termino": "Previsibilidad razonable del daño",
+    "definicion": "Criterio jurídico y ético según el cual una persona o una organización responde no solo por los daños que buscó causar, sino también por los que una persona prudente en su posición habría podido anticipar y prevenir con medidas razonables. No exige que el daño sea seguro ni querido; exige que fuera previsible y evitable.",
+    "porque": "Aparece esta semana porque la nueva prohibición europea alcanza a los sistemas de IA en los que generar imágenes íntimas no consentidas es un resultado «razonablemente previsible» y que carecen de salvaguardas eficaces. Aplicado aquí, el concepto no permite afirmar que un proveedor concreto haya actuado mal; indica qué riesgo debe evaluar antes de lanzar su producto y qué tendrá que demostrar si se le pide cuentas."
+  },
+  "radar": [
+    {
+      "cuando": "Hasta el 10 de diciembre",
+      "titulo": "Sexta sesión del comité que negocia la Convención Marco de la ONU sobre Cooperación Tributaria Internacional",
+      "detalle": "En Nairobi. Se discuten la asignación de derechos de imposición, los tratados existentes y la tributación de las grandes fortunas.",
+      "url": "https://indico.un.org/event/1026153/",
+      "fuente": "Naciones Unidas"
+    },
+    {
+      "cuando": "9 de diciembre",
+      "titulo": "La OMS publica el Informe mundial sobre el paludismo 2026",
+      "detalle": "Evaluación anual de casos, muertes, financiamiento y resistencia a medicamentos e insecticidas.",
+      "url": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026",
+      "fuente": "OMS"
+    },
+    {
+      "cuando": "10 de diciembre",
+      "titulo": "Día de los Derechos Humanos",
+      "detalle": "Aniversario de la Declaración Universal de Derechos Humanos (1948).",
+      "url": "https://www.un.org/en/observances/human-rights-day",
+      "fuente": "Naciones Unidas"
+    },
+    {
+      "cuando": "12 de diciembre",
+      "titulo": "Día de la Cobertura Universal de Salud: «Atención de salud asequible: aquí y ahora»",
+      "detalle": "Cierra una serie de tres años sobre protección financiera. Según la OMS, más de 2.100 millones de personas enfrentan dificultades financieras por pagar la atención de su bolsillo.",
+      "url": "https://www.who.int/campaigns/universal-health-coverage-day/2026",
+      "fuente": "OMS"
+    },
+    {
+      "cuando": "Hasta el 8 de enero de 2027",
+      "titulo": "Consulta sobre las directrices de la prohibición de las aplicaciones de «desnudos» con IA",
+      "detalle": "La Comisión Europea recibe comentarios al borrador de directrices sobre cómo se aplican las nuevas prohibiciones.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "fuente": "Comisión Europea"
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "Human embryo base editing tests the line between research and reproduction",
+      "autor": "Xue Pang, Tong Zhao y Yaojin Peng",
+      "donde": "Life Medicine, vol. 5, n.º 6 (diciembre de 2026)",
+      "url": "https://academic.oup.com/lifemedi/article/5/6/lnag041/9011742",
+      "nota": "Comentario breve sobre la edición de bases en embriones humanos. Sostiene que la mayor precisión técnica no borra la frontera entre investigar con embriones y usarlos para iniciar un embarazo: «la capacidad científica puede adelantarse a la contención institucional»."
+    },
+    {
+      "titulo": "The UN framework convention on tax cooperation: progress, fault lines and prospects",
+      "autor": "Mona Barake, ODI Global",
+      "donde": "Nota de política, noviembre de 2026",
+      "url": "https://media.odi.org/documents/The_UN_framework_convention_on_tax_cooperation.pdf",
+      "nota": "La mejor guía breve para entender qué se negocia en Nairobi: dónde hay acuerdo, dónde están las fracturas y por qué el carácter vinculante de la convención sigue abierto."
+    },
+    {
+      "titulo": "International AI Safety Report 2026",
+      "autor": "Panel internacional de expertos independientes",
+      "donde": "Informe, 2026",
+      "url": "https://www.industry.gov.au/publications/international-ai-safety-report-2026",
+      "nota": "Síntesis científica, sin recomendaciones de política, sobre capacidades y riesgos de la IA de propósito general: mal uso, fallos y riesgos sistémicos, incluidos los del mercado laboral. Útil para leer con calma el discurso de la jefa del MI6."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    if(r.url){ d.appendChild(document.createTextNode(' ')); const a=el('a',null,'Fuente oficial: '+(r.fuente||r.url)); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.appendChild(a); }
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>

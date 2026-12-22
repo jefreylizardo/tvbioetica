@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-10-04-edicion-04.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-10-04-edicion-04.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 4,
+  "fecha": "Domingo 4 de octubre de 2026",
+  "proxima": "Domingo 11 de octubre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "Si el mundo vive 73,3 años, pero solo 62,8 en plena salud, ¿quién responde por esa brecha de más de diez años: el sistema de salud, el seguro que autoriza o niega, el algoritmo que decide, o cada persona sola?",
+  "preguntaBajada": "El 2 de octubre la OMS publicó sus nuevas estimaciones de salud mundial (2000-2023): la esperanza de vida casi recupera el nivel previo a la pandemia, pero la esperanza de vida saludable, una medida que ajusta los años vividos por estado de salud y discapacidad, sigue por debajo, las enfermedades no transmisibles causan ya el 74 % de las muertes y la depresión y la ansiedad crecen. Del otro lado del Atlántico, Estados Unidos discute cómo se autoriza un medicamento y si un algoritmo puede negar atención, y en Santo Domingo 26 personas enfrentan cargos por facturar servicios que no se prestaron. Son tres escalas de la misma pregunta: quién decide qué cuidado se da, y quién lo vigila.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "La OMS: 73,3 años de vida, 62,8 de vida saludable",
+      "texto": "La esperanza de vida de 2023 casi alcanza la de 2019 (73,4), pero la saludable está 0,4 años por debajo. Las enfermedades no transmisibles causan el 74 % de las muertes, y la demencia pasó del puesto 19 al 5."
+    },
+    {
+      "titulo": "Depresión +20 % y ansiedad +45 % entre 2019 y 2023",
+      "texto": "Suman 110 millones de años de vida saludable perdidos. En las Américas, los trastornos por consumo de drogas muestran los mayores aumentos de riesgo de muerte."
+    },
+    {
+      "titulo": "EE. UU. propone autorización previa electrónica para fármacos, con plazos de 24 y 72 horas",
+      "texto": "Es una propuesta de CMS, con vigencia prevista desde octubre de 2027. Obligaría a motivar cada denegación y a publicar métricas."
+    },
+    {
+      "titulo": "En varios estados de EE. UU., un algoritmo no podrá ser el único motivo para negar atención",
+      "texto": "Indiana y Washington ya lo prohíben para seguros; Alabama y Maryland exigen criterios clínicos y reportes. Maine, Oregon, Idaho y Nebraska ponen límites a la IA en salud mental."
+    }
+  ],
+  "portada": {
+    "seccion": "Equidad y determinantes sociales",
+    "titulo": "Vivimos más, pero no mejor: lo que dicen las nuevas cifras de la OMS y quién decide el cuidado de esos años",
+    "sumario": "La OMS cuenta 73,3 años de esperanza de vida y 62,8 de esperanza de vida saludable. La brecha de más de diez años se relaciona con cuatro asuntos que esta semana aparecen juntos: qué enfermedades dominan, cuánta salud mental se pierde, quién autoriza un tratamiento y quién vigila el dinero.",
+    "cuerpo": [
+      "El 2 de octubre la Organización Mundial de la Salud publicó sus estimaciones de salud mundial para 2000-2023. La esperanza de vida al nacer fue de 73,3 años en 2023, frente a 73,4 en 2019: la pandemia casi quedó atrás en el indicador de cantidad. Pero la esperanza de vida saludable fue de 62,8 años, 0,4 menos que en 2019. La brecha entre ambas es de unos 10,5 años. No significa que cada persona esté enferma durante ese tiempo: la esperanza de vida saludable es una medida poblacional que ajusta los años vividos según el estado de salud y la discapacidad. Alain Labrique, de la OMS, lo plantea como el siguiente reto: que los años añadidos se vivan con buena salud.",
+      "El perfil de esos años cambió. Las enfermedades no transmisibles causaron el 74 % de las muertes en 2023, frente al 58 % en el año 2000. Según la ficha de causas de muerte, de los 61 millones de defunciones de ese año, las diez primeras causas suman 33 millones; encabezan la cardiopatía isquémica (9,5 millones) y el ictus (6,8 millones). La demencia pasó del puesto 19 al 5 y sus muertes se triplicaron, con dos de cada tres en mujeres. El ascenso de la demencia puede reflejar, entre otros factores, el envejecimiento de la población, un mejor diagnóstico, cambios en otras causas de muerte o cambios metodológicos; la nota de la OMS no permite atribuirlo a uno solo. De sostenerse, aumentaría la demanda de cuidados de larga duración.",
+      "La desigualdad está en el mapa. En los países de ingreso bajo, siete de las diez primeras causas siguen siendo transmisibles, con las infecciones respiratorias bajas al frente desde 2010; en los de ingreso alto, nueve de diez son no transmisibles y el alzhéimer es la tercera. La composición sugiere que no todos los países se encuentran en el mismo punto: según la ficha, los de ingreso medio-bajo muestran una mezcla de causas transmisibles y no transmisibles. La OMS señala además que las tendencias de enfermedad cardiovascular y de diabetes empeoran en el Pacífico Occidental y el Sudeste Asiático.",
+      "A esa carga se suma la salud mental. Entre 2019 y 2023, la tasa de años de vida ajustados por discapacidad creció cerca de 20 % en la depresión y cerca de 45 % en la ansiedad; juntas, 110 millones de años de vida saludable perdidos en 2023. Y en las Américas, los trastornos por consumo de drogas muestran los mayores aumentos de riesgo de mortalidad. Un dato como este exige humildad: la nota de la OMS no distingue entre más enfermedad y más diagnóstico, y tampoco evalúa la capacidad de los servicios de salud mental.",
+      "La pregunta de quién responde por esos años se juega, en la práctica, en decisiones muy poco glamurosas. En Estados Unidos, CMS propone que la autorización previa de medicamentos sea electrónica, con plazos de 24 horas en Medicaid y de 72 en los planes del mercado, y que cada denegación se motive y se publique en métricas. Es una propuesta, con vigencia prevista desde octubre de 2027, pero indica que los plazos de decisión de un seguro se están tratando como un asunto de política sanitaria. En paralelo, varios estados legislan para que un algoritmo no pueda ser el único motivo de una denegación: Indiana y Washington prohíben que sea el único fundamento de una denegación; Alabama y Maryland exigen criterios clínicos y reportes; Maine, Oregon, Idaho y Nebraska ponen límites a la IA en salud mental. Según el análisis consultado, el principio común es que la IA puede asistir las operaciones, pero no ser el único sustento para negar atención.",
+      "En el otro extremo de la cadena, la vigilancia del dinero. En República Dominicana, un país de ingreso medio-alto que gastó 4,92 % de su PIB en salud en 2021, la «Operación Cobra 2.0-A» tiene 26 imputados en una investigación por presunta facturación a SeNaSa de servicios no prestados, con más de 40 millones de pesos en juego. Los hechos son presuntos hasta que haya sentencia, pero el caso ilustra un tema de cualquier seguro público: los recursos desviados reducen los fondos disponibles para financiar prestaciones y deterioran la confianza en el sistema. Un sistema que autoriza más rápido necesita también controlar mejor.",
+      "Nota de transparencia: esta edición se prepara con asistencia de un sistema de inteligencia artificial, y varias notas tratan precisamente de IA en salud. Lo declaramos para que el lector lo tenga a la vista. Las fuentes están enlazadas; las cifras de la OMS corresponden a 2000-2023 y no describen el presente."
+    ],
+    "fuentes": [
+      {
+        "nombre": "OMS · nuevas estimaciones",
+        "url": "https://www.who.int/news/item/02-10-2026-new-who-estimates-show-changing-global-health-landscape"
+      },
+      {
+        "nombre": "OMS · 10 principales causas de muerte",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death"
+      },
+      {
+        "nombre": "CMS",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule"
+      },
+      {
+        "nombre": "Holland & Knight",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/05/states-continue-efforts-to-regulate-ai-in-healthcare"
+      },
+      {
+        "nombre": "Prensa Latina",
+        "url": "https://www.prensa-latina.cu/2026/10/03/fraude-contra-aseguradora-de-salud-vuelve-a-marcar-agenda-dominicana/"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas para leer una estadística de salud",
+    "puntos": [
+      "¿Mide cantidad de años o calidad de años, y quién vive la diferencia entre ambas?",
+      "¿Es un promedio mundial que oculta la brecha entre países de ingreso bajo y alto, o entre hombres y mujeres?",
+      "¿Qué decisión concreta —un seguro, un presupuesto, un algoritmo— cambiaría si el número fuera otro?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "Equidad y determinantes sociales",
+      "lugar": "Ginebra · 2 de octubre de 2026",
+      "titulo": "La OMS: el mundo vive 73,3 años, pero solo 62,8 en buena salud",
+      "sumario": "Las nuevas estimaciones de salud mundial, que cubren 2000-2023, muestran que la esperanza de vida casi recupera el nivel previo a la pandemia, pero la esperanza de vida saludable sigue por debajo.",
+      "texto": [
+        "Según la OMS, la esperanza de vida mundial fue de 73,3 años en 2023, frente a 73,4 en 2019. La esperanza de vida saludable fue de 62,8 años, 0,4 menos que en 2019. Las enfermedades no transmisibles causaron el 74 % de las muertes (58 % en 2000) y ocho de las diez principales causas de muerte son no transmisibles. Por primera vez, las enfermedades transmisibles representan menos de la mitad de las muertes en los países de bajo ingreso.",
+        "La demencia pasó del puesto 19 al 5 entre 2000 y 2023, con muertes que se triplicaron. Las tendencias de enfermedad cardiovascular y de diabetes empeoran en el Pacífico Occidental y el Sudeste Asiático, mientras mejoran en otras regiones. Alain Labrique, director de Datos, Salud Digital, Analítica e IA de la OMS, dijo: «Vivir más años es uno de los grandes logros de la salud pública. El próximo desafío es garantizar que esos años adicionales se vivan con buena salud».",
+        "Los datos cubren 2000-2023: describen el pasado reciente, no el presente."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS",
+          "url": "https://www.who.int/news/item/02-10-2026-new-who-estimates-show-changing-global-health-landscape"
+        }
+      ]
+    },
+    {
+      "seccion": "Equidad y determinantes sociales",
+      "lugar": "Ginebra · 2 de octubre de 2026",
+      "titulo": "Las diez principales causas de muerte: 33 de los 61 millones de defunciones, y un mapa que cambia según el ingreso",
+      "sumario": "La cardiopatía isquémica y el ictus encabezan la lista. En los países pobres siguen mandando las infecciones; en los ricos, el alzhéimer ya es la tercera causa.",
+      "texto": [
+        "La ficha de la OMS (datos de 2023) cuenta 61 millones de muertes en el mundo; las diez primeras causas suman 33 millones, el 54 %. Encabezan la cardiopatía isquémica (9,5 millones, 16 %), el accidente cerebrovascular (6,8 millones), la EPOC (3,6 millones), las infecciones respiratorias bajas (2,7 millones), el alzhéimer y otras demencias (2,1 millones, con 66 % de mujeres), la diabetes (2,0 millones) y el cáncer de pulmón (1,8 millones).",
+        "La desigualdad está en la composición: en los países de ingreso bajo, siete de las diez causas son transmisibles y las infecciones respiratorias bajas lideran desde 2010; en los de ingreso alto, nueve de diez son no transmisibles y el alzhéimer es la tercera. La ficha indica que la COVID-19 solo aparece aún en el grupo de ingreso medio-alto; varios medios titularon que sale del top 10 mundial, afirmación que no verificamos en el listado completo.",
+        "La carga de enfermedad total fue de 2.900 millones de años de vida saludable perdidos en 2023, según el portal de estimaciones de la OMS."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Las 10 principales causas de muerte",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death"
+        },
+        {
+          "nombre": "OMS · Estimaciones de mortalidad y salud mundial",
+          "url": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates"
+        }
+      ]
+    },
+    {
+      "seccion": "Salud mental",
+      "lugar": "Ginebra · 2 de octubre de 2026",
+      "titulo": "Depresión +20 % y ansiedad +45 % entre 2019 y 2023: 110 millones de años de vida saludable perdidos",
+      "sumario": "La OMS cuantifica el costo de la salud mental tras la pandemia. En las Américas, los trastornos por consumo de drogas muestran los mayores aumentos de riesgo de muerte y pérdida de años saludables.",
+      "texto": [
+        "Según las estimaciones, la tasa estandarizada por edad de años de vida ajustados por discapacidad aumentó cerca de 20 % en los trastornos depresivos y cerca de 45 % en los de ansiedad entre 2019 y 2023. Juntos suponen 110 millones de años de vida saludable perdidos en 2023.",
+        "En la Región de las Américas, los trastornos por consumo de drogas registran los mayores aumentos de riesgo de mortalidad y de pérdida de años saludables; en el Pacífico Occidental bajan de forma sustancial. La nota de la OMS no explica las causas del aumento ni distingue entre mayor carga real y mayor diagnóstico, y conviene no atribuirlo solo a la pandemia sin esa distinción."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS",
+          "url": "https://www.who.int/news/item/02-10-2026-new-who-estimates-show-changing-global-health-landscape"
+        }
+      ]
+    },
+    {
+      "seccion": "Sistemas de salud y protección social",
+      "lugar": "Washington · propuesta publicada el 10 de abril de 2026",
+      "titulo": "CMS propone que la autorización previa de medicamentos sea electrónica, con plazos de 24 y 72 horas",
+      "sumario": "La propuesta extiende a los fármacos las reglas de interoperabilidad y autorización previa que ya existen para otros servicios. Obliga a motivar cada denegación y a publicar métricas.",
+      "texto": [
+        "Según la ficha de CMS, la propuesta (CMS-0062-P) aplica a Medicare Advantage, Medicaid y CHIP, planes gestionados y aseguradoras del mercado de salud, e incorpora los planes de pequeños grupos del programa SHOP federal. Desde el 1 de octubre de 2027, los pagadores deberían admitir la autorización previa electrónica de fármacos con estándares técnicos de NCPDP y HL7 FHIR.",
+        "Plazos propuestos: 24 horas para fármacos en Medicaid y CHIP; 72 horas ordinarias y 24 urgentes en los planes del mercado. Los pagadores deberían informar el motivo concreto de cada denegación y publicar métricas de autorización previa de fármacos y de otros servicios. El cumplimiento llegaría a 24 meses tras la norma definitiva (36 para planes pequeños).",
+        "Es una propuesta, no una norma vigente: su contenido puede cambiar tras el periodo de comentarios. Esta nota se basa en el resumen de la ficha de CMS; no revisamos el texto completo del Registro Federal."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CMS",
+          "url": "https://www.cms.gov/newsroom/fact-sheets/2026-cms-interoperability-standards-prior-authorization-drugs-proposed-rule"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de la inteligencia artificial",
+      "lugar": "Estados Unidos · análisis de mayo de 2026",
+      "titulo": "Estados de EE. UU. legislan la IA en salud: en varios, un algoritmo no podrá ser el único fundamento para negar atención",
+      "sumario": "Alabama, Indiana, Washington y Maryland regulan el uso de IA en autorizaciones y reclamaciones; Maine, Oregon, Idaho, Nebraska, Tennessee y Delaware ponen límites a la IA clínica y a los chatbots.",
+      "texto": [
+        "Según el análisis de Holland & Knight, Indiana (HB 1271, vigente desde julio de 2026) prohíbe usar la IA como único fundamento para rechazar reclamaciones; Washington (SB 5395) exige que profesionales licenciados revisen las determinaciones adversas; Alabama (SB 63, efectiva en octubre de 2026) exige decisiones basadas en la historia clínica y certificación anual de no discriminación; Maryland (HB 1563) exige reportes trimestrales de decisiones adversas e informar si hubo IA.",
+        "En la práctica clínica, Maine (HB 2082) prohíbe a los profesionales de salud mental usar IA para comunicaciones terapéuticas o decisiones de tratamiento; Oregon (SB 1546) exige detectar ideación suicida y protecciones reforzadas a menores, con derecho de acción privada; Idaho y Nebraska exigen revelar que se habla con una IA y prohíben que los chatbots se presenten como servicio de salud mental profesional; Delaware impide que entidades no humanas obtengan licencia sanitaria. Utah mantiene un «sandbox» donde la IA renueva recetas rutinarias a pacientes crónicos bajo supervisión.",
+        "El principio común, dice el análisis: la IA puede asistir las operaciones, pero los aseguradores no pueden depender solo de ella para negar atención. Es un documento de mayo; no verificamos cambios posteriores en cada estado."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Holland & Knight",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/05/states-continue-efforts-to-regulate-ai-in-healthcare"
+        }
+      ]
+    },
+    {
+      "seccion": "América Latina y el Caribe",
+      "lugar": "Santo Domingo · 3 de octubre de 2026",
+      "titulo": "República Dominicana: 26 imputados en investigación por presunta facturación a SeNaSa de servicios no prestados",
+      "sumario": "La «Operación Cobra 2.0-A» investiga más de 40 millones de pesos (unos 670.000 dólares), según la Fiscalía citada por Prensa Latina. El país destina cerca de 4,9 % del PIB a salud.",
+      "texto": [
+        "Según Prensa Latina, el presunto esquema habría usado autorizaciones y documentación de servicios médicos para cobrar a SeNaSa, la aseguradora pública, por prestaciones no realizadas. La Fiscalía cuantificó más de 40 millones de pesos; hay 26 imputados, entre médicos y prestadores. El juez Rigoberto Sena impuso prisión preventiva de 18 meses a 8, arresto domiciliario a 9 y otras medidas a 9; el expediente fue declarado complejo. La investigación continúa y forma parte de un caso más amplio que ya alcanzó a un exdirector ejecutivo de SeNaSa.",
+        "Como contexto, el panel de datos de la OMS indica que el país, de ingreso medio-alto, tenía 11,3 millones de habitantes en 2023 y gastó 4,92 % del PIB en salud en 2021. La página país de la OMS ofrece pocos indicadores propios y remite a la OPS. Los hechos son presuntos hasta que haya sentencia, y la cifra no dice qué parte del gasto se pierde en total."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Prensa Latina",
+          "url": "https://www.prensa-latina.cu/2026/10/03/fraude-contra-aseguradora-de-salud-vuelve-a-marcar-agenda-dominicana/"
+        },
+        {
+          "nombre": "OMS · República Dominicana",
+          "url": "https://www.who.int/countries/dom"
+        },
+        {
+          "nombre": "OMS · panel de datos",
+          "url": "https://data.who.int/countries/214"
+        }
+      ]
+    },
+    {
+      "seccion": "Equidad y determinantes sociales",
+      "lugar": "Gaza · 3 de octubre de 2026",
+      "titulo": "La OMS alerta de «consecuencias devastadoras» por los retrasos en la entrada de ayuda médica a Gaza",
+      "sumario": "Casi un año después de un frágil alto el fuego, solo un cruce permite el ingreso de ayuda, según la OMS. Israel sostiene que impide el paso de artículos de posible uso militar.",
+      "texto": [
+        "La representante de la OMS en los territorios palestinos, Reinhilde Van de Weerdt, dijo (2-3 de octubre) que el ingreso de ayuda humanitaria a Gaza a través de Israel está marcado por «retraso tras retraso». Según Al Jazeera, solo el cruce de Kerem Shalom permite el ingreso de ayuda y otros cuatro puntos siguen cerrados. Según Gulf Today, los suministros médicos esperan en promedio 74 días de autorización, y el sistema es descrito como «laborioso, lento y sin resultados garantizados».",
+        "Las cifras de la OMS citadas por esos medios: cerca del 87 % de los medicamentos se aprueba y alrededor del 1 % se rechaza; el equipamiento médico estándar tiene tasas de aprobación menores, con rechazos frecuentes de rayos X, equipos de esterilización y repuestos de tomógrafos. Un envío de prótesis fue rechazado cuatro veces en seis meses. Van de Weerdt pidió que los medicamentos esenciales no se traten como de «doble uso».",
+        "Gulf Today recoge que Israel afirma que impide la entrada de artículos con posible uso militar y que Hamas planea más violencia. Ninguno de los tres textos consultados (Al Jazeera, Gulf Today y CTV) incluye una respuesta específica de Israel o de COGAT a estas declaraciones. No localizamos el texto primario de la OMS, por lo que las cifras deben leerse como citadas por la prensa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/10/3/who-warns-of-devastating-consequences-due-to-delayed-aid-entry-into-gaza"
+        },
+        {
+          "nombre": "Gulf Today",
+          "url": "https://www.gulftoday.ae/news/2026/10/03/delay-after-delay-marks-aid-to-gaza-medical-supplies-take-2-months-to-be-cleared-says-who"
+        },
+        {
+          "nombre": "CTV News",
+          "url": "https://www.ctvnews.ca/world/israel-hamas-war/article/who-decries-delays-getting-aid-into-gaza/"
+        }
+      ]
+    },
+    {
+      "seccion": "Equidad y determinantes sociales",
+      "lugar": "Europa Occidental · 1–2 de octubre de 2026",
+      "titulo": "Más de 34.600 muertes por calor en cinco países europeos en el verano más cálido registrado",
+      "sumario": "Alemania, Francia, España, Reino Unido y Bélgica suman las cifras de exceso de mortalidad de sus agencias nacionales. La suma no es estrictamente comparable.",
+      "texto": [
+        "Según Business Standard: Alemania, unas 16.000; Francia, 7.824; España, 5.805; Reino Unido, 2.877 (solo mayo-junio); Bélgica, 2.112. La temperatura media fue 2,5 °C superior a la base 1991-2020, y 60 % de la región superó los 30 °C durante 17 días, frente a 11 en 2003.",
+        "Son estimaciones de exceso de mortalidad, no recuentos, con métodos y períodos distintos. La nota no desagrega las cifras por edad, vivienda o ingreso, por lo que no permite ver quién resultó más afectado."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/heat-deaths-in-western-europe-top-34-600-during-warmest-summer-ever-126100200210_1.html"
+        }
+      ]
+    },
+    {
+      "seccion": "Bioética clínica y final de la vida",
+      "lugar": "Lourdes / Melbourne · 27 de septiembre – 2 de octubre de 2026",
+      "titulo": "El papa en Lourdes rechaza normalizar la eutanasia; en Victoria, las solicitudes de muerte asistida suben cerca de 40 %",
+      "sumario": "León XIV dijo que «lo legal no es necesariamente moral». El informe anual del estado australiano muestra un aumento fuerte, con cifras que los medios usan de maneras distintas.",
+      "texto": [
+        "Según El Comercio, León XIV dijo en Lourdes que es «imposible» considerar normales la eutanasia y el suicidio asistido, y a peregrinos con discapacidad y enfermedad: «No son una carga; son el corazón palpitante de nuestra humanidad». El contexto es la ley francesa aprobada en julio.",
+        "Según CathNews, 1.156 victorianos solicitaron asistencia para morir en 2025-26, casi 40 % más que el año anterior; estas muertes fueron el 1,1 % de todas las defunciones del estado. LifeNews cita 512 muertes, de ellas 140 por eutanasia administrada por el médico.",
+        "Hay disputa de cifras: titulares provida hablan de «400 %», pero LifeNews mismo explica que compara 2019-20 con 2025-26 y que el aumento en cinco años es de 153 %. Además, «solicitudes» y «muertes» son magnitudes distintas. Ambas fuentes son de línea confesional o provida; conviene verificar con el informe de la Junta de Revisión."
+      ],
+      "fuentes": [
+        {
+          "nombre": "El Comercio",
+          "url": "https://elcomercio.pe/mundo/europa/papa-leon-xiv-afirma-en-lourdes-que-es-imposible-considerar-la-eutanasia-como-algo-normal-francia-ultimas-noticia/"
+        },
+        {
+          "nombre": "CathNews",
+          "url": "https://cathnews.com/2026/10/02/assisted-dying-numbers-surge-and-likely-to-continue-climbing/"
+        },
+        {
+          "nombre": "LifeNews",
+          "url": "https://www.lifenews.com/2026/09/30/australia-sees-400-increase-in-euthanasia-deaths-as-it-follows-canada/"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de la inteligencia artificial",
+      "lugar": "Washington · 1 de octubre de 2026",
+      "titulo": "Seis empresas de IA firman en la Casa Blanca un compromiso voluntario de una página",
+      "sumario": "Anthropic, OpenAI, Google, Meta, xAI y Nvidia prometen controles internos, auditores independientes y comités de seguridad. No hay sanciones previstas y el organismo de estándares lo dirigirá la propia industria.",
+      "texto": [
+        "Según Fortune, el «Joint Commitment on Frontier Responsibilities» fue firmado durante un almuerzo en la Casa Blanca por los directivos de las seis empresas. Exige controles internos para vigilar riesgos de ciberseguridad, bioseguridad y químicos; auditores externos independientes; y comités de seguridad a nivel de junta directiva.",
+        "El texto prevé un organismo de estándares de seguridad dirigido por la industria a fines de 2026 o inicios de 2027. El artículo cita además una estimación de McKinsey según la cual 11 millones de trabajadores estadounidenses tendrían que cambiar de ocupación hacia 2035, y que el super PAC Leading the Future tiene más de 100 millones de dólares comprometidos.",
+        "Fortune añade que la Comisión Federal de Comercio abrió por esos días una investigación sobre agentes de IA; las fuentes no coinciden en si fue un día antes o después del almuerzo."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Fortune",
+          "url": "https://fortune.com/2026/10/01/trump-ai-regulation-luncheon-huang-amodei-pichai-brockman-zuckerberg-musk-joint-committment-frontier-responsibilities"
+        }
+      ]
+    },
+    {
+      "seccion": "Justicia social y financiamiento",
+      "lugar": "Cambridge / Washington · 29 de septiembre – 2 de octubre de 2026",
+      "titulo": "La IA todavía no produce despidos masivos, pero el empleo de entrada ya se estrecha",
+      "sumario": "Harvard señala desempleo estable en EE. UU., pero ofertas de nivel inicial 73 % más bajas en cuatro años. El último informe de empleo muestra pérdidas en finanzas e información que la prensa vincula a la IA.",
+      "texto": [
+        "La Harvard Gazette (29 de septiembre) resume: desempleo cercano a 4,1 % y estable; ofertas de empleo de nivel inicial 73 % más bajas en cuatro años; 41 % de las tareas, automatizables o aumentables; y solo un tercio de los pilotos de IA de las empresas, exitosos. Doug Elmendorf advierte que lo observado tiene «muy poco poder predictivo» a cinco años.",
+        "CNN, con datos del BLS (2 de octubre), informa que finanzas perdió 7.000 empleos en septiembre y 129.000 desde mayo de 2025; información perdió 10.000 en septiembre y 376.000 desde fines de 2022. Gregory Daco dijo que «no se ve tanto como despidos masivos sino como contratación más selectiva».",
+        "La causalidad entre IA y empleo es una interpretación de los economistas citados, no un dato del BLS. Hay otros factores posibles, y los dos indicadores —ofertas de nivel inicial y pérdidas sectoriales— no miden lo mismo."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/story/2026/09/why-ai-hasnt-triggered-mass-layoffs-yet/"
+        },
+        {
+          "nombre": "CNN en español (vía ABC17)",
+          "url": "https://abc17news.com/cnn-spanish/2026/10/02/la-huella-de-la-ia-es-visible-en-el-ultimo-informe-de-empleo-desaparecieron-puestos-en-los-sectores-tecnologico-y-financiero/"
+        }
+      ]
+    },
+    {
+      "seccion": "América Latina y el Caribe",
+      "lugar": "Bogotá · 1 de octubre de 2026",
+      "titulo": "Piden a la Corte Constitucional evaluar si la conducta del presidente del Senado afectó la validez de la reforma pensional",
+      "sumario": "Un fallo en primera instancia halló a Iván Name responsable de tráfico de influencias. Mientras tanto, Colpensiones pide aplazar un año la entrada en vigor de la ley.",
+      "texto": [
+        "Según Infobae, el vicepresidente de la Cámara, Simón Molina, pidió a la Corte revisar si la conducta del senador Iván Name incidió en el trámite de la Ley 2381 de 2024. El 25 de septiembre, el Consejo de Estado, en primera instancia, lo halló responsable de tráfico de influencias. En 14 de las 16 sesiones del Senado sobre la reforma, Name no dirigió la plenaria o cedió su conducción. Molina no pide anular la ley: pide evaluar si hubo efecto material en votaciones, quórum o deliberación.",
+        "Por su parte, Colpensiones solicitó trasladar la vigencia del 1 de abril de 2027 al 1 de abril de 2028, aduciendo que debe migrar millones de historias laborales y coordinar sistemas con administradoras privadas, empleadores y entidades financieras. La Sala Plena revisará la petición, según Cambio; mientras no decida, sigue vigente abril de 2027.",
+        "El fallo es apelable y la Corte ya había declarado constitucional la mayor parte de la reforma (Sentencia C-264 de 2026, según El Tiempo). La petición de Colpensiones es operativa, no de constitucionalidad."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/10/01/piden-a-la-corte-constitucional-revisar-si-la-conducta-de-ivan-name-incidio-en-la-validez-de-la-reforma-pensional/"
+        },
+        {
+          "nombre": "El Tiempo",
+          "url": "https://www.eltiempo.com/economia/colpensiones-pide-a-la-corte-constitucional-aplazar-un-ano-la-entrada-en-vigencia-de-la-reforma-pensional-3588126"
+        },
+        {
+          "nombre": "Cambio",
+          "url": "https://cambiocolombia.com/justicia/articulo/2026/9/la-sala-plena-de-la-corte-constitucional-revisara-la-fecha-de-entrada-en-vigencia-de-la-reforma-pensional"
+        }
+      ]
+    },
+    {
+      "seccion": "América Latina y el Caribe",
+      "lugar": "Bogotá / Ciudad de México · 28–30 de septiembre de 2026",
+      "titulo": "Colombia pierde 126.000 empleos en un año; en México, 55 % de los ocupados trabaja en la informalidad",
+      "sumario": "El desempleo colombiano llegó a 9,4 % en agosto. México suma 60,7 millones de ocupados, pero 33,4 millones sin protección formal.",
+      "texto": [
+        "El DANE reportó (30 de septiembre) desempleo de 9,4 % en agosto de 2026, frente a 8,6 % un año antes. Los ocupados bajaron de 23,8 a 23,6 millones. La participación cayó de 63,9 % a 63,3 %. Quibdó tuvo la tasa más alta (23,8 %). Los mayores recortes fueron en industria, artes y agricultura; entre los más afectados, jornaleros y empleadas domésticas.",
+        "En México, según Publimetro con datos de agosto, hay 60,7 millones de ocupados, 1,2 millones más que un año antes, con desocupación de 3 %. Pero 33,4 millones, el 55 %, trabajan en la informalidad. Entre los trabajadores de plataformas, los que ganan lo suficiente para registrarse en el IMSS bajaron de 247.900 en julio a 199.454 en agosto. Las cifras de reducción de jornada a 40 horas y de salario mínimo son oficiales según el medio y no las contrastamos con el INEGI."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae (DANE)",
+          "url": "https://www.infobae.com/colombia/2026/09/30/subio-el-desempleo-en-colombia-subio-mas-del-9-en-agosto-hubo-126000-ocupados-menos-que-en-el-mismo-mes-de-2025-segun-el-dane/"
+        },
+        {
+          "nombre": "Publimetro",
+          "url": "https://www.publimetro.com.mx/nacional/2026/09/28/mexico-suma-607-millones-de-ocupados-55-esta-en-informalidad/"
+        }
+      ]
+    },
+    {
+      "seccion": "América Latina y el Caribe",
+      "lugar": "Lima · 30 de septiembre – 2 de octubre de 2026",
+      "titulo": "Perú: un nuevo proyecto propone el noveno retiro extraordinario de AFP, de hasta 4 UIT",
+      "sumario": "La propuesta busca una excepción temporal a la reforma previsional de 2024 por el impacto de El Niño. Es solo un proyecto, sin aprobación.",
+      "texto": [
+        "La diputada Catherine Palomino propone, según RPP, un retiro de hasta 4 UIT (unos 22.000 soles) en cuatro pagos mensuales, con 90 días de solicitud. Lo justifica por el impacto económico de El Niño costero. Entre 2020 y 2024 se aprobaron ocho retiros por más de 115.000 millones de soles.",
+        "El propio proyecto admite que reduce los ahorros para la jubilación y advierte posibles impactos fiscales por las prestaciones garantizadas por el Estado. No pudimos verificar la fecha exacta de la nota ni la reacción del Banco Central, que otros titulares vinculan al proyecto."
+      ],
+      "fuentes": [
+        {
+          "nombre": "RPP",
+          "url": "https://rpp.pe/economia/economia/retiro-afp-de-hasta-s-22000-por-el-nino-asi-busca-el-proyecto-sortear-la-prohibicion-de-la-reforma-de-pensiones-noticia-1710470"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "Contrapunto: los compromisos voluntarios de la industria de la IA, ¿primer paso o sustituto de la regulación?",
+    "intro": "El almuerzo del 1 de octubre reabre una discusión antigua en política pública: cuando un sector promete vigilarse a sí mismo, ¿se está construyendo la base de una norma futura o se está llenando el espacio que ocuparía? La pregunta no es nueva, pero la concentración de poder de los firmantes le da otra escala.",
+    "a": {
+      "titulo": "Es un primer paso que de otro modo no existiría",
+      "cuerpo": [
+        "El texto contiene elementos que no eran habituales en un acuerdo de este tipo: auditores externos independientes, comités de seguridad a nivel de junta directiva y un reconocimiento explícito de riesgos cibernéticos, biológicos y químicos. Poner esos compromisos por escrito, con las firmas de seis directivos, crea un criterio concreto contra el cual contrastar su conducta, algo que un discurso general no ofrece.",
+        "Un compromiso voluntario no excluye el control público. Según Fortune, la Comisión Federal de Comercio abrió por esos días una investigación sobre agentes de IA, lo que indica que ambos mecanismos pueden coexistir. Además, quien incumple un compromiso firmado queda más expuesto que quien nunca lo asumió, aunque las consecuencias legales concretas no las evaluamos aquí.",
+        "En un contexto en el que no hay una ley federal específica, un estándar redactado por quienes conocen los sistemas puede tener una calidad técnica que una norma improvisada no alcanzaría. Algunos estándares técnicos de origen sectorial se han incorporado después a normas exigibles; que ocurra aquí es una posibilidad, no una certeza. La alternativa realista a este compromiso, dirían sus defensores, no es una ley estricta inmediata, sino la ausencia de cualquier marco."
+      ]
+    },
+    "b": {
+      "titulo": "Es un marco que depende de que los regulados lo cumplan",
+      "cuerpo": [
+        "El compromiso es voluntario, no prevé sanciones y encarga la elaboración de estándares a un organismo dirigido por la propia industria, con un calendario amplio («fines de 2026 o inicios de 2027»). Quienes lo critican señalan que, sin un tercero con capacidad de sancionar, el cumplimiento depende de la reputación y de la buena fe de los firmantes.",
+        "La literatura sobre regulación describe riesgos asociados a que el sector participe en el diseño de las reglas que lo rigen, como la captura regulatoria. Esos riesgos no equivalen a que ocurran aquí, pero la configuración institucional justifica pedir garantías de independencia: quién nombra, quién financia y quién puede sancionar.",
+        "También señalan que lo firmado y la influencia política pueden ir por caminos distintos. Fortune informa que un super PAC del sector tiene más de 100 millones de dólares comprometidos; el artículo no establece que ese dinero esté dirigido contra la regulación, y ese vínculo debe verificarse antes de afirmarlo. Para este lado del debate, la prueba del compromiso será qué hace cada firmante cuando una norma vinculante le cueste algo."
+      ]
+    },
+    "cierre": "Ambas posiciones aceptan que un compromiso firmado vale más que ninguno. Difieren en si ese valor es el piso de una norma o su techo, y en cuánto pesa la independencia de quien lo hace exigible. El texto no resuelve esa pregunta; la resolverá la práctica de los próximos meses. La tertulia queda abierta."
+  },
+  "ensayo": {
+    "titulo": "Pensiones para un trabajo que cambia: cuando el sistema asume lo que el mercado ya no garantiza",
+    "bajada": "Esta semana llegaron, desde tres países, noticias aparentemente sin relación: una reforma pensional con fecha incierta, un retiro de ahorros por proyecto de ley y un informe de empleo que cuenta puestos perdidos. Juntas dibujan un mismo problema de diseño.",
+    "cuerpo": [
+      "Los sistemas de pensiones que dependen de aportes sobre el salario descansan en una hipótesis que rara vez se enuncia: que la mayoría de la gente tendrá un empleo formal estable durante décadas. Cuando esa hipótesis se debilita, el sistema no falla de golpe; se vuelve, de forma gradual, un sistema para quienes tienen la fortuna de estar dentro. Las noticias de la semana permiten ver tres caras de esa fragilidad, en tres países distintos.",
+      "La primera es Colombia. El 30 de septiembre el DANE informó un desempleo de 9,4 % en agosto, con 126.000 ocupados menos que un año antes y una participación laboral que cayó de 63,9 % a 63,3 %. Esa misma semana, la Corte Constitucional recibió una petición de Colpensiones para aplazar un año la entrada en vigor de la reforma pensional —de abril de 2027 a abril de 2028— y otra, del vicepresidente de la Cámara, para evaluar si la conducta del presidente del Senado que tramitó la ley afectó su validez. Son tres hechos distintos con una raíz común: una reforma diseñada para ampliar la cobertura se aplicará sobre un mercado de trabajo que, en ese momento, expulsa gente. Ningún aplazamiento resuelve eso; solo lo posterga.",
+      "La segunda cara es México. Con 60,7 millones de ocupados y desocupación de 3 %, las cifras agregadas parecen sanas, pero 33,4 millones —el 55 %— trabajan en la informalidad, es decir, fuera de la lógica contributiva que sostiene una pensión. Entre los trabajadores de plataformas, los que ganan lo suficiente para registrarse en el IMSS bajaron de 247.900 a 199.454 en un mes. Un sistema que depende de registrar el ingreso se enfrenta a un trabajo cuyo ingreso, por diseño, es difícil de registrar.",
+      "La tercera es Perú, donde un proyecto propone un noveno retiro extraordinario de las AFP, de hasta cuatro UIT, esta vez por El Niño. Los ocho anteriores sacaron más de 115.000 millones de soles de las cuentas de jubilación. El texto mismo reconoce que reduce los ahorros del retiro. Aquí el problema es el inverso: cuando el sistema no ofrece otra red de seguridad, el ahorro previsional se convierte en la única reserva de emergencia, y se gasta antes de que llegue la vejez para la que se constituyó.",
+      "Sobre este fondo conviene mirar el informe de empleo estadounidense del 2 de octubre y el trabajo de Harvard del 29 de septiembre. Los datos son ambiguos y así hay que decirlo: el desempleo se mantiene en torno a 4,1 %, no hay evidencia de despidos masivos por inteligencia artificial, y la causalidad entre IA y pérdidas sectoriales es, por ahora, una interpretación de economistas. Pero las ofertas de empleo de nivel inicial son 73 % más bajas que hace cuatro años, y quienes no entran al empleo formal en sus primeros años no empiezan a cotizar. Si el cambio tecnológico terminara estrechando de manera persistente esa puerta de entrada, uno de sus posibles efectos sobre las pensiones aparecería con décadas de rezago. Es una hipótesis, no una conclusión de los datos citados.",
+      "No es un argumento contra las reformas pensionales ni contra la tecnología. Es un argumento sobre el orden de las preguntas: antes de discutir cuánto se cotiza, a qué edad y con qué tasa de reemplazo, conviene preguntar quién estará cotizando, y qué hacemos con quienes no. Los pilares no contributivos, las pensiones básicas y la formalización de las plataformas son respuestas conocidas; lo que cambia es la urgencia con que las exige un mercado que se mueve más rápido que el calendario legislativo.",
+      "La tentación, en estos casos, es leer cada noticia por separado: un aplazamiento administrativo, un proyecto populista, una estadística de empleo. Leídas juntas, indican que el contrato social previsional, tal como se diseñó en el siglo XX, está siendo puesto a prueba por un siglo XXI donde el trabajo cambia de forma antes de que el sistema cambie de reglas. La pregunta bioética de fondo, la de a quién se protege cuando el sistema no alcanza, está ya sobre la mesa."
+    ],
+    "firma": "Redacción TvBioética · Los artículos de reflexión buscan abrir discusión, no cerrarla. Las respuestas se publican en la edición siguiente."
+  },
+  "concepto": {
+    "termino": "Captura regulatoria",
+    "definicion": "Situación en la que un organismo creado para regular un sector termina actuando en favor de los intereses de ese sector, ya sea por dependencia de su información técnica, por la circulación de personas entre regulador y regulados, o porque la propia industria diseña las reglas que dice acatar. Fue descrita por la economía política desde mediados del siglo XX y se discute hoy, sobre todo, en finanzas, farmacia y tecnología.",
+    "porque": "Aparece esta semana porque el compromiso firmado en la Casa Blanca prevé que el organismo de estándares de seguridad de la IA sea dirigido por la propia industria. Esta configuración presenta uno de los riesgos clásicos asociados a la captura regulatoria, aunque por sí sola no permite afirmar que exista captura: sus defensores sostienen que puede ser el primer paso hacia un estándar exigible. El criterio útil: preguntar quién nombra, quién financia y quién puede sancionar."
+  },
+  "radar": [
+    {
+      "cuando": "25 de octubre",
+      "titulo": "Posible segunda vuelta de las elecciones presidenciales en Brasil",
+      "detalle": "Según el calendario del Tribunal Superior Electoral, la segunda vuelta se celebraría el último domingo de octubre solo si ningún candidato obtiene mayoría en la primera, el 4 de octubre."
+    },
+    {
+      "cuando": "1 de abril de 2027",
+      "titulo": "Entrada en vigor de las disposiciones declaradas exequibles de la reforma pensional colombiana",
+      "detalle": "Fecha fijada en la sentencia C-264 de 2026 de la Corte Constitucional. Colpensiones ha pedido trasladarla a 2028 y la Sala Plena revisará la solicitud."
+    },
+    {
+      "cuando": "1 de octubre de 2027",
+      "titulo": "Fecha propuesta por CMS para la autorización previa electrónica de fármacos",
+      "detalle": "Aplica solo si la propuesta se convierte en norma definitiva; según la ficha de CMS, hoy es una propuesta en trámite."
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "Why health equity?",
+      "autor": "Amartya Sen, Health Economics",
+      "donde": "2002",
+      "url": "https://econpapers.repec.org/RePEc:wly:hlthec:v:11:y:2002:i:8:p:659-666",
+      "nota": "Un ensayo clásico para pensar qué significa que la salud sea justa, más allá de que haya acceso a servicios. Útil para leer las cifras de esta edición."
+    },
+    {
+      "titulo": "The Belmont Report",
+      "autor": "Comisión Nacional para la Protección de Sujetos Humanos de Investigación, EE. UU.",
+      "donde": "1979",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+      "nota": "Respeto por las personas, beneficencia y justicia: el texto fundacional de la ética de la investigación, breve y todavía vigente."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>

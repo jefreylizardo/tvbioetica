@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-11-15-edicion-10.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-11-15-edicion-10.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 10,
+  "fecha": "Domingo 15 de noviembre de 2026",
+  "proxima": "Domingo 22 de noviembre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "¿Puede llamarse justa una decisión cuando quienes cargan con sus costos no tienen voz en ella?",
+  "preguntaBajada": "En Antalya, los países más expuestos al clima piden que la financiación para adaptarse sea un compromiso con plan de entrega; un informe de Stanford advierte que miles de millones de personas viven los efectos de la IA sin participar en su rumbo; y el Latinobarómetro registra que tres de cada cuatro latinoamericanos no se sienten representados por su parlamento. Son hechos distintos y esta edición no sostiene que estén conectados. Los reúne una pregunta política antes que técnica: quién decide, y quién paga.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "COP31: la adaptación divide la primera semana",
+      "texto": "Según Climate Home News, al 14 de noviembre no se había adoptado ninguna decisión; África pide triplicar la financiación para adaptación hasta al menos 120.000 millones de dólares anuales en 2035."
+    },
+    {
+      "titulo": "ONU Mujeres: clima y pobreza femenina",
+      "texto": "En el peor escenario, el cambio climático podría empujar a 141 millones más de mujeres y niñas a la pobreza extrema hacia mediados de siglo. Es una proyección, no un dato observado."
+    },
+    {
+      "titulo": "Despidos «por IA»: el conteo y sus límites",
+      "texto": "Challenger contabiliza 121.401 recortes anunciados en EE. UU. atribuidos a la IA hasta octubre, pero en octubre fueron 1.265, el mínimo del año. El BLS informó 165.000 empleos nuevos y desempleo de 4,1 %."
+    },
+    {
+      "titulo": "Canadá: voluntades anticipadas para la ayuda médica para morir",
+      "texto": "El proyecto C-41, en primera lectura desde el 27 de octubre, permitiría solicitudes anticipadas ante enfermedades que hagan perder la capacidad y mantendría excluida la enfermedad mental como única causa."
+    }
+  ],
+  "portada": {
+    "seccion": "Clima, salud y desigualdad",
+    "titulo": "COP31 a mitad de camino: la adaptación, la salud y la pregunta de quién financia a los más expuestos",
+    "sumario": "Fuentes: Noticias ONU y OMS (primarias) para la apertura y los mensajes de salud; Climate Home News y Daily Maverick (secundarias) para el estado de la negociación al 14 y 15 de noviembre.",
+    "cuerpo": [
+      "La 31.ª Conferencia de las Partes de la Convención Marco de las Naciones Unidas sobre el Cambio Climático (COP31) se abrió el 9 de noviembre en Antalya (Türkiye) y cierra el 20. Según Noticias ONU, asisten casi 200 países, la presidencia turca está a cargo de Murat Kurum y la negociación la conduce Australia, con Chris Bowen, en virtud de una copresidencia acordada en la COP30. La conferencia no busca un gran acuerdo nuevo, sino convertir compromisos existentes en acciones. El secretario ejecutivo de la CMNUCC, Simon Stiell, dijo que el progreso «no es ni lo bastante rápido ni lo bastante justo».",
+      "La salud es una de las diez áreas prioritarias de la agenda de acción. Según el documento informativo de la OMS para la COP31 (3 de noviembre), entre 3.300 y 3.600 millones de personas viven en contextos muy vulnerables al cambio climático, y ampliar seis acciones prioritarias de clima y salud podría salvar 1,6 millones de vidas al año con un retorno estimado de unos 24 dólares por cada dólar invertido. Son estimaciones del organismo cuya metodología no revisamos. La OMS pide aplicar el Plan de Acción de Salud de Belém (COP30) y presentó la nueva Iniciativa de Antalya para la Resiliencia Sanitaria, de la que aún no conocemos financiamiento ni socios.",
+      "El nudo de la primera semana es la financiación para la adaptación. Según Climate Home News (14 de noviembre), ninguna decisión había sido adoptada y el borrador de decisión general seguía siendo «una lista de deseos». La prioridad del Grupo Africano es triplicar la financiación para adaptación hasta «al menos 120.000 millones de dólares al año en 2035», mientras que un borrador sobre el objetivo global de adaptación propone revisar la meta financiera acordada en la COP30. Según Daily Maverick (15 de noviembre), la Unión Europea y otros países desarrollados prefieren discutir esa triplicación dentro del flujo general de financiación climática; el Grupo Africano teme que así se diluya en el objetivo de 300.000 millones. El medio no recoge una justificación explícita de la UE, y la acusación de «tácticas dilatorias» proviene de sus críticos.",
+      "Qué no sabemos: si habrá acuerdo sobre adaptación, cómo quedará el mecanismo de transición justa (descrito como débil por organizaciones de la sociedad civil, y como «integral» por Bowen) ni cuánto dinero llegará de hecho a los sistemas de salud. Las cifras de vulnerabilidad son globales; ninguna de las fuentes desagrega lo que ocurre en América Latina, salvo la mención de Noticias ONU a la sequía en Bolivia, donde, según cifras oficiales citadas, murieron más de 75.000 cabezas de ganado y hubo más de 114.000 familias afectadas."
+    ],
+    "fuentes": [
+      {
+        "nombre": "Noticias ONU · COP31 opens in Antalya: Can climate promises finally deliver results? (9 nov 2026)",
+        "url": "https://news.un.org/en/story/2026/11/1168763"
+      },
+      {
+        "nombre": "OMS · WHO at COP31: climate change and health briefing and key messages (3 nov 2026)",
+        "url": "https://www.who.int/publications/m/item/who-at-cop31--climate-and-health-briefing-and-key-messages"
+      },
+      {
+        "nombre": "Climate Home News · COP31 Bulletin Day 6 (14 nov 2026, secundaria)",
+        "url": "https://www.climatechangenews.com/2026/11/14/cop31-bulletin-day-6-limited-progress-as-ministers-arrive-in-antalya/"
+      },
+      {
+        "nombre": "Daily Maverick · Africa battles EU 'delaying tactics' at COP31 (15 nov 2026, secundaria)",
+        "url": "https://www.dailymaverick.co.za/article/2026-11-15-africa-battles-eu-delaying-tactics-at-cop31-over-120bn-climate-adaptation-lifeline/"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas para leer una negociación climática",
+    "puntos": [
+      "¿El compromiso tiene cifra, plazo y responsable, o solo intención?",
+      "¿Quién mide si el dinero llegó, y a quién: gobiernos, comunidades, sistemas de salud?",
+      "¿Los más expuestos estuvieron en la mesa cuando se redactó el texto, o solo en la foto?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "Desigualdad y género",
+      "lugar": "Mundo · ONU Mujeres en la COP31 (10 de noviembre)",
+      "titulo": "ONU Mujeres: el clima podría empujar a 141 millones más de mujeres y niñas a la pobreza extrema, en el peor escenario",
+      "sumario": "Fuente: Noticias ONU, servicio oficial de Naciones Unidas, sobre la hoja informativa de ONU Mujeres. No leímos la hoja informativa ni su metodología.",
+      "texto": [
+        "Según Noticias ONU, ONU Mujeres presentó en Antalya la hoja informativa «Igualdad de género en la era de la crisis climática». Estima que unos 1.500 millones de mujeres y niñas, más de una de cada tres, viven en «puntos críticos» climáticos, y que en el peor escenario el cambio climático podría llevar a 141 millones más a la pobreza extrema hacia mediados de siglo, con una trayectoria de 1,8 °C de calentamiento en 2050 si siguen las tendencias actuales.",
+        "La misma fuente cita asociaciones observadas: con datos de 24 países, un aumento de 1 °C en la temperatura media se asocia con que las mujeres pierdan un 34 % más de su ingreso total que los hombres; en 14 países, la sequía extrema prolongada se asoció con probabilidades un 21 % mayores de violencia sexual contra adolescentes y mujeres jóvenes; y en 24 de 46 países con datos, el matrimonio infantil era más frecuente en zonas más áridas. Además, el 73 % de los planes climáticos nacionales reconoce riesgos para mujeres y niñas, pero poco más de uno de cada tres los aborda de forma integral, y solo el 4 % de la ayuda oficial al desarrollo para el clima prioriza la igualdad de género.",
+        "Cómo leerlo: la cifra de 141 millones es una proyección de escenario; las demás son asociaciones, no efectos causales demostrados, y pueden reflejar pobreza, conflicto, normas sociales o falta de servicios. El artículo no explica cómo se seleccionaron los países. Lo que sí permite decir es que los planes climáticos que no miran la desigualdad de género dejan sin medir un riesgo que el propio sistema de Naciones Unidas considera relevante."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Noticias ONU · Climate crisis could push 141 million more women into extreme poverty (10 nov 2026)",
+          "url": "https://news.un.org/en/story/2026/11/1168770"
+        }
+      ]
+    },
+    {
+      "seccion": "IA y tecnología",
+      "lugar": "Mundo · Stanford HAI, informe AI100 (10 de noviembre)",
+      "titulo": "El informe AI100 advierte que miles de millones de personas viven los efectos de la IA sin voz sobre su rumbo",
+      "sumario": "Fuente: resumen publicado por Stanford HAI, que administra el proyecto. No leímos el informe completo.",
+      "texto": [
+        "Según Stanford HAI, el nuevo informe del Estudio de Cien Años sobre Inteligencia Artificial (AI100), elaborado por un panel dirigido por Michael Wooldridge (Universidad de Oxford), sostiene que «el mundo ha cambiado». Entre sus conclusiones: la carrera por modelos más grandes da paso a la eficiencia; la disrupción se extiende a las industrias creativas, el desarrollo de software y hasta la matemática; la ciencia se acelera; la inversión no tiene precedentes, los centros de datos presionan el suministro energético y elevan emisiones, y el beneficio económico agregado todavía no se ve con claridad, lo que alimenta el temor a una burbuja.",
+        "El informe, según el mismo resumen, afirma que la IA ya se ha usado en la selección de objetivos de combate sin supervisión humana, lo que tensiona el derecho humanitario; que las imágenes, audios y videos sintéticos erosionan la confianza en la evidencia fotográfica; y que la gobernanza internacional está fragmentada y enmarcada en la seguridad nacional, sin compromisos exigibles. Pide tratar el rumbo de la IA como una elección colectiva, porque miles de millones de personas están afectadas y el público tiene poca participación.",
+        "Cómo leerlo: es la evaluación de un panel académico, no un consenso científico medido. Las afirmaciones sobre uso militar no se acompañan, en el resumen, de casos concretos que podamos verificar. Su valor para esta edición es otro: un grupo de investigadores del propio campo sitúa la falta de participación pública entre los problemas centrales, no entre los secundarios."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Stanford HAI · The World Has Changed: Insights From The New AI100 Report (10 nov 2026)",
+          "url": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report"
+        }
+      ]
+    },
+    {
+      "seccion": "Mercado laboral y IA",
+      "lugar": "Estados Unidos · BLS y Challenger, Gray & Christmas",
+      "titulo": "Despidos atribuidos a la IA: 121.401 anunciados en 2026, pero el mínimo del año llegó en octubre y el empleo creció",
+      "sumario": "Dos fuentes primarias: el informe de empleo del BLS (6 de noviembre) y el informe mensual de Challenger (5 de noviembre). Resolvemos así el dato que la edición 9 dejó pendiente de verificar.",
+      "texto": [
+        "Según la Oficina de Estadísticas Laborales (BLS), el empleo no agrícola de EE. UU. aumentó en 165.000 puestos en octubre y la tasa de desempleo se situó en 4,1 % (4,2 % en septiembre). Las cifras de agosto y septiembre se revisaron al alza en 84.000 en conjunto. Crecieron los servicios profesionales y empresariales (+70.000), la atención de salud (+42.000), transporte y almacenamiento (+25.000) y manufactura (+19.000). Unos 2 millones de personas, el 27,6 % de los desempleados, llevaban 27 semanas o más sin trabajo.",
+        "Según Challenger, Gray & Christmas, las empresas con sede en EE. UU. anunciaron 43.994 recortes en octubre; de ellos, 1.265 se atribuyeron a la IA, el menor total mensual del año. En lo que va de 2026 suman 121.401 recortes atribuidos a la IA, alrededor del 20 % del total, aunque las «condiciones económicas y de mercado» ya superan a la IA como primera razón del año. El total de recortes anunciados hasta octubre (617.189) es 44 % menor que en el mismo periodo de 2025.",
+        "Cómo leerlo: Challenger cuenta anuncios, no despidos confirmados, y registra la razón que da cada empresa; la propia consultora ha advertido que la frontera entre recortes por IA y otros es ambigua y que mencionar la IA puede resultar atractivo para los inversionistas. Un economista citado por HRD America sostiene que los datos laborales no muestran el desplazamiento masivo que sugieren esos anuncios. Ninguna de estas fuentes permite concluir cuánto empleo destruye o crea la IA; sí muestran que el relato empresarial y la estadística oficial no siempre coinciden."
+      ],
+      "fuentes": [
+        {
+          "nombre": "BLS · The Employment Situation — October 2026 (6 nov 2026)",
+          "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+        },
+        {
+          "nombre": "Challenger, Gray & Christmas · October Layoffs at Three-Year Low (5 nov 2026)",
+          "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/"
+        },
+        {
+          "nombre": "HRD America · AI blamed for 121,401 job cuts, but the labor data isn't buying it (secundaria)",
+          "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129"
+        }
+      ]
+    },
+    {
+      "seccion": "Seguridad social y pensiones",
+      "lugar": "Colombia · Ministerio de Hacienda, proyecto de decreto",
+      "titulo": "Colombia: Hacienda propone cambiar cómo se financian las rentas vitalicias de un salario mínimo",
+      "sumario": "Fuente secundaria (ConsultorSalud, 12 de noviembre), que resume el proyecto de decreto y su memoria justificativa del 10 de noviembre. Es un borrador, no una norma vigente.",
+      "texto": [
+        "Según ConsultorSalud, el Ministerio de Hacienda publicó un proyecto de decreto para cubrir el riesgo que enfrentan las aseguradoras cuando el salario mínimo sube más que lo previsto en las rentas vitalicias cuya mesada equivale a un salario mínimo. Las aseguradoras proyectarían los aumentos futuros con el promedio del crecimiento real de la productividad de los diez años anteriores (con piso de cero), en lugar del componente ligado a la inflación adoptado en 2025. Cuando el salario mínimo real crezca más que esa tasa, la Nación pagaría la diferencia, ya sea cubriendo el capital necesario o pagando cada año y constituyendo una reserva, según la disponibilidad presupuestal.",
+        "La misma fuente indica que el decreto reemplazaría las disposiciones sobre el deslizamiento del salario mínimo del Decreto 1833 de 2016, modificado por el Decreto 1485 de 2025, y que la regla legal de reajuste anual de las pensiones mínimas no cambiaría. La memoria del ministerio advierte que el método de 2025 podía elevar de forma significativa el capital requerido para estas pensiones y afectar el acceso a rentas vitalicias.",
+        "Qué no sabemos: el artículo no informa cuántos pensionados están en esta situación ni el costo fiscal estimado, y no recoge reacciones de aseguradoras, gremios o pensionados. Es un asunto técnico con una pregunta distributiva de fondo: quién absorbe el riesgo de que el salario mínimo crezca, si el asegurador, el afiliado o el Estado."
+      ],
+      "fuentes": [
+        {
+          "nombre": "ConsultorSalud · Pensiones de salario mínimo en Colombia: Hacienda plantea nuevas reglas (12 nov 2026, secundaria)",
+          "url": "https://consultorsalud.com/pensiones-de-salario-minimo-colombia"
+        }
+      ]
+    },
+    {
+      "seccion": "Bioética clínica y final de la vida",
+      "lugar": "Canadá · Proyecto de ley C-41 (primera lectura, 27 de octubre)",
+      "titulo": "Canadá propone permitir solicitudes anticipadas de ayuda médica para morir y cerrar la vía de la enfermedad mental",
+      "sumario": "Fuente primaria: texto de primera lectura en el sitio del Parlamento de Canadá. Es un proyecto, no una ley.",
+      "texto": [
+        "Según el texto publicado por el Parlamento de Canadá, el proyecto C-41 (Ley de salvaguardas de la ayuda médica para morir), presentado por el ministro de Justicia el 27 de octubre de 2026, establece que una persona no puede cumplir los criterios de elegibilidad sobre la base de una enfermedad mental, y modifica la ley de 2021 para que esa exclusión se mantenga. Tampoco podría hacerse una solicitud anticipada por enfermedad mental.",
+        "El proyecto crea las solicitudes anticipadas para personas que hayan perdido de forma irreversible la capacidad de consentir. La solicitud debe hacerse con capacidad, después de un diagnóstico de enfermedad grave e incurable que razonablemente pueda causar esa pérdida, con asistencia de un profesional, información sobre diagnóstico, pronóstico y alternativas de alivio, y depósito en un registro provincial. Para aplicarla se exigen, entre otros, manifestaciones clínicas que coincidan con las descritas, un declive avanzado e irreversible y un sufrimiento intolerable, además de la opinión escrita de un segundo profesional sin vínculos que afecten su objetividad.",
+        "Una salvaguarda llama la atención desde la bioética: si hay dudas sobre si palabras, sonidos o gestos de la persona expresan rechazo o resistencia, no puede procederse durante al menos 30 días, y cualquier rechazo claro pone fin a la elegibilidad bajo esa solicitud; los movimientos involuntarios al contacto no cuentan como rechazo. Qué no sabemos: si el proyecto se aprobará y con qué cambios, ni cómo se aplicaría en cada provincia, que debe tener su propio régimen vigente. Tratamos el final de la vida en las ediciones 7 y 8; aquí lo relevante es el conflicto entre la voluntad expresada antes y la persona que es hoy."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Parlamento de Canadá · Proyecto de ley C-41 (45-1), primera lectura",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-41/first-reading"
+        }
+      ]
+    },
+    {
+      "seccion": "Política y derechos",
+      "lugar": "Estados Unidos · elecciones del 3 de noviembre",
+      "titulo": "Referendos sobre aborto: Missouri, Nevada y Virginia respaldan el acceso; Idaho mantiene su prohibición",
+      "sumario": "Dos fuentes independientes con posiciones opuestas: el Instituto Guttmacher (favorable al derecho al aborto) y EWTN News (católica, contraria). Coinciden en los resultados; los porcentajes son de EWTN y no son definitivos.",
+      "texto": [
+        "Según el Instituto Guttmacher, en Missouri no prosperó la Enmienda 3, que habría prohibido el aborto con excepciones y revertido el derecho a la libertad reproductiva incorporado a la constitución estatal en 2024; en Nevada se aprobó la Pregunta 6, que consagra el derecho al aborto en la constitución y permite restricciones después de la viabilidad, en lo que fue la segunda votación exigida tras la de 2024; en Virginia se aprobó la Pregunta 1, que incorpora la libertad reproductiva (incluidos atención prenatal, anticoncepción, aborto, pérdida gestacional y fertilidad); y en Idaho no prosperó la Proposición 1, por lo que sigue vigente la prohibición total.",
+        "EWTN News coincide en los resultados y aporta porcentajes aproximados: más del 60 % a favor en Nevada, cerca del 55 % en contra en Missouri y alrededor de 56 % frente a 44 % en Idaho. Recoge la posición contraria: el arzobispo de Las Vegas calificó la medida de Nevada como una expansión «muy grave y dañina», los obispos de Virginia hicieron campaña por el «no» y grupos provida advirtieron que el término «individuos» podría abrir la puerta al aborto en menores sin regulación. Según EWTN, la validez de la enmienda de Virginia enfrenta impugnaciones judiciales pendientes.",
+        "Cómo leerlo: los resultados se produjeron en una jornada en la que, según proyecciones de CBS News, los demócratas obtuvieron el control de la Cámara de Representantes, con algunas contiendas aún sin resolver. Esta edición no atribuye los resultados de los referendos a esa elección ni al revés; la coincidencia no prueba relación."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Guttmacher Institute · Abortion rights win in three out of four states in 2026",
+          "url": "https://www.guttmacher.org/fact-sheet/abortion-rights-win-three-out-four-states-2026"
+        },
+        {
+          "nombre": "EWTN News · Abortion wins in 3 states amid major Democratic victories (4 nov 2026)",
+          "url": "https://www.ewtnnews.com/world/us/abortion-wins-in-3-states-amid-major-democratic-victories-across-u-s"
+        },
+        {
+          "nombre": "CBS News · 2026 House midterm election results",
+          "url": "https://www.cbsnews.com/live-updates/house-election-results-2026/"
+        }
+      ]
+    },
+    {
+      "seccion": "Política y democracia",
+      "lugar": "América Latina · Latinobarómetro 2026 (17 países)",
+      "titulo": "Latinobarómetro 2026: el apoyo a la democracia se sostiene en 52 %, mientras crece la sensación de un Estado ausente",
+      "sumario": "Dos fuentes secundarias independientes (Primicias y Bloomberg Línea). No encontramos el informe original en línea; las cifras son de la encuesta según esos medios.",
+      "texto": [
+        "Según Primicias y Bloomberg Línea, el informe Latinobarómetro 2026, basado en 19.207 entrevistas presenciales en 17 países realizadas entre el 7 de mayo y el 17 de junio, registra un apoyo a la democracia del 52 %, igual que en 2024 y por encima de los niveles de 2018 a 2023. Argentina encabeza con 73 %, seguida de Uruguay (64 %) y Costa Rica, Chile y Venezuela (63 %); Guatemala (35 %), Brasil (41 %), Honduras (42 %) y Ecuador (43 %) están al final.",
+        "Según Primicias, el 73 % dice que el Estado ha hecho poco o nada por ellos; el 78 % desconfía de que sus impuestos se gasten bien; el 76 % no se siente representado por el parlamento; y la satisfacción con la educación pública cayó de 54 % a 40 % desde 2009, y con los hospitales, de 46 % a 28 %. Bloomberg Línea informa que el 17 % considera un gobierno autoritario como el más adecuado (16 % en 2024) y que el 63 % respalda la «mano dura». Primicias, por su parte, señala que al 52 % no le importaría un gobierno no democrático que resolviera los problemas: es una pregunta distinta y no debe confundirse con la preferencia autoritaria.",
+        "Cómo leerlo: la encuesta se hizo antes de varios procesos electorales del segundo semestre. La relación entre la percepción de servicios públicos deficientes y la disposición a aceptar gobiernos no democráticos es una hipótesis plausible que estos datos, por sí solos, no demuestran."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Primicias · Latinobarómetro 2026: la democracia resiste en América Latina, pero crece el desencanto (28 oct 2026)",
+          "url": "https://www.primicias.ec/revistagestion/analisis/latinobarometro-democracia-resiste-america-latina-gobiernos-135866/"
+        },
+        {
+          "nombre": "Bloomberg Línea · Los países de América Latina que más respaldan la democracia (2 oct 2026)",
+          "url": "https://www.bloomberglinea.com/latinoamerica/los-paises-de-america-latina-que-mas-respaldan-la-democracia-como-forma-de-gobierno-segun-latinobarometro/"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "Financiación para la adaptación: ¿meta propia o parte del objetivo financiero general?",
+    "intro": "En la COP31, el Grupo Africano pide que la triplicación de la financiación para adaptación sea un compromiso independiente con plan de entrega; la UE y otros países desarrollados prefieren tratarla dentro de la negociación financiera general. La UE no ha expuesto públicamente sus razones en las fuentes que leímos; presentamos el argumento que sus defensores podrían hacer.",
+    "a": {
+      "titulo": "Una meta propia, con cifra y calendario",
+      "cuerpo": [
+        "La adaptación protege vidas hoy: sistemas de alerta de calor, agua segura, hospitales que resisten inundaciones. Pero atrae menos inversión privada que la mitigación, porque no genera ingresos fácilmente. Si se diluye en un objetivo general, compite con proyectos más rentables y pierde.",
+        "Quien defiende esta posición diría además que los países más expuestos son los que menos contribuyeron al problema, y que un compromiso sin plan de entrega ya demostró que no basta. Atar el dinero a metas de adaptación medibles permite exigir cuentas."
+      ]
+    },
+    "b": {
+      "titulo": "Un solo objetivo, para no fragmentar el dinero",
+      "cuerpo": [
+        "Multiplicar metas separadas puede crear compromisos que se contradicen, contar dos veces el mismo dinero y rigidizar la asignación entre países con necesidades distintas. Un objetivo financiero único, con reglas claras de reparto, permite equilibrar adaptación, mitigación y pérdidas y daños según cada contexto.",
+        "Quien defiende esta posición diría además que los presupuestos públicos de los países donantes son limitados y que una cifra nueva sin fuentes de financiamiento definidas sería una promesa más difícil de cumplir que una meta integrada y realista."
+      ]
+    },
+    "cierre": "Ninguna fuente de esta edición mide qué arquitectura entrega más dinero a quienes lo necesitan. La pregunta empírica sigue abierta, y la respuesta dependerá de lo que se firme antes del 20 de noviembre."
+  },
+  "ensayo": {
+    "titulo": "Decidir sin los afectados",
+    "bajada": "Hipótesis de lectura, no conclusión: una negociación climática, un informe sobre IA y una encuesta regional muestran la misma brecha entre quien decide y quien paga.",
+    "cuerpo": [
+      "La bioética aprendió, a fuerza de escándalos, una regla que la política suele olvidar: no basta con que una decisión sea buena para alguien; ese alguien tiene que poder participar en ella. El consentimiento informado no es un trámite, es el reconocimiento de que la persona afectada tiene algo que decir sobre su propio destino. Esta semana ofrece tres escenarios donde esa regla se pone a prueba a escala colectiva, y conviene mirarlos juntos sin afirmar que estén conectados.",
+      "En Antalya, los países africanos piden algo concreto: que la financiación para adaptarse al clima tenga cifra, calendario y plan. No es una exigencia caprichosa. Según la OMS, entre 3.300 y 3.600 millones de personas viven en contextos muy vulnerables al clima, y ONU Mujeres estima, en su peor escenario, que 141 millones más de mujeres y niñas podrían caer en la pobreza extrema. Quienes cargan con esos riesgos están en la conferencia, pero su peso en la redacción final es otra cuestión, y el resultado todavía no se conoce.",
+      "El informe AI100 de Stanford dice algo parecido sobre la tecnología: miles de millones de personas viven los efectos de la inteligencia artificial y el público tiene poca participación en su rumbo. Mientras tanto, las empresas anuncian despidos atribuidos a la IA que la estadística oficial no termina de confirmar. El relato del cambio lo escriben unos pocos; sus efectos, todavía inciertos, los vivirán muchos.",
+      "El Latinobarómetro ofrece la versión regional y cotidiana: tres de cada cuatro personas no se sienten representadas por su parlamento, y casi la misma proporción siente que el Estado ha hecho poco o nada por ellas. Que el apoyo a la democracia se mantenga en 52 % en ese contexto puede leerse de dos maneras: como resistencia, o como una paciencia que tiene límite.",
+      "Hipótesis prospectiva, que esta edición no puede demostrar: las decisiones que distribuyen costos sin dar voz a quienes los soportan tienden a perder legitimidad con el tiempo, y esa pérdida de legitimidad termina debilitando la capacidad de las instituciones para tomar las siguientes decisiones difíciles. Comprobarlo exigiría comparar casos y trayectorias, y no lo hemos hecho aquí.",
+      "Lo que sí puede afirmarse es más modesto. La justicia no es solo un reparto correcto de cargas y beneficios; es también un procedimiento en el que los afectados cuentan. Frente a cualquier decisión que reparte el futuro, la pregunta útil no es únicamente cuánto cuesta, sino quién estuvo presente cuando se decidió."
+    ],
+    "firma": "Editorial de TvBioética, redactado con asistencia de IA"
+  },
+  "concepto": {
+    "termino": "Adaptación climática",
+    "definicion": "Según el Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC), en los sistemas humanos es el proceso de ajuste al clima real o proyectado y sus efectos, con el fin de moderar los daños o aprovechar las oportunidades beneficiosas. Se distingue de la mitigación, que busca reducir las emisiones o aumentar su absorción.",
+    "porque": "Aparece esta semana porque su financiación es el principal punto de desacuerdo en la COP31. Aplicado a esta edición, el concepto no permite afirmar que más dinero para adaptación reduzca por sí solo las desigualdades en salud: depende de qué se financie y para quién. Sí permite preguntar si las medidas de adaptación llegan a quienes están más expuestos, como las mujeres en zonas áridas o los trabajadores al aire libre."
+  },
+  "radar": [
+    {
+      "cuando": "16 de noviembre",
+      "titulo": "Elección de la Dirección General de la OIT",
+      "detalle": "El Consejo de Administración de la OIT, reunido en Ginebra del 9 al 19 de noviembre, vota el 16 de noviembre la elección del próximo director o directora general.",
+      "url": "https://www.ilo.org/ilo-governing-body/358th-session-governing-body",
+      "fuente": "OIT"
+    },
+    {
+      "cuando": "20 de noviembre",
+      "titulo": "Cierre de la COP31 en Antalya",
+      "detalle": "Fecha prevista de cierre de la conferencia; veremos si hay acuerdo sobre la financiación para adaptación y el mecanismo de transición justa.",
+      "url": "https://news.un.org/en/story/2026/11/1168763",
+      "fuente": "Noticias ONU"
+    },
+    {
+      "cuando": "Mayo de 2027",
+      "titulo": "Asamblea Mundial de la Salud: examen del anexo PABS",
+      "detalle": "Seguimiento de la edición 9. Según la OMS, sus resultados se examinarían en esa Asamblea o antes, en una sesión especial.",
+      "url": "https://www.who.int/es/news/item/12-10-2026-who-welcomes-adoption-of-united-nations-political-declaration-on-pandemic-prevention-preparedness-and-response",
+      "fuente": "OMS"
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI (informe AI100 2026)",
+      "autor": "Estudio de Cien Años sobre IA (AI100), Universidad de Stanford",
+      "donde": "2026",
+      "url": "https://ai100.stanford.edu/",
+      "nota": "Sitio del informe que resumimos en la nota de IA. Lectura larga para quien quiera ir más allá del resumen; no lo revisamos completo para esta edición."
+    },
+    {
+      "titulo": "WHO at COP31: climate change and health briefing and key messages",
+      "autor": "Organización Mundial de la Salud",
+      "donde": "Noviembre de 2026",
+      "url": "https://www.who.int/publications/m/item/who-at-cop31--climate-and-health-briefing-and-key-messages",
+      "nota": "Documento de 16 páginas con el argumento sanitario de la acción climática. Citamos algunas de sus cifras en la portada."
+    },
+    {
+      "titulo": "Discurso a los participantes en «El futuro de la IA: un diálogo entre el Vaticano y el mundo científico»",
+      "autor": "León XIV",
+      "donde": "Santa Sede, 30 de octubre de 2026",
+      "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/october/documents/20261030-incontro-pav.html",
+      "nota": "Encuentro organizado por la Academia Pontificia para la Vida y el Future of Life Institute. Defiende el control humano sobre decisiones de vida o muerte y advierte contra reducir a las personas a datos. Un texto de ética de la IA desde una tradición religiosa."
+    },
+    {
+      "titulo": "Driving Gender-Responsive Climate Action: The Role of Institutional Enablers (El progreso de las mujeres en el mundo, hoja n.º 2)",
+      "autor": "ONU Mujeres",
+      "donde": "2025",
+      "url": "https://datahub.prod.unwomen.org/sites/default/files/2025-11/progress-of-the-worlds-women-fact-sheet-02-driving-gender-responsive-climate-action-en.pdf",
+      "nota": "Antecedente de la hoja presentada en la COP31, sobre las instituciones que permiten integrar el género en la política climática; según el documento, 118 países tienen puntos focales nacionales de género y cambio climático (38 en 2017)."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    if(r.url){ d.appendChild(document.createTextNode(' ')); const a=el('a',null,'Fuente oficial: '+(r.fuente||r.url)); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.appendChild(a); }
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>

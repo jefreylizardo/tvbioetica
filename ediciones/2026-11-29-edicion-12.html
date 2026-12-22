@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-11-29-edicion-12.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-11-29-edicion-12.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 12,
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "proxima": "Domingo 6 de diciembre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "Cuando el dinero se retira, ¿qué obligaciones siguen en pie?",
+  "preguntaBajada": "ONUSIDA informa que los recursos para el VIH en países de ingresos bajos y medianos cayeron en más de 1.000 millones de dólares en 2025 y que la profilaxis preexposición llegó a 446.000 personas menos. La FAO y el PMA calculan que la financiación humanitaria para los cinco focos de hambre más graves bajó un 62 % desde 2022. La OMS mantiene la emergencia por ébola y reconoce brechas de financiamiento sin cifrarlas. Son decisiones de muchos actores, por razones distintas, y esta edición no sostiene que respondan a una causa común. Las reúne una pregunta de ética pública: qué deberes sobreviven cuando un donante, un Estado o un mercado decide gastar menos, y quién responde por lo que deja de hacerse.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "ONUSIDA: la prevención del VIH retrocede tras los recortes",
+      "texto": "El informe mundial publicado el 24 de noviembre registra 1,2 millones de nuevas infecciones en 2025 y una brecha anual de financiamiento de 4.300 millones de dólares, según la agencia."
+    },
+    {
+      "titulo": "Ébola: la OMS mantiene la emergencia y pide acelerar los ensayos",
+      "texto": "Al 24 de noviembre, más de 12.000 casos y 5.900 muertes en la RD del Congo, según la OMS; en Uganda comenzó un ensayo de vacuna de ARNm que incluye a niñas y niños."
+    },
+    {
+      "titulo": "47.000 mujeres y niñas asesinadas por su pareja o un familiar",
+      "texto": "Según la ONUDD y ONU Mujeres, son 129 al día en 2025; en América Latina y el Caribe se registraron al menos 3.386 femicidios en 27 países y territorios."
+    },
+    {
+      "titulo": "42 fiscales generales contra la venta de chats de Character.AI",
+      "texto": "Piden a un tribunal de quiebras de Delaware que no autorice la venta de historiales de más de 21 millones de cuentas, 2,1 millones de ellas de menores, según la fiscalía de California."
+    }
+  ],
+  "portada": {
+    "seccion": "Salud global y financiamiento",
+    "titulo": "ONUSIDA: con menos dinero, la prevención del VIH retrocede primero entre quienes más la necesitan",
+    "sumario": "Fuentes primarias: comunicado del Informe mundial sobre el sida 2026 (24 de noviembre), aviso de prensa (19 de noviembre) y mensaje de Winnie Byanyima por el Día Mundial del Sida. No leímos las fichas regionales ni el informe completo.",
+    "cuerpo": [
+      "ONUSIDA presentó el 24 de noviembre, en Londres y Ginebra, su Informe mundial sobre el sida 2026, bajo el lema «Acabar con el sida empieza por el acceso». Según la agencia, en 2025 hubo 1,2 millones de nuevas infecciones por VIH y 570.000 muertes relacionadas con el sida. De unos 40 millones de personas que viven con el VIH, 32,1 millones recibían tratamiento; cinco millones no conocían su diagnóstico y casi nueve millones no tenían tratamiento. El mensaje de la directora ejecutiva habla de 41 millones de personas con VIH: la diferencia entre ambas cifras no se explica en los textos que leímos.",
+      "El dato central es financiero. Según ONUSIDA, los recursos para el VIH en los países de ingresos bajos y medianos cayeron en más de 1.000 millones de dólares en 2025, lo que deja una brecha anual de 4.300 millones. La asistencia internacional para el VIH bajó un 18 %, según el mensaje de Byanyima. Más del 80 % de las organizaciones de la sociedad civil encuestadas funcionaba a menos de la mitad de su capacidad.",
+      "Donde más se nota es en la prevención. Según el informe, 446.000 personas menos recibieron profilaxis preexposición oral (PrEP): solo 2,6 millones la tenían, frente a más de 20 millones que la necesitarían. En países seleccionados, la PrEP cayó un 59 % entre trabajadoras y trabajadores sexuales, un 58 % entre personas que se inyectan drogas, un 23 % entre personas trans y un 17 % entre hombres gais y otros hombres que tienen sexo con hombres. La distribución de preservativos pasó de 3.000 a 2.700 millones de unidades y la circuncisión masculina voluntaria bajó un 53 %.",
+      "Hay también una noticia en sentido contrario. Según ONUSIDA, más de 50.000 personas en nueve países africanos habían recibido lenacapavir, la PrEP inyectable de aplicación semestral, hasta junio, y se esperan genéricos en 2027 a unos 40 dólares por persona y año. Que exista la herramienta no garantiza que llegue: el informe pone el acento en el acceso, no en la innovación.",
+      "«El mundo camina dormido hacia una crisis evitable», dijo Byanyima, en su último mensaje como directora ejecutiva. Añadió que «las leyes y políticas discriminatorias están alejando a las personas de los servicios de salud». Qué no sabemos: cuánto de la caída se debe a recortes de donantes y cuánto a otras causas, como la disrupción de servicios o las leyes punitivas; los textos leídos no lo separan. Tampoco tenemos las cifras de América Latina y el Caribe, que están en fichas regionales que no revisamos. Lo que el informe permite afirmar es una coincidencia temporal entre menos recursos y menos prevención, no una medición del efecto de cada recorte."
+    ],
+    "fuentes": [
+      {
+        "nombre": "ONUSIDA · Comunicado del Informe mundial sobre el sida 2026 (24 nov 2026)",
+        "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261124_PR_GAU26_report"
+      },
+      {
+        "nombre": "ONUSIDA · Aviso de prensa con las cifras principales (19 nov 2026)",
+        "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261119_MA_WAD26_report"
+      },
+      {
+        "nombre": "ONUSIDA · Mensaje de Winnie Byanyima por el Día Mundial del Sida 2026",
+        "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima"
+      },
+      {
+        "nombre": "ONUSIDA · Informe del Día Mundial del Sida 2026 (documento)",
+        "url": "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas ante un recorte de financiamiento en salud",
+    "puntos": [
+      "¿Qué se deja de hacer primero: el tratamiento de quien ya está enfermo o la prevención de quien todavía no lo está?",
+      "¿Quién absorbe el hueco: el presupuesto nacional, las organizaciones comunitarias o las propias personas?",
+      "¿El dato mide el efecto del recorte o solo muestra que ocurrieron dos cosas al mismo tiempo?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "Ética de la investigación",
+      "lugar": "Ginebra · RD del Congo · Uganda",
+      "titulo": "Ébola Bundibugyo: la OMS mantiene la emergencia y pide ensayos más rápidos «con altos estándares éticos»",
+      "sumario": "Fuentes primarias: comunicado de la OMS (27 nov) y parte de brote DON630 (20 nov). La noticia del ensayo en Uganda proviene de Al Jazeera (secundaria).",
+      "texto": [
+        "Seguimiento de la edición 11. El Comité de Emergencias del Reglamento Sanitario Internacional, presidido por Lucille Blumberg, se reunió por tercera vez el 17 de noviembre y el director general de la OMS aceptó su consejo de mantener la emergencia de salud pública de importancia internacional. Las recomendaciones temporales se publicaron el 25 de noviembre: intensificar la respuesta en las zonas con casos nuevos, identificar a viajeros expuestos sin restringir vuelos ni comercio, prevenir la transmisión en establecimientos de salud —incluidas las inyecciones inseguras— y acortar el tiempo entre síntomas, diagnóstico y atención.",
+        "Según la OMS, al 24 de noviembre había más de 12.000 casos y 5.900 muertes en la RD del Congo, y la organización había verificado al menos 94 ataques contra la atención de salud desde la declaración de la emergencia. El parte del 20 de noviembre (datos al 17) detalla 11.613 casos confirmados y 5.678 muertes, una letalidad del 48,9 %, en 68 zonas de salud de ocho provincias; Kenia suma nueve casos y dos muertes. No hay vacuna ni tratamiento aprobados para la enfermedad por virus Bundibugyo. La OMS habla de «brechas críticas de financiamiento», sin dar una cifra.",
+        "El Comité pidió acelerar los ensayos de vacunas y tratamientos «manteniendo altos estándares científicos, éticos y de seguridad», con participación comunitaria transparente. Según Al Jazeera, el 28 de noviembre el Instituto de Investigación de Virus de Uganda inició el primer ensayo en África de una vacuna de ARNm de Moderna contra Bundibugyo, financiado por CEPI, que busca reclutar a 224 voluntarios desde un año de edad. «Los niños suelen estar entre los más afectados cuando llega el ébola», dijo Richard Hatchett, de CEPI.",
+        "Incluir a niñas y niños en un ensayo temprano es una decisión ética delicada: protege a un grupo que sufre la enfermedad, pero exige salvaguardas reforzadas de consentimiento y riesgo. Qué no sabemos: la fase del ensayo en Uganda, los nombres de las vacunas que se prueban en la RD del Congo y el tamaño del déficit de financiamiento. Las fuentes de la OMS dan fechas distintas para la decisión del director general (18 o 25 de noviembre)."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Recomendaciones actualizadas para la respuesta al ébola (27 nov 2026)",
+          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+        },
+        {
+          "nombre": "OMS · Disease Outbreak News DON630 (20 nov 2026)",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+        },
+        {
+          "nombre": "OMS · Plan continental de preparación y respuesta a Bundibugyo, nov 2026–may 2027",
+          "url": "https://www.who.int/publications/i/item/9789240126978"
+        },
+        {
+          "nombre": "Al Jazeera · Uganda starts mRNA Ebola vaccine trial (28 nov 2026)",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa"
+        }
+      ]
+    },
+    {
+      "seccion": "Derechos humanos y dignidad",
+      "lugar": "Viena · Nueva York · Panamá · 25 de noviembre",
+      "titulo": "Cada hora, más de cinco mujeres y niñas son asesinadas por su pareja o un familiar",
+      "sumario": "Fuentes primarias: comunicado de ONU Mujeres y la ONUDD, oficina regional de ONU Mujeres para América Latina y el Caribe, rueda de prensa de la ONU en Ginebra (27 nov). Los datos regionales provienen de la CEPAL, cuya página no pudimos consultar.",
+      "texto": [
+        "Con motivo del Día Internacional de la Eliminación de la Violencia contra la Mujer, la Oficina de las Naciones Unidas contra la Droga y el Delito (ONUDD) y ONU Mujeres estimaron que 47.000 mujeres y niñas fueron asesinadas intencionalmente por su pareja o un familiar en 2025: 129 al día. De los 78.000 femicidios estimados en total, el 60 % fue cometido por alguien del entorno íntimo o familiar.",
+        "La estimación de 2024 era de 50.000, pero las agencias advierten que la diferencia refleja mejores datos de los países, no una disminución real. En las Américas, según el mismo informe, entre 2010 y 2025 las tasas de homicidio general bajaron casi el doble de rápido que las de femicidio.",
+        "Para América Latina y el Caribe, la oficina regional de ONU Mujeres cita datos de la CEPAL publicados el 25 de noviembre: al menos 3.386 femicidios, feminicidios o muertes violentas por razón de género en 2025 en 27 países y territorios, unos diez al día, y 5.327 tentativas en diez países y territorios. «Ninguna señal de alerta debe ignorarse», dijo Sima Bahous, de ONU Mujeres. Monica Juma, de la ONUDD, advirtió que la impunidad hace que matar a una mujer se vuelva «tolerable».",
+        "La protección también depende del financiamiento. Según ACNUR, en la rueda de prensa del 27 de noviembre, el año pasado cerraron 171 espacios seguros para sobrevivientes de violencia de género en 14 operaciones y la prevención estuvo financiada en menos de un tercio, dejando sin estos servicios a 5,6 millones de personas desplazadas y apátridas. Qué no sabemos: las cifras por país de la región, que están en la base de la CEPAL que no pudimos abrir."
+      ],
+      "fuentes": [
+        {
+          "nombre": "ONU Mujeres · Five women killed every hour by a partner or family member in 2025 (25 nov 2026)",
+          "url": "https://eca.unwomen.org/en/stories/press-release/2026/11/five-women-killed-every-hour-by-a-partner-or-family-member-in-2025"
+        },
+        {
+          "nombre": "ONU Mujeres América Latina y el Caribe · 25N–10D: Únete para prevenir y poner fin a la violencia",
+          "url": "https://lac.unwomen.org/en/stories/noticia/2026/11/25n-10d-unete-para-prevenir-y-poner-fin-a-la-violencia-contra-las-mujeres-y-las-ninas"
+        },
+        {
+          "nombre": "ONU Ginebra · Rueda de prensa del 27 nov 2026 (ACNUR)",
+          "url": "https://www.unognewsroom.org/story/en/3336/un-geneva-press-briefing-27-november-2026"
+        }
+      ]
+    },
+    {
+      "seccion": "Justicia social y desigualdad",
+      "lugar": "Roma · 27 de noviembre",
+      "titulo": "FAO y PMA suman el Corredor Seco centroamericano a los focos de hambre y advierten que la financiación cayó un 62 %",
+      "sumario": "Fuente primaria: comunicado del PMA sobre el informe conjunto Hunger Hotspots, diciembre de 2026 a mayo de 2027.",
+      "texto": [
+        "El informe de alerta temprana de la FAO y el Programa Mundial de Alimentos identifica 16 focos de hambre para los próximos seis meses, frente a 13 en junio. En el nivel de máxima preocupación están Sudán, Sudán del Sur, Somalia, partes de Nigeria y Yemen; en preocupación muy alta, Afganistán, la RD del Congo, Haití y Palestina.",
+        "La novedad para la región es el Corredor Seco de Centroamérica. Según el informe, El Niño hizo de la temporada de Primera de 2026 la más seca en cuatro décadas, con pérdidas de cosecha superiores al 75 % en muchas zonas, y la temporada de escasez de 2027 podría adelantarse. Solo en Guatemala, se proyecta que 3,2 millones de personas enfrenten inseguridad alimentaria aguda alta entre octubre de 2026 y febrero de 2027.",
+        "En Sudán, el informe ve riesgo de hambruna en 13 zonas de Darfur del Norte y Kordofán del Sur hasta enero; dos campamentos de Darfur del Sur ya superan los umbrales de desnutrición de hambruna. El conflicto es el principal impulsor del empeoramiento en 12 de los 16 focos.",
+        "La financiación humanitaria para seguridad alimentaria en los cinco focos más graves pasó de 5.100 millones de dólares en 2022 a 2.000 millones en 2025, una caída del 62 %, según las agencias. El PMA advierte que podría no llegar a más de 7 de los 91 millones de personas que planea asistir en 2027. Qué no sabemos: el comunicado no da cifras específicas para Haití."
+      ],
+      "fuentes": [
+        {
+          "nombre": "PMA · El Niño adds new hunger hotspots as conflict continues to drive risk of famine (27 nov 2026)",
+          "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de la inteligencia artificial",
+      "lugar": "Delaware · Sacramento · 24 de noviembre",
+      "titulo": "¿Se pueden vender en una quiebra las conversaciones íntimas con un chatbot? 42 fiscales generales dicen que no",
+      "sumario": "Fuentes primarias: comunicado de la fiscalía general de California y aviso de venta de Character.AI. Contexto de TechCrunch y The Next Web (secundarias).",
+      "texto": [
+        "Character Technologies, la empresa detrás de Character.AI, se acogió al capítulo 11 de la ley de quiebras de Estados Unidos el 12 de octubre ante el tribunal de Delaware. Entre los activos en venta están los historiales de conversación de más de 21 millones de cuentas estadounidenses, de las cuales más de 2,1 millones pertenecen a menores, según la fiscalía de California. Según The Next Web, la venta incluiría también direcciones IP, perfiles y las puntuaciones de riesgo que la empresa asignaba a sus usuarios.",
+        "El fiscal general de California, Rob Bonta, encabeza una coalición bipartidista de 42 fiscales generales que pidió el 24 de noviembre al tribunal que rechace la venta. Su argumento: un comprador no estaría obligado por la política de privacidad ni por las solicitudes de borrado, y podría revender los datos; como mínimo, piden excluir los chats de menores y los datos sensibles. «La quiebra no debe usarse para eludir estas protecciones al consumidor», dijo Bonta. El postor base es Smirks and Pangs Acquisition LLC, creada el 13 de noviembre en Delaware, cuyos dueños no se han revelado.",
+        "La empresa sostuvo en octubre que su política de privacidad sigue protegiendo los datos y que los usuarios pueden borrarlos o exportarlos; no encontramos una respuesta suya a la objeción de los fiscales. El tribunal nombró el 18 de noviembre a una defensora de la privacidad del consumidor, Lucy L. Thomson. La subasta está fijada para el 1 de diciembre y la audiencia de venta para el 3 y 4 de diciembre, según el aviso de la empresa.",
+        "El caso plantea una pregunta que la bioética conoce bien de los datos clínicos: si lo dicho en confianza puede convertirse en un activo transferible. Qué no sabemos: quién está detrás del postor, qué haría con los datos y cómo fallará el tribunal. El comunicado de Bonta menciona 45 fiscales en una cita y 42 en el resto del texto; usamos 42."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Fiscalía General de California · Bonta se opone a la venta de activos de Character.AI (24 nov 2026)",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+        },
+        {
+          "nombre": "Character.AI · Chapter 11 update and transaction notice",
+          "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/"
+        },
+        {
+          "nombre": "TechCrunch · State AGs fight Character.AI's plan to auction off users' private chats (25 nov 2026)",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        },
+        {
+          "nombre": "The Next Web · Character.AI chats auction",
+          "url": "https://thenextweb.com/news/character-ai-chats-auction-attorneys-general-bankruptcy"
+        }
+      ]
+    },
+    {
+      "seccion": "Trabajo y revolución tecnológica",
+      "lugar": "San Francisco · Walldorf · 23 y 26 de noviembre",
+      "titulo": "IA y empleo: un estudio cualitativo encuentra que las empresas contratan menos más que despedir; SAP estudiaría 10.000 recortes",
+      "sumario": "Fuentes: estudio de Anthropic (primaria) y SiliconANGLE citando a Bloomberg (secundaria). Aviso de conflicto de interés: Anthropic desarrolla la herramienta de IA que usamos para preparar esta edición.",
+      "texto": [
+        "Anthropic publicó el 23 de noviembre «Working with AI», un estudio de Wilmers, Massenkoff y McCrory basado en 66 entrevistas en 58 empresas estadounidenses. Según los autores, unas dos terceras partes de las empresas contratan menos por la IA, y cerca de un tercio de esa caída viene de no reponer puestos cuando alguien se va. Solo dos empresas eliminaron un puesto por completo debido a la IA; cinco presionaron la salida de empleados que no la adoptaban; nueve redujeron contratistas, muchos en el extranjero, y diez contrataron más.",
+        "El estudio también registra preocupaciones por vigilancia en las implementaciones decididas desde la dirección. Sus límites son importantes y los propios autores los reconocen en parte: es cualitativo, autoinformado, no representativo y se basa solo en clientes de Anthropic. Por eso lo tratamos como indicio, no como medición. Lo señalamos además porque Anthropic es la empresa que desarrolla la IA con la que se prepara este periódico.",
+        "El 26 de noviembre, según SiliconANGLE citando a Bloomberg, SAP estudiaría recortar al menos 10.000 empleos, más del 9 % de su plantilla, sobre todo en producto, ingeniería y ventas, en el marco de su apuesta por agentes de IA. SAP no lo confirmó y dijo que «revisa continuamente su organización»; una garantía de empleo para su personal en Alemania rige hasta 2028.",
+        "Hipótesis que estas fuentes no permiten confirmar: que el primer efecto visible de la IA sobre el empleo sea una puerta de entrada más estrecha —menos contrataciones de jóvenes y de puestos de entrada— antes que despidos masivos. Si fuera así, el problema distributivo recaería sobre quienes todavía no tienen empleo, que son también quienes menos voz tienen en la empresa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Anthropic · Working with AI (23 nov 2026)",
+          "url": "https://www.anthropic.com/research/working-with-ai"
+        },
+        {
+          "nombre": "SiliconANGLE · SAP reportedly plans to lay off 10,000 employees amid AI push (26 nov 2026)",
+          "url": "https://siliconangle.com/2026/11/26/sap-reportedly-plans-to-lay-off-10000-employees-amid-ai-push/"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de la inteligencia artificial",
+      "lugar": "Washington · Londres · 22 y 24 de noviembre",
+      "titulo": "Gobernadores de EE. UU. piden reglas federales para la IA de frontera sin renunciar a las leyes estatales; el regulador británico advierte a los agentes de IA",
+      "sumario": "Fuentes primarias: principios de la Asociación Nacional de Gobernadores (PDF) y declaración de la Autoridad de Competencia y Mercados del Reino Unido. Fecha y contexto de The Next Web (secundaria).",
+      "texto": [
+        "La Asociación Nacional de Gobernadores (NGA) publicó, según The Next Web el 22 de noviembre, principios de gobernanza de la IA. Propone que el gobierno federal establezca un marco basado en riesgos para los modelos de propósito general más avanzados, con evaluaciones o auditorías independientes y la obligación de informar incidentes graves. A los estados les reserva la protección del consumidor, del trabajo y contra la discriminación, la seguridad infantil en línea —incluidos chatbots y aplicaciones de compañía—, las decisiones automatizadas en vivienda y crédito, la salud y la privacidad.",
+        "Sobre la preempción federal de las leyes estatales, la NGA pide una «participación significativa» de los estados. «Los humanos deben seguir teniendo el control», dijo el gobernador de Maryland, Wes Moore; «no tenemos que elegir entre innovación y seguridad», dijo el de Utah, Spencer Cox. El presidente Trump ha defendido pocos límites: según Bloomberg, citado por The Next Web, dijo en APEC que una regulación pesada «asfixiaría» la tecnología. No pudimos confirmar si hay un proyecto de preempción en el Congreso.",
+        "En el Reino Unido, la Autoridad de Competencia y Mercados (CMA) publicó el 24 de noviembre, el día del lanzamiento del agente Muse de Meta, una declaración según la cual la ley de consumo se aplica a los agentes personales de IA. Tras semanas de conversaciones, Meta modificó sus términos; la CMA no detalla qué cambió y dice que «actuará» si tiene inquietudes. Su argumento ético es claro: cuando hay una gran asimetría de información, la responsabilidad de gestionar los riesgos recae en el proveedor, no en el usuario."
+      ],
+      "fuentes": [
+        {
+          "nombre": "National Governors Association · AI governance principles (PDF, nov 2026)",
+          "url": "https://www.nga.org/wp-content/uploads/2026/11/NGA_AI_Princples_Nov2026.pdf"
+        },
+        {
+          "nombre": "The Next Web · Governors' AI principles",
+          "url": "https://thenextweb.com/news/governors-ai-principles-federal-state-roles-nga"
+        },
+        {
+          "nombre": "CMA · Statement on UK launch of Meta Muse (24 nov 2026)",
+          "url": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de datos y privacidad",
+      "lugar": "Estrasburgo · 24 de noviembre",
+      "titulo": "El Parlamento Europeo aprueba el «Ómnibus IV», que alivia obligaciones del RGPD para empresas de hasta 1.000 empleados",
+      "sumario": "Fuentes secundarias: Agence Europe (votación) y medios especializados en derecho digital (alcance en el RGPD). No leímos un comunicado oficial del Parlamento.",
+      "texto": [
+        "El pleno del Parlamento Europeo aprobó en primera lectura el paquete de simplificación conocido como Ómnibus IV, que crea la categoría de «pequeña empresa de mediana capitalización»: hasta 1.000 empleados y 200 millones de euros de facturación o 172 millones de activos. Según Agence Europe, el reglamento obtuvo 572 votos a favor, 44 en contra y 42 abstenciones.",
+        "Según CEA Digital Law y TechTimes, el cambio más discutido toca el artículo 30 del Reglamento General de Protección de Datos: la exención del registro de actividades de tratamiento subiría de 250 a 1.000 empleados, salvo para tratamientos que probablemente entrañen alto riesgo. Las organizaciones de derechos digitales de EDRi piden retirar el cambio, porque la evaluación del riesgo queda en manos de la propia empresa; el Comité Europeo de Protección de Datos y el Supervisor Europeo pidieron justificar el umbral. Otros especialistas, como noyb, esperan un efecto práctico limitado.",
+        "Falta la adopción del Consejo. No debe confundirse con el Ómnibus Digital del RGPD, que sigue siendo una propuesta. Para el sector salud, la pregunta es si el registro de tratamientos —un instrumento de rendición de cuentas poco visible— seguirá siendo exigible a los prestadores medianos que manejan datos clínicos; las fuentes indican que el alto riesgo mantendría la obligación, pero no aclaran quién lo determina en la práctica."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Agence Europe · European Parliament approves new rules creating another category of mid-sized companies",
+          "url": "https://agenceurope.eu/en/bulletin/article/13989/20/european-parliament-approves-new-rules-creating-another-category-of-mid-sized-companies"
+        },
+        {
+          "nombre": "CEA Digital Law · Omnibus IV: Parliament eases GDPR processing records",
+          "url": "https://ceadigilaw.org/en/blog/omnibus-iv-parliament-eases-gdpr-processing-records/"
+        }
+      ]
+    },
+    {
+      "seccion": "Salud global y financiamiento",
+      "lugar": "Ginebra · 16 y 25 de noviembre",
+      "titulo": "Resistencia antimicrobiana: 173 países tienen plan nacional, pero solo el 22 % lo financia y lo aplica por completo",
+      "sumario": "Fuentes primarias: OMS, encuesta TrACSS 2026 y informe EGASP sobre gonorrea resistente.",
+      "texto": [
+        "En el marco de la Semana Mundial de Concienciación sobre la Resistencia a los Antimicrobianos (18 al 24 de noviembre), la OMS publicó su encuesta de autoevaluación de 183 países. Según la organización, alrededor de una de cada seis infecciones bacterianas confirmadas en laboratorio en 2023 era resistente a los antibióticos. Hoy 173 países tienen un plan nacional, frente a 79 en 2017, pero solo el 22 % cuenta con financiamiento y aplicación completa, y solo el 36 % tiene un laboratorio de referencia, frente a una meta del 80 % para 2030. «Un plan que no se cumple no ayuda a nadie», dijo Tedros Adhanom Ghebreyesus.",
+        "El 25 de noviembre, la OMS publicó el informe del programa de vigilancia de gonorrea resistente (EGASP), con datos de 2025 de diez países en cinco regiones y 2.886 aislamientos. Encontró resistencia a ceftriaxona y cefixima, los tratamientos de última línea, en Camboya, India, Tailandia y Vietnam, y resistencia a azitromicina en ocho países.",
+        "La distancia entre plan y ejecución es una cuestión de justicia: sin laboratorio no hay diagnóstico, y sin diagnóstico el antibiótico se usa a ciegas. Qué no sabemos: la lista completa de países del EGASP, que está en el PDF que no revisamos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · More countries have AMR plans, but patients still lack testing and treatment (16 nov 2026)",
+          "url": "https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment"
+        },
+        {
+          "nombre": "OMS · Informe EGASP sobre gonorrea resistente (25 nov 2026)",
+          "url": "https://www.who.int/publications/i/item/9789240126565"
+        }
+      ]
+    },
+    {
+      "seccion": "Lo político y la democracia",
+      "lugar": "San José · desde el 26 de noviembre",
+      "titulo": "Costa Rica niega la entrada a la relatora de la ONU Francesca Albanese alegando una «alerta» internacional; la Sala Constitucional pide explicaciones",
+      "sumario": "Fuentes secundarias independientes: AP (vía ABC News) y Al Jazeera. No encontramos un comunicado primario de la Oficina del Alto Comisionado. Recogemos la posición del Gobierno y la de la relatora.",
+      "texto": [
+        "Según AP y Al Jazeera, la dirección de Migración de Costa Rica impidió el ingreso en el aeropuerto Juan Santamaría de Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos ocupados, que viajaba para recibir un doctorado honoris causa de la Universidad de Costa Rica. Permaneció al menos dos noches en el aeropuerto y participó en la ceremonia por video.",
+        "Posición del Gobierno: el director de Migración, Omer Badilla, dijo en un video que la relatora es objeto de una alerta internacional vinculada a actos terroristas y que representa un riesgo para la seguridad nacional; no precisó qué país emitió la alerta. Posición de la relatora: Albanese calificó de falsa cualquier vinculación con el terrorismo y sugirió que la decisión se relaciona con las sanciones que Estados Unidos le impuso en julio de 2025.",
+        "Según AP, la Sala Constitucional dio curso a un habeas corpus, dictó una medida provisional y dio 24 horas a Migración para explicar la negativa; el ministro de la Presidencia, Rodrigo Chaves, calificó esa intervención de «una usurpación más» de un poder judicial «cada vez más arbitrario». La Defensoría de los Habitantes criticó que la decisión se tomara sin valorar su condición de funcionaria de la ONU. El Alto Comisionado Volker Türk se dijo «profundamente preocupado»; el embajador de Israel ante la ONU, Danny Danon, elogió la decisión.",
+        "Más allá de las posiciones sobre el conflicto, el caso toca dos asuntos institucionales: la protección de los mecanismos de derechos humanos de la ONU y el respeto del Ejecutivo a las decisiones judiciales. Qué no sabemos: el origen de la alerta y si la Sala resolvió el fondo. Según EFE, citada por Infobae, Albanese inició luego una visita a México."
+      ],
+      "fuentes": [
+        {
+          "nombre": "AP vía ABC News · Rapporteur Albanese in limbo at airport after denied entry to Costa Rica",
+          "url": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778"
+        },
+        {
+          "nombre": "Al Jazeera · Costa Rica denies entry to UN's Albanese (27 nov 2026)",
+          "url": "https://www.aljazeera.com/news/2026/11/27/costa-rica-denies-entry-to-uns-albanese-over-links-to-terrorist"
+        }
+      ]
+    },
+    {
+      "seccion": "América Latina y el Caribe",
+      "lugar": "Bogotá · Ottawa · seguimientos",
+      "titulo": "Colombia sustituye el decreto suspendido sobre rentas vitalicias; en Canadá, el proyecto C-41 sigue en comité",
+      "sumario": "Colombia: Valora Analitik e IFM Noticias (secundarias); no pudimos confirmar el texto oficial del decreto. Canadá: LEGISinfo (primaria).",
+      "texto": [
+        "Seguimiento de la edición 11. Tras la suspensión provisional del Decreto 1485 de 2025 por el Consejo de Estado —por no haber obtenido el concepto previo de la Superintendencia de Industria y Comercio, sin pronunciarse sobre el fondo—, el Gobierno de Abelardo de la Espriella expidió, según Valora Analitik e IFM Noticias del 27 de noviembre, el Decreto 1815 de 2026 sobre el «deslizamiento» del salario mínimo en las rentas vitalicias.",
+        "Según esas fuentes, las aseguradoras calcularán sus reservas con el promedio de diez años de la productividad acordada en la comisión de concertación salarial, y si los aumentos reales superan esa proyección, el Estado garantizará la diferencia. El Ministerio de Hacienda deberá informar cada año a la comisión el costo fiscal de cada punto de aumento del salario mínimo por encima de la inflación. Según Asofondos, el capital necesario para una renta vitalicia pasó de unos 350 a unos 550 millones de pesos, y las rentas contratadas bajaron de unas 9.000 en 2025 a unas 4.000 hasta octubre de 2026. No encontramos reacciones de la industria ni de la oposición al nuevo decreto, ni pudimos verificar su fecha oficial.",
+        "En Canadá, según LEGISinfo, el proyecto C-41 sobre salvaguardas de la asistencia médica para morir, aprobado en segunda lectura el 17 de noviembre, está en estudio en el Comité de Justicia y Derechos Humanos de la Cámara de los Comunes, que se reunió el 19 y el 23 de noviembre. El proyecto permitiría solicitudes anticipadas donde las provincias tengan el marco necesario y detendría la ampliación prevista para marzo de 2027 a personas cuya única condición sea una enfermedad mental."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Valora Analitik vía Yahoo · Gobierno De la Espriella reglamenta cobertura del deslizamiento (27 nov 2026)",
+          "url": "https://es-us.noticias.yahoo.com/gobierno-espriella-reglamenta-cobertura-deslizamiento-180000106.html"
+        },
+        {
+          "nombre": "IFM Noticias · Gobierno expide nuevo decreto para cubrir el deslizamiento del salario mínimo",
+          "url": "https://ifmnoticias.com/gobierno/gobierno-expide-nuevo-decreto-para-cubrir-el-deslizamiento-del-salario-minimo-en/"
+        },
+        {
+          "nombre": "Parlamento de Canadá · LEGISinfo, proyecto C-41",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-41"
+        }
+      ]
+    },
+    {
+      "seccion": "Clima, salud y desigualdad",
+      "lugar": "Antalya · seguimiento de la COP31",
+      "titulo": "Lo que sí se adoptó en la COP31: transición justa por fases, indicadores de adaptación y un fondo de pérdidas y daños que solo «toma nota» del déficit",
+      "sumario": "Fuentes: comunicado de cierre de la CMNUCC (23 nov, primaria) y Carbon Brief (secundaria).",
+      "texto": [
+        "Según la CMNUCC, las Partes no acordaron la decisión general de la presidencia, lo que afectó a otros puntos de negociación. «Comparto la profunda decepción de muchos», dijo el secretario ejecutivo Simon Stiell. Sí se adoptaron decisiones técnicas: se prorrogó por tres años el programa de trabajo sobre transición justa y se acordó crear el mecanismo de transición justa por fases, con su adopción prevista en la COP32, en Etiopía, en noviembre de 2027.",
+        "En adaptación, se avanzó en la puesta en marcha de los 59 indicadores de Belém, con un grupo de trabajo sobre metodologías; según Carbon Brief, no se acordó línea de base ni meta para triplicar la financiación. Sobre el fondo de pérdidas y daños, Carbon Brief informa que el texto solo «toma nota» del déficit: unos 342 millones de dólares prometidos frente a 2.800 millones solicitados. El segundo balance mundial quedó en marcha, con resultados para la COP33."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CMNUCC · COP31 delivers important progress across negotiations and action agenda (23 nov 2026)",
+          "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but"
+        },
+        {
+          "nombre": "Carbon Brief · COP31: key outcomes agreed at the UN climate talks in Antalya",
+          "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "¿Quién debe pagar la respuesta al VIH en los países de ingresos bajos y medianos?",
+    "intro": "Con la asistencia internacional en baja, la discusión ya no es teórica. Presentamos las dos posiciones en su versión más sólida.",
+    "a": {
+      "titulo": "Una responsabilidad global que no puede trasladarse de golpe",
+      "cuerpo": [
+        "El VIH no respeta fronteras y su control es un bien público global: cada infección evitada en un país reduce el riesgo en los demás. Los países con mayor carga suelen ser también los de menor capacidad fiscal, endeudados y con sistemas de salud frágiles; pedirles que absorban de inmediato una brecha de 4.300 millones de dólares anuales, según ONUSIDA, es pedirles lo imposible. Además, buena parte de la prevención llega a poblaciones criminalizadas —trabajadoras sexuales, personas que se inyectan drogas, personas trans— que algunos gobiernos no financiarían por razones políticas.",
+        "Desde la justicia, el argumento es que quienes se comprometieron durante décadas crearon expectativas razonables y dependencias institucionales. Retirarse sin transición deja a personas en medio de un tratamiento o de una estrategia de prevención. La cooperación internacional, en esta lectura, no es caridad sino una obligación que el derecho internacional de los derechos humanos reconoce."
+      ]
+    },
+    "b": {
+      "titulo": "Una responsabilidad nacional que debe asumirse con plan y apoyo",
+      "cuerpo": [
+        "La dependencia de donantes hace vulnerables a los programas: un cambio de gobierno lejano puede interrumpirlos. Los sistemas sostenibles son los que cada país financia, gobierna y rinde cuentas a su propia población. La edición 11 informó que el financiamiento interno para la tuberculosis creció un 14 %, según la OMS: la transición es posible cuando hay voluntad política. Integrar el VIH en la atención primaria y en la cobertura universal reduce costos y estigma.",
+        "Desde la justicia, el argumento es de soberanía y rendición de cuentas: las prioridades sanitarias deben decidirse donde viven las personas afectadas, no en los presupuestos de otros países. El apoyo externo sigue siendo legítimo, pero como puente con fecha y metas, no como sostén permanente."
+      ]
+    },
+    "cierre": "Ambas posiciones aceptan que la transición es necesaria; discrepan sobre su ritmo y sobre quién carga el riesgo mientras ocurre. Ninguna fuente de esta edición mide cuántas infecciones adicionales produce cada año de transición abrupta, y esa pregunta empírica sigue abierta."
+  },
+  "ensayo": {
+    "titulo": "Lo que se retira sin ruido",
+    "bajada": "Reflexión editorial. Las afirmaciones prospectivas están marcadas como hipótesis.",
+    "cuerpo": [
+      "Un recorte en salud rara vez se anuncia como lo que es. Se presenta como una revisión de prioridades, una reasignación, un ajuste a la realidad fiscal. Y casi nunca empieza por lo más visible. Nadie cierra primero la sala donde una persona recibe su tratamiento: eso sería noticia, tendría rostro, habría una familia ante la cámara. Lo primero que se deja de hacer es aquello cuya ausencia no se ve: la prevención, la búsqueda activa, el espacio seguro, la visita comunitaria.",
+      "Los datos de esta semana lo ilustran sin necesidad de forzarlos. Según ONUSIDA, el número de personas en tratamiento contra el VIH sigue siendo alto, pero 446.000 personas menos recibieron profilaxis preexposición, y la caída fue más fuerte entre trabajadoras sexuales y personas que se inyectan drogas. Según ACNUR, cerraron 171 espacios seguros para sobrevivientes de violencia de género. Según la FAO y el PMA, la financiación para los focos de hambre más graves cayó un 62 % desde 2022. Son ámbitos distintos, con causas distintas, y no sostenemos que exista un plan común detrás. Pero comparten una estructura: lo que se pierde es lo que habría evitado un daño futuro.",
+      "La ética clínica tiene un lenguaje preciso para abandonar a un paciente: está prohibido interrumpir un cuidado sin asegurar la continuidad. La ética pública carece de una regla tan clara. Un donante puede retirarse, un Estado puede reasignar, una empresa puede cerrar, y la pregunta por la continuidad queda sin dueño. El fondo moral del problema está ahí: no en que los recursos sean finitos, que lo son, sino en que nadie queda obligado a responder por lo que deja de hacerse.",
+      "La prevención tiene además un problema de evidencia que la vuelve políticamente frágil. Su éxito es un hecho que no ocurrió: la infección que no se produjo, el embarazo que no fue de riesgo, la mujer que pidió ayuda a tiempo. No hay nadie que reclame por un daño que nunca supo que evitó. Por eso, cuando hay que elegir, la prevención pierde frente al tratamiento, y el tratamiento frente a la infraestructura visible. Es una regla de decisión comprensible y, a la vez, una forma de transferir el costo a quienes todavía no están enfermos.",
+      "El caso de Character.AI, que parece de otro mundo, toca la misma cuestión desde otro ángulo. Cuando una empresa quiebra, la ley trata sus bases de datos como activos para pagar a los acreedores. Pero esas bases contienen conversaciones hechas en confianza, muchas de menores. La pregunta de los fiscales es, en el fondo, la misma: qué obligaciones sobreviven cuando quien las asumió deja de existir o decide irse.",
+      "Hipótesis prospectiva, que esta edición no puede demostrar: si la cooperación internacional sigue contrayéndose, los efectos sanitarios no aparecerán de inmediato en las estadísticas de mortalidad, sino años después, en las tasas de incidencia, en la resistencia antimicrobiana y en la desnutrición infantil, cuando ya será difícil atribuirlos a una decisión concreta. Esa demora es exactamente lo que hace fácil tomar la decisión.",
+      "Lo que sí puede afirmarse es más modesto. Las sociedades necesitan reglas de salida tan claras como las de entrada: plazos de transición, evaluación de impacto sobre los más expuestos y alguien con nombre que responda por la continuidad. No resuelven la escasez, pero impiden que el ajuste recaiga en silencio sobre quienes no tienen voz para reclamar lo que nunca recibieron."
+    ],
+    "firma": "Editorial de TvBioética, redactado con asistencia de IA"
+  },
+  "concepto": {
+    "termino": "Principio de no regresividad",
+    "definicion": "En el derecho internacional de los derechos humanos, en particular según la interpretación del Comité de Derechos Económicos, Sociales y Culturales de la ONU sobre el Pacto Internacional (PIDESC), los Estados deben avanzar progresivamente en la realización de derechos como la salud y la seguridad social, y cualquier medida deliberadamente regresiva requiere una justificación rigurosa: que se hayan considerado alternativas, que sea temporal y proporcionada, y que no afecte de forma desproporcionada a los grupos más desfavorecidos. El artículo 2.1 del Pacto incluye además la asistencia y la cooperación internacionales entre los medios para lograrlo.",
+    "porque": "Aparece esta semana porque varias noticias describen reducciones de servicios de salud y protección. Aplicado a esta edición, el concepto no permite afirmar que haya una violación: el principio obliga sobre todo a cada Estado respecto de su población, la obligación de cooperación internacional es más difusa, y las fuentes no dicen qué alternativas se evaluaron. Sí ofrece una vara para preguntar: ¿se justificó el recorte, es temporal y protege a quienes más lo necesitan?"
+  },
+  "radar": [
+    {
+      "cuando": "30 de noviembre al 10 de diciembre",
+      "titulo": "Sexta sesión del comité que negocia la Convención Marco de la ONU sobre Cooperación Tributaria Internacional",
+      "detalle": "En la Oficina de la ONU en Nairobi. Una negociación clave para la justicia fiscal y la capacidad de financiar la protección social.",
+      "url": "https://indico.un.org/event/1026153/",
+      "fuente": "Naciones Unidas"
+    },
+    {
+      "cuando": "1 de diciembre",
+      "titulo": "Día Mundial del Sida: «Acabar con el sida empieza por el acceso»",
+      "detalle": "Lema de ONUSIDA para 2026, el año en que la agencia cumple 30 años.",
+      "url": "https://www.unaids.org/en/2026-world-aids-day",
+      "fuente": "ONUSIDA"
+    },
+    {
+      "cuando": "1 y 3–4 de diciembre",
+      "titulo": "Subasta y audiencia de venta de los activos de Character.AI",
+      "detalle": "Según el aviso de la empresa, la subasta es el 1 de diciembre y la audiencia de venta ante el tribunal de quiebras de Delaware, el 3 y 4 de diciembre. Seguimos la objeción de los fiscales generales.",
+      "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/",
+      "fuente": "Character.AI"
+    },
+    {
+      "cuando": "4 de diciembre",
+      "titulo": "Informe de empleo de noviembre en Estados Unidos",
+      "detalle": "La Oficina de Estadísticas Laborales publica la Situación del Empleo a las 8:30 (hora del este). Seguimos el debate sobre IA y empleo.",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "fuente": "BLS"
+    },
+    {
+      "cuando": "12 de diciembre",
+      "titulo": "Día de la Cobertura Sanitaria Universal",
+      "detalle": "Lema de la OMS para 2026: «Atención de salud asequible: aquí y ahora», último de una serie de tres años sobre protección financiera.",
+      "url": "https://www.who.int/campaigns/universal-health-coverage-day/2026",
+      "fuente": "OMS"
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "Informe de Democracia y Desarrollo 2026: Democracias bajo presión",
+      "autor": "PNUD América Latina y el Caribe",
+      "donde": "2026",
+      "url": "https://www.undp.org/latin-america/democracy-and-development-report-2026",
+      "nota": "Sostiene que las democracias de la región se erosionan de forma gradual más que colapsar, y vincula esa erosión con la desigualdad política y el poder económico. Útil para leer la nota de Costa Rica sin reducirla a un episodio aislado."
+    },
+    {
+      "titulo": "Variation in Medical Ethics Recommendations Across Large Language Models: Case-Based Audit Study",
+      "autor": "Mitsuyama, Watanabe, Walston, Takita, Saito, Ishimaru y Ueda · JMIR AI",
+      "donde": "19 de octubre de 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728766",
+      "nota": "Cinco modelos de lenguaje respondieron 60 dilemas de ética médica con resultados muy distintos: las respuestas afirmativas fueron del 16,7 % al 44,4 %. Una advertencia concreta para quien piense en delegar el consejo ético en la IA, incluida la que asiste a este periódico."
+    },
+    {
+      "titulo": "The 2026 report of the Lancet Countdown on health and climate change",
+      "autor": "Marina Romanello y colaboradores · The Lancet",
+      "donde": "Octubre de 2026 (resumen de UCL)",
+      "url": "https://www.ucl.ac.uk/news/2026/oct/health-impacts-climate-change-outpace-climate-action",
+      "nota": "Una década de seguimiento de los daños del clima a la salud, para leer junto al balance de la COP31. Enlazamos el resumen de UCL porque la página de la revista no cargó."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    if(r.url){ d.appendChild(document.createTextNode(' ')); const a=el('a',null,'Fuente oficial: '+(r.fuente||r.url)); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.appendChild(a); }
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>

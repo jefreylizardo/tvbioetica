@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-11-22-edicion-11.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-11-22-edicion-11.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 11,
+  "fecha": "Domingo 22 de noviembre de 2026",
+  "proxima": "Domingo 29 de noviembre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "¿Qué le debe una sociedad a quien ya no puede trabajar, y quién decide cuánto?",
+  "preguntaBajada": "La CEPAL calcula que, sin ingresos por pensiones, la pobreza entre las personas mayores de la región pasaría del 10,4 % al 41,8 %, y al mismo tiempo advierte que el 55 % de la fuerza de trabajo no cotizaba en 2024. En Colombia, un tribunal suspendió de forma provisional una regla que encarecía las rentas vitalicias; en Ginebra, la OIT reeligió a su director general con la justicia social como bandera. Son hechos distintos y esta edición no sostiene que uno explique al otro. Los reúne una pregunta vieja de la ética pública: qué protección se le debe a quien envejece, enferma o queda fuera del trabajo, y con qué voz cuenta en esa decisión.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "CEPAL: pobreza en mínimo histórico, pensiones bajo presión",
+      "texto": "Según el Panorama Social 2026, presentado el 18 de noviembre, la pobreza por ingresos bajó al 24,4 % en 2025 (156 millones de personas); el informe dedica su análisis a la sostenibilidad de los sistemas de pensiones."
+    },
+    {
+      "titulo": "COP31 cierra sin decisión adoptada",
+      "texto": "La conferencia de Antalya terminó el 22 de noviembre, dos días después de lo previsto, sin que se adoptara el texto de decisión general; la cifra de 120.000 millones para adaptación había salido de los borradores."
+    },
+    {
+      "titulo": "Ébola en la RD del Congo: seis meses de emergencia internacional",
+      "texto": "La OMS informó el 17 de noviembre más de 11.300 casos y unas 5.500 muertes; más de una cuarta parte de los casos confirmados son niñas y niños."
+    },
+    {
+      "titulo": "OIT: Houngbo reelegido",
+      "texto": "El Consejo de Administración reeligió el 16 de noviembre a Gilbert F. Houngbo con 51 votos a favor y 5 abstenciones, para el período 2027–2032."
+    }
+  ],
+  "portada": {
+    "seccion": "Seguridad social y pensiones",
+    "titulo": "CEPAL: la pobreza cae a su nivel más bajo registrado, y las pensiones explican buena parte de lo que se juega en la vejez",
+    "sumario": "Fuentes: página oficial de la publicación de la CEPAL (no leímos el informe completo) y las notas de IPS, EFE (vía Diario Libre) y La Estrella de Panamá, que coinciden en las cifras. El comunicado de prensa de la CEPAL no pudo consultarse.",
+    "cuerpo": [
+      "La Comisión Económica para América Latina y el Caribe (CEPAL) presentó el 18 de noviembre en Santiago el «Panorama Social de América Latina y el Caribe 2026: desafíos de la sostenibilidad de los sistemas de pensiones». Según las notas de IPS y de EFE, la pobreza por ingresos bajó del 25,5 % en 2024 al 24,4 % en 2025, el nivel más bajo de la serie, y el número de personas pobres pasó de 162 a 156 millones. La pobreza extrema bajó del 9,7 % al 9,4 %, unos 60 millones de personas. La pobreza multidimensional pasó del 20,3 % al 19,4 %.",
+      "El promedio esconde distancias grandes. Según IPS, la pobreza alcanza al 36,8 % de la población rural frente al 21,7 % de la urbana; al 37,3 % de niñas, niños y adolescentes; y al 40,9 % de la población indígena en los diez países con datos étnicos, frente al 17,2 % de la población ni indígena ni afrodescendiente. El índice de Gini, en 15 países, pasó de 0,461 en 2019 a 0,443 en 2025: baja, pero sigue siendo alta en comparación con otras regiones, según la misma fuente.",
+      "El tema central del informe es la vejez. La cifra que más circula es una simulación: según el secretario ejecutivo de la CEPAL, José Manuel Salazar-Xirinachs, sin ingresos por pensiones la pobreza monetaria entre las personas mayores aumentaría del 10,4 % al 41,8 %. Es un ejercicio contrafactual, no una predicción; muestra cuánto pesa hoy la pensión en el ingreso de los hogares mayores.",
+      "Junto a ese efecto protector, el informe describe tres tensiones, según las notas consultadas. La primera es la cobertura: en 2024, el 55 % de la fuerza de trabajo de la región no cotizaba a ningún sistema de pensiones. La segunda es la suficiencia: la pensión contributiva media equivalía a 1,3 veces el salario mínimo promedio en los 14 países analizados. La tercera es el costo: el gasto público en pensiones pasó del 4,3 % al 4,9 % del PIB entre 2014 y 2024, en un contexto de envejecimiento acelerado e informalidad persistente.",
+      "Las pensiones no contributivas, financiadas con impuestos, son el cambio más visible de las dos últimas décadas: según IPS, cubrían al 4,7 % de las personas de 65 años y más en 2000 y al 33,6 % en 2024, aunque con montos que tienden a ser bajos. Las brechas de género siguen abiertas: la tasa de ocupación de las mujeres es del 50 % frente al 72 % de los hombres, sus ingresos laborales son un 22,8 % menores, su cobertura de pensiones es 7,2 puntos inferior y sus pensiones, un 11,5 % más bajas. Ocho países incorporaron en las dos últimas décadas mecanismos para reducir esas brechas, entre ellos el reconocimiento del trabajo de cuidados.",
+      "«La sostenibilidad de los sistemas de pensiones debe ser una prioridad de política pública en América Latina y el Caribe», dijo Salazar-Xirinachs, según EFE. Qué no sabemos: las notas no detallan cifras por país ni las proyecciones demográficas del informe, y no leímos el documento completo; tampoco permiten atribuir la baja de la pobreza a una causa concreta. Un dato no desmiente al otro: que la pobreza baje y que los sistemas de pensiones enfrenten problemas de cobertura y financiamiento pueden ser ciertos a la vez."
+    ],
+    "fuentes": [
+      {
+        "nombre": "CEPAL · Panorama Social de América Latina y el Caribe 2026: desafíos de la sostenibilidad de los sistemas de pensiones (página de la publicación)",
+        "url": "https://www.cepal.org/es/publicaciones/90497-panorama-social-america-latina-caribe-2026-desafios-la-sostenibilidad-sistemas"
+      },
+      {
+        "nombre": "IPS · En América Latina hay 156 millones de pobres (18 nov 2026)",
+        "url": "https://ipsnoticias.net/2026/11/en-america-latina-hay-156-millones-de-pobres/"
+      },
+      {
+        "nombre": "Diario Libre / EFE · La pobreza en Latinoamérica cae al 24,4 % en 2025 (18 nov 2026)",
+        "url": "https://www.diariolibre.com/economia/consumo/2026/11/18/cepal-pobreza-latinoamerica-cae-al-244--en-2025-minimo-historico/3724312"
+      },
+      {
+        "nombre": "La Estrella de Panamá · Una cuarta parte de la población de América Latina vive en pobreza por ingresos (20 nov 2026)",
+        "url": "https://www.laestrella.com.pa/economia/cepal-una-cuarta-parte-de-la-poblacion-de-america-latina-vive-en-pobreza-por-ingresos-GB27510341"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas para leer un informe sobre pensiones",
+    "puntos": [
+      "¿La cifra habla de cobertura (cuántos reciben), de suficiencia (cuánto reciben) o de sostenibilidad (quién paga y hasta cuándo)?",
+      "¿Es un dato observado o una simulación, como «qué pasaría sin pensiones»?",
+      "¿Quién queda fuera del promedio: mujeres, trabajadores informales, población rural, pueblos indígenas?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "Clima, salud y desigualdad",
+      "lugar": "Antalya · cierre de la COP31 (22 de noviembre)",
+      "titulo": "La COP31 termina sin decisión adoptada: la meta de adaptación quedó sin cifra y los combustibles fósiles, sin mención",
+      "sumario": "Fuentes: declaración del World Resources Institute (WRI) y crónicas de Kyunghyang Shinmun y Down To Earth; borrador oficial de la CMNUCC del 16 de noviembre. No leímos el texto final.",
+      "texto": [
+        "Seguimiento de la edición 10. La 31.ª Conferencia de las Partes, que debía cerrar el 20 de noviembre, terminó el 22 sin que se adoptara la decisión general. Según Kyunghyang Shinmun, el presidente de la COP31, Murat Kurum, dijo en el plenario de cierre que el texto de decisión no había sido adoptado. Según el WRI, al no haber consenso, el borrador del «pacto de Antalya» no tiene valor formal.",
+        "En adaptación, el borrador oficial del 16 de noviembre decía que triplicar la financiación debía llegar a «al menos 120.000 millones de dólares». Según Down To Earth y Carbon Brief, esa cifra salió de los borradores posteriores; el último texto reiteraba triplicar la financiación para 2035 sin cifra ni línea de base y proponía una hoja de ruta «de Antalya a Adís Abeba». El mismo borrador del 16 de noviembre cita la estimación del PNUMA: necesidades de unos 305.000 millones anuales hacia 2035 frente a 28.000–32.000 millones de financiación pública internacional para adaptación en 2024.",
+        "El desacuerdo final fue sobre los combustibles fósiles. Según Kyunghyang, el último borrador no usaba las palabras «fósil», «petróleo» ni «carbón» y solo reafirmaba el consenso de la COP28; la Unión Europea, por boca del ministro irlandés Dara O'Brien, dijo oponerse al texto, y Panamá y otros países también. Ghana y Rusia expresaron reparos por razones distintas, según Down To Earth. Se mantuvo en el borrador una meta de llevar la electricidad al 35 % del consumo final de energía en 2035, con apoyo de más de 70 países según el WRI; Carbon Brief advierte confusión sobre el número exacto.",
+        "Sobre salud, solo el borrador del 16 de noviembre reconocía los daños del clima y pedía reforzar la resiliencia de los sistemas de salud; ninguna de las crónicas del cierre dice qué quedó de esa parte. Qué no sabemos: qué decisiones técnicas de otros puntos de agenda sí se adoptaron, y qué pasará con el mecanismo de transición justa, cuyo diseño quedó en disputa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "WRI · Statement: Hollow Outcome at COP31 a Failure of Political Leadership (22 nov 2026)",
+          "url": "https://www.wri.org/news/statement-hollow-outcome-cop31-failure-political-leadership"
+        },
+        {
+          "nombre": "Kyunghyang Shinmun · COP31 ultimately ends in «no agreement» (22 nov 2026)",
+          "url": "https://www.khan.co.kr/en/article/202611222110007/"
+        },
+        {
+          "nombre": "Down To Earth · COP31: Cover decision retains 35% electrification target… (22 nov 2026)",
+          "url": "https://www.downtoearth.org.in/climate-change/cop31-cover-decision-retains-35-electrification-target-but-leaves-fossil-fuel-transition-and-climate-finance-unresolved"
+        },
+        {
+          "nombre": "CMNUCC · Borrador de decisión de la presidencia (versión del 16 nov 2026)",
+          "url": "https://unfccc.int/sites/default/files/resource/dt_cop31_cover_decision.pdf"
+        },
+        {
+          "nombre": "Carbon Brief · DeBriefed 20 November 2026",
+          "url": "https://www.carbonbrief.org/debriefed-20-november-2026-deal-distant-fossil-fuel-fractions-coalitions-seek-progress"
+        }
+      ]
+    },
+    {
+      "seccion": "Salud global",
+      "lugar": "República Democrática del Congo · OMS (11 y 17 de noviembre)",
+      "titulo": "Ébola: seis meses de emergencia internacional, más de 11.300 casos y trabajadores de salud que esperan su pago",
+      "sumario": "Fuente primaria: palabras del director general de la OMS en la sesión informativa con Estados miembros (11 nov) y en rueda de prensa (17 nov). Cifras de la OMS; no las contrastamos con otras fuentes.",
+      "texto": [
+        "El 17 de noviembre se cumplieron seis meses desde que el director general de la OMS, Tedros Adhanom Ghebreyesus, declaró el brote de ébola en la República Democrática del Congo emergencia de salud pública de importancia internacional. Ese día se reunió el Comité de Emergencias para revisar la declaración; su recomendación no figuraba en el texto que leímos. Según la OMS, los casos notificados superan los 11.300 y las muertes rondan las 5.500, más del doble que tres meses antes; se registran entre 400 y 500 casos nuevos por semana, y dos tercios de las muertes confirmadas ocurren fuera de los centros de tratamiento.",
+        "La epidemia toca a los más vulnerables: según la OMS, niñas y niños son más de una cuarta parte de los casos confirmados y un tercio de las muertes. Hay avances: la transmisión rápida se detuvo en la mayoría de los primeros focos, los laboratorios pasaron de dos a más de dos docenas y hay cerca de 2.000 camas de tratamiento. Un ensayo con la vacuna Ervebo comenzó en octubre, y dos candidatas diseñadas específicamente contra el virus Bundibugyo podrían empezar a probarse «ya la próxima semana», según dijo la OMS el 17 de noviembre.",
+        "Tres cuestiones éticas aparecen en las propias palabras de la OMS. Los retrasos en el pago al personal de primera línea están generando tensiones. La inseguridad interrumpe la respuesta: la OMS informó un ataque en Cantine-Aloya en el que murieron 66 civiles, entre ellos tres trabajadores de salud, y más de mil contactos se perdieron para el seguimiento; las fuentes que leímos no atribuyen la autoría. Y el director general pidió a los países con restricciones generales de viaje que las levanten.",
+        "Qué no sabemos: el déficit de financiamiento de la respuesta, que la OMS no cuantificó en estos textos, ni el resultado de la reunión del Comité de Emergencias."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Palabras del director general en la rueda de prensa (17 nov 2026)",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---17-november-2026"
+        },
+        {
+          "nombre": "OMS · Palabras del director general en la sesión informativa con Estados miembros sobre el ébola (11 nov 2026)",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026"
+        }
+      ]
+    },
+    {
+      "seccion": "Salud global y financiamiento",
+      "lugar": "Mundo · Informe mundial sobre la tuberculosis 2026 (12 de noviembre)",
+      "titulo": "Tuberculosis: los países suben 14 % su financiamiento propio mientras cae la ayuda internacional",
+      "sumario": "Fuente primaria: comunicado de la OMS sobre el Informe mundial sobre la tuberculosis 2026.",
+      "texto": [
+        "Según la OMS, 10,6 millones de personas enfermaron de tuberculosis en 2025 y 1,1 millones murieron. Las muertes bajaron un 35 % desde 2015, pero la incidencia solo un 14 %, lejos del hito del 50 % fijado para 2025; el organismo dice que el progreso «ha sido demasiado lento». Treinta países concentran el 88 % de los casos.",
+        "El dato regional que nos toca: las Américas son la única región donde la incidencia sube, por quinto año consecutivo, hasta un 13 % por encima del nivel de 2015, según la OMS. De 10,6 millones de personas enfermas, 8,4 millones fueron diagnosticadas; unos 2,2 millones quedaron sin diagnóstico o sin notificar.",
+        "En financiamiento, el informe registra un movimiento que interesa a la economía de la salud: el financiamiento interno para tuberculosis subió un 14 %, hasta 5.600 millones de dólares, entre 2024 y 2025, lo que según la OMS compensó «en parte» una caída de magnitud similar en la financiación internacional. La investigación recibió 1.200 millones en 2023, frente a una meta de 5.000 millones anuales para 2027.",
+        "Qué no sabemos: el comunicado no da la cifra exacta de la caída de la ayuda ni la distribución por país del aumento del gasto propio, de modo que no permite saber si los países con mayor carga son los que más aumentaron."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OMS · Amid challenges, countries increase domestic investment to protect progress against tuberculosis (12 nov 2026)",
+          "url": "https://www.who.int/news/item/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis"
+        }
+      ]
+    },
+    {
+      "seccion": "Trabajo y protección social",
+      "lugar": "Ginebra · 358.ª reunión del Consejo de Administración de la OIT (16 de noviembre)",
+      "titulo": "La OIT reelige a Gilbert F. Houngbo; la IA y la informalidad, en su agenda",
+      "sumario": "Fuente primaria: comunicados de la Organización Internacional del Trabajo (16 y 20 nov).",
+      "texto": [
+        "Seguimiento del radar de la edición 10. El Consejo de Administración de la OIT reeligió el 16 de noviembre, en votación secreta, a Gilbert F. Houngbo (Togo) como director general, con 51 votos a favor y 5 abstenciones; la mayoría necesaria era más de la mitad de los 56 miembros con derecho a voto. Según la OIT, las otras dos candidaturas, de Yolanda Díaz Pérez (España) y Javier González-Olaechea Franco (Perú), se retiraron antes de la votación. El nuevo mandato irá del 1 de octubre de 2027 al 30 de septiembre de 2032.",
+        "Entre sus prioridades, la OIT menciona reforzar las funciones normativas y de control, ampliar la presencia en el terreno, abordar el impacto de la inteligencia artificial en el trabajo y asegurar la sostenibilidad financiera de la organización. Houngbo habló de «promover la justicia social como fundamento de una paz universal y duradera» y dijo que el tripartismo sigue siendo su «fuerza más preciosa».",
+        "La misma reunión aprobó una hoja de ruta mundial 2027–2032 para la transición de la economía informal a la formal, un tema que conecta con la portada: la informalidad es una de las razones por las que más de la mitad de la fuerza de trabajo latinoamericana no cotiza para su pensión, según la CEPAL. Qué no sabemos: el contenido detallado de esa hoja de ruta, que no leímos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "OIT · Gilbert F. Houngbo re-elected Director-General of the International Labour Organization (16 nov 2026)",
+          "url": "https://www.ilo.org/resource/news/gilbert-f-houngbo-re-elected-director-general-international-labour"
+        },
+        {
+          "nombre": "OIT · ILO Governing Body concludes its 358th Session (20 nov 2026)",
+          "url": "https://www.ilo.org/resource/news/ilo-governing-body-concludes-its-358th-session"
+        }
+      ]
+    },
+    {
+      "seccion": "Seguridad social y pensiones",
+      "lugar": "Colombia · Consejo de Estado (auto del 12 de noviembre)",
+      "titulo": "Consejo de Estado suspende de forma provisional el decreto que cambió el cálculo de las rentas vitalicias atadas al salario mínimo",
+      "sumario": "Fuente secundaria: Portafolio (19 nov y 26 oct). No leímos el auto ni el decreto. Es una medida cautelar: no hay decisión de fondo.",
+      "texto": [
+        "Seguimiento de la edición 10. Según Portafolio, el Consejo de Estado suspendió provisionalmente, mediante auto del 12 de noviembre, el Decreto 1485 de 2025. Ese decreto cambió la fórmula del llamado «deslizamiento» del salario mínimo, la diferencia que se produce cuando el mínimo sube más que la inflación, y que deben cubrir las aseguradoras que pagan rentas vitalicias de un salario mínimo. Según el diario, el indicador pasó de cerca de 0,39 % a 1,99 %, y los demandantes calculan que el capital necesario para una renta vitalicia de un salario mínimo subió de unos 349 a cerca de 549,6 millones de pesos.",
+        "Demandaron Asofondos, Fasecolda y una aseguradora. Según Portafolio, el tribunal señaló un posible vicio de procedimiento: el Gobierno no consultó a la Superintendencia de Industria y Comercio sobre el efecto en la competencia, como exige la Ley 1340 de 2009, y el Ministerio de Hacienda reconoció no haber pedido ese concepto. Mientras se decide el fondo, vuelve a aplicarse la metodología del Decreto 036 de 2015.",
+        "La otra parte: el Ministerio defendió el cambio porque, a su juicio, el método anterior generaba desequilibrios que podían amenazar la sostenibilidad fiscal; afirmó que el Estado mantiene una cobertura del 97,8 % sobre las reservas actuales y que el daño no era inminente porque los efectos de pago empezarían en 2027. En octubre, Hacienda había publicado un proyecto de decreto con dos esquemas para que el Estado cubra ese riesgo; su memoria justificativa dice que el cambio de 2025 «podría» estar relacionado con la caída de nuevas rentas vitalicias, sin afirmarlo.",
+        "Qué no sabemos: si el proyecto de octubre seguirá su curso tras la suspensión, ni cuándo resolverá el Consejo de Estado. Para la ética de la seguridad social, el caso muestra una tensión real: indexar pensiones al salario mínimo protege el poder de compra de quien se jubila, pero alguien debe cargar con el riesgo de esa promesa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Portafolio · Consejo de Estado suspendió decreto del Gobierno Petro sobre el salario mínimo que afectaba algunas pensiones (19 nov 2026)",
+          "url": "https://www.portafolio.co/economia/gobierno/consejo-de-estado-suspendio-decreto-del-gobierno-petro-sobre-el-salario-minimo-que-afectaba-algunas-pensiones-506672"
+        },
+        {
+          "nombre": "Portafolio · Proyecto de decreto propone dos esquemas para que el Estado cubra riesgo de las pensiones ligadas al salario mínimo (26 oct 2026)",
+          "url": "https://www.portafolio.co/economia/proyecto-de-decreto-propone-2-esquemas-para-que-el-estado-cubra-riesgo-de-las-pensiones-ligadas-al-salario-minimo-505162"
+        }
+      ]
+    },
+    {
+      "seccion": "Ética de la inteligencia artificial",
+      "lugar": "Unión Europea · Comisión Europea (16 de noviembre)",
+      "titulo": "Los asesores científicos y el grupo de ética de la UE piden no debilitar las reglas sobre IA y evaluar los modelos con capacidad propia",
+      "sumario": "Fuente primaria: noticia de la Dirección General de Investigación e Innovación de la Comisión Europea. No leímos la declaración completa.",
+      "texto": [
+        "El Grupo de Asesores Científicos Principales de la Comisión Europea y el Grupo Europeo de Ética de la Ciencia y las Nuevas Tecnologías publicaron una declaración conjunta, un paso que la propia Comisión califica de «inusual», titulada «La próxima fase de la inteligencia artificial: gobernar para la seguridad, la protección y la agencia humana». Su mensaje central es que las salvaguardas tradicionales «ya no bastan».",
+        "Hacen cuatro recomendaciones: mantener reglas firmes, con la seguridad y la agencia humana como requisitos previos; calibrar la velocidad de desarrollo y despliegue según el grado de peligro potencial; crear capacidad de evaluación independiente, de modo que la UE evalúe los modelos por sí misma en lugar de delegarlo en los desarrolladores comerciales; y construir un ecosistema de aprendizaje continuo con métodos de evaluación que evolucionen con la tecnología.",
+        "La declaración advierte que la falta de compromiso político o de capacidad institucional, y los esfuerzos externos por retrasar o debilitar la legislación, podrían comprometer las salvaguardas existentes. La nota no identifica a quién se refiere con esos esfuerzos externos. Cita el Reglamento de IA de 2024, el código de buenas prácticas para IA de uso general de 2025 y la propuesta de Ley de Desarrollo de la Nube y la IA.",
+        "Para la bioética, la tercera recomendación es la más familiar: la ética de la investigación aprendió hace décadas que quien gana con un producto no debería ser el único que certifica su seguridad."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea · AI requires rigorous safeguards and rules that keep pace with technological advances, experts tell the European Commission (16 nov 2026)",
+          "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en"
+        }
+      ]
+    },
+    {
+      "seccion": "Mercado laboral y IA",
+      "lugar": "Estados Unidos · perspectivas 2027 de Goldman Sachs (16 de noviembre)",
+      "titulo": "La ola de despidos por IA no llegó en 2026; Goldman Sachs pronostica que llegará después",
+      "sumario": "Fuente secundaria: Fortune, sobre el informe de perspectivas de Goldman Sachs, que no leímos. Separamos datos observados de pronósticos.",
+      "texto": [
+        "Datos observados, según Fortune: las solicitudes iniciales de subsidio por desempleo subieron a 200.000 en la semana al 7 de noviembre, con un promedio de cuatro semanas de 195.000, cerca de los mínimos de la serie; en septiembre hubo 5,4 millones de contrataciones y 1,6 millones de despidos (1 % del empleo), según la encuesta JOLTS del Departamento de Trabajo. El mercado laboral estadounidense sigue en un régimen de «pocas contrataciones, pocos despidos».",
+        "Pronósticos, no hechos: Goldman Sachs espera que ese régimen dure un año más «antes de que el desplazamiento por IA empiece a tener un impacto mayor». Un economista del banco estima que hasta el 9 % de los trabajadores, uno de cada once, podría ser desplazado durante la transición, y sostiene que la disrupción laboral se acelera en las recesiones. El propio banco llama a su calendario una «mejor conjetura».",
+        "Fortune cita además al Laboratorio de Economía Digital de Stanford: no observa un desplazamiento generalizado asociado a la IA, pero el empleo de jóvenes de 22 a 25 años en los puestos más expuestos estaba un 19 % por debajo del contrafactual, frente al 15 % un año antes. Los autores aclaran que esos patrones son descriptivos, no causales.",
+        "Seguimiento de la edición 10: el informe de empleo de noviembre de la Oficina de Estadísticas Laborales se publica el 4 de diciembre (ver «En el radar»)."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Fortune · The AI layoff wave never arrived in 2026. Goldman says it's just delayed (16 nov 2026)",
+          "url": "https://fortune.com/2026/11/16/why-no-ai-layoff-wave-goldman-sachs-outlook-recession-jobs/"
+        }
+      ]
+    },
+    {
+      "seccion": "Bioética clínica y final de la vida",
+      "lugar": "Canadá · Cámara de los Comunes (17 de noviembre)",
+      "titulo": "El proyecto C-41 sobre ayuda médica para morir supera la segunda lectura y pasa a comité",
+      "sumario": "Fuente secundaria: The Canadian Press (vía CP24); página oficial del proyecto en el Departamento de Justicia de Canadá.",
+      "texto": [
+        "Seguimiento de la edición 10. Según The Canadian Press, la Cámara de los Comunes aprobó el 17 de noviembre en segunda lectura el proyecto C-41, por 225 votos contra 89, y lo envió al comité de justicia y derechos humanos. La víspera, la Cámara aprobó una moción del ministro de Justicia, Sean Fraser, para limitar el debate a un día más.",
+        "El proyecto permitiría las solicitudes anticipadas de ayuda médica para morir, por ejemplo para personas con demencia o ELA que pierdan su capacidad de decidir, con el acuerdo de dos profesionales independientes, y cada provincia decidiría si las implementa. Al mismo tiempo, impediría la ampliación prevista a personas cuya única condición sea una enfermedad mental. Según la misma fuente, debe aprobarse en ambas cámaras antes del 17 de marzo, cuando vence la exclusión temporal vigente.",
+        "Las posiciones: el Gobierno sostiene que hubo «amplia oportunidad» de debate y que seguirá en comité. Los conservadores apoyan cerrar el acceso por enfermedad mental, pero pidieron dividir el proyecto para discutir con más tiempo las solicitudes anticipadas; la diputada Tamara Jansen calificó la limitación del debate de «absolutamente vergonzosa». El Bloque Quebequés también criticó la limitación. Las fuentes no recogen la posición de otros partidos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "CP24 / The Canadian Press · Bill proposing changes to medical assistance in dying law passes hurdle in Commons (17 nov 2026)",
+          "url": "https://www.cp24.com/news/canada/2026/11/17/bill-proposing-changes-to-medical-assistance-in-dying-law-passes-hurdle-in-commons/"
+        },
+        {
+          "nombre": "Departamento de Justicia de Canadá · Proyecto de ley C-41",
+          "url": "https://www.justice.gc.ca/eng/csj-sjc/pl/c41/index.html"
+        }
+      ]
+    },
+    {
+      "seccion": "Genómica y biotecnología",
+      "lugar": "Estados Unidos · debate en Trends in Genetics y The Scientist (noviembre)",
+      "titulo": "Una empresa pide legalizar la edición terapéutica de embriones; los críticos responden con seguridad, eugenesia y confianza",
+      "sumario": "Fuente secundaria: The Scientist (republicado por Genetic Literacy Project el 5 nov). El artículo de opinión original en Trends in Genetics está enlazado; solo leímos su resumen indirecto.",
+      "texto": [
+        "Según The Scientist, Cathy Tie, fundadora y directora ejecutiva de Origin Genomics, publicó en Trends in Genetics un artículo de opinión titulado «No bird soars in a calm: therapeutic germline gene editing». Sostiene que las barreras técnicas que frenaron a las generaciones anteriores de edición de embriones —ediciones fuera del objetivo, grandes deleciones, anomalías cromosómicas y mosaicismo— «están siendo superadas», y compara el debate actual con la controversia que rodeó en su momento a la fecundación in vitro. La empresa trabaja con embriones donados por parejas portadoras de mutaciones para Huntington, fibrosis quística, Tay-Sachs y cánceres hereditarios, y Tie espera que el Congreso levante la prohibición vigente.",
+        "Esa prohibición existe: según la misma fuente, la FDA tiene vedado considerar solicitudes de ensayos clínicos en los que un embrión humano se cree o modifique intencionadamente para incluir una modificación genética heredable. Los críticos citados plantean riesgos de seguridad, eugenesia y «bebés de diseño»; Fyodor Urnov, de la Universidad de California en Berkeley, dijo a NPR que no cree que estas empresas «estén siendo honestas» sobre sus verdaderas razones.",
+        "Lo que la bioética preguntaría primero: qué alternativas existen hoy para esas mismas familias, como el diagnóstico genético preimplantacional, y qué beneficio adicional justificaría modificar la línea germinal de personas que aún no existen y no pueden consentir. Ninguna de las fuentes resuelve esa pregunta. Qué no sabemos: la fecha exacta de publicación del artículo de opinión y si hay datos experimentales publicados de la empresa."
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Scientist · New push to make editing human embryos legal comes under scrutiny",
+          "url": "https://www.the-scientist.com/new-push-to-make-editing-human-embryos-legal-comes-under-scrutiny-75125"
+        },
+        {
+          "nombre": "Trends in Genetics · Tie C., «No bird soars in a calm: therapeutic germline gene editing» (resumen)",
+          "url": "https://www.cell.com/trends/genetics/abstract/S0168-9525(26)00218-0"
+        },
+        {
+          "nombre": "Genetic Literacy Project · With technical barriers to human embryo editing falling, ethical concerns escalate (5 nov 2026)",
+          "url": "https://geneticliteracyproject.org/2026/11/05/with-technical-barriers-to-human-embryo-editing-falling-ethical-concerns-escalate/"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "Proteger la vejez: ¿ampliar pensiones no contributivas o fortalecer el pilar contributivo?",
+    "intro": "El Panorama Social de la CEPAL muestra a la vez que las pensiones no contributivas pasaron de cubrir al 4,7 % al 33,6 % de las personas mayores, y que más de la mitad de la fuerza de trabajo no cotiza. Ante la misma evidencia, hay dos caminos defendibles que compiten por los mismos recursos fiscales. Presentamos la mejor versión de cada uno.",
+    "a": {
+      "titulo": "Primero, una pensión básica para todas las personas mayores",
+      "cuerpo": [
+        "Si el 55 % de la fuerza de trabajo no cotiza, un sistema que protege según lo cotizado deja fuera, por diseño, a quienes tuvieron vidas laborales informales, interrumpidas por cuidados o mal pagadas: sobre todo mujeres, población rural y pueblos indígenas. Esperar a que la formalización llegue es pedirles a los mayores de hoy que paguen por una transición que no controlan.",
+        "Una pensión básica financiada con impuestos separa la protección mínima del historial laboral, reduce la pobreza de inmediato y es simple de administrar. La simulación de la CEPAL sugiere cuánto importa el ingreso por pensiones en la vejez. Desde la justicia, el argumento es que la dignidad en la vejez no debería depender de haber tenido un empleo formal."
+      ]
+    },
+    "b": {
+      "titulo": "Primero, más personas cotizando y mejores pensiones contributivas",
+      "cuerpo": [
+        "Las pensiones no contributivas tienden a pagar montos bajos y su costo crece con el envejecimiento; el gasto en pensiones ya pasó del 4,3 % al 4,9 % del PIB en una década, según la CEPAL. Ampliarlas sin una base contributiva sólida puede volverlas fiscalmente frágiles, y en algunos diseños reducir el incentivo a cotizar, aunque la evidencia sobre ese efecto es discutida.",
+        "Fortalecer el pilar contributivo —formalizar, cotizar por los ingresos de plataformas y de trabajadores independientes, reconocer los períodos de cuidado— construye derechos que el trabajador siente propios y que dan suficiencia, no solo un piso. Desde la justicia, el argumento es la reciprocidad y la sostenibilidad entre generaciones: una promesa que no se puede financiar mañana no protege a nadie."
+      ]
+    },
+    "cierre": "Las dos posiciones no son excluyentes y muchos sistemas combinan ambos pilares; la discusión real es de secuencia, montos y financiamiento. Ninguna fuente de esta edición compara su costo y su efecto por país, y esa pregunta empírica sigue abierta."
+  },
+  "ensayo": {
+    "titulo": "Lo que se le debe a quien ya no trabaja",
+    "bajada": "Reflexión editorial. Las afirmaciones prospectivas están marcadas como hipótesis.",
+    "cuerpo": [
+      "Toda pensión es una promesa hecha a través del tiempo. Quien cotiza hoy confía en que alguien, dentro de treinta o cuarenta años, cumplirá; quien recibe una pensión no contributiva confía en que la sociedad sostendrá un piso aunque su vida laboral no haya dejado registro. En ambos casos, lo que está en juego no es solo dinero, sino una idea de qué nos debemos unos a otros cuando el cuerpo o el mercado ya no permiten ganarse la vida.",
+      "La bioética suele mirar la vulnerabilidad en el hospital: el paciente que no puede decidir, la persona que no puede consentir. Pero la vejez sin ingresos es también una vulnerabilidad, y una de las más previsibles. A diferencia de una epidemia, se sabe con décadas de anticipación quiénes envejecerán y en qué condiciones. Por eso la pregunta ética no es si habrá personas mayores que necesiten protección, sino si las instituciones se prepararon a tiempo.",
+      "Los datos de esta semana muestran las dos caras. Por un lado, según la CEPAL, sin pensiones la pobreza entre las personas mayores sería cuatro veces mayor: la promesa, imperfecta, está funcionando para millones. Por otro, más de la mitad de quienes trabajan hoy no está construyendo esa promesa para sí. Y el caso colombiano recuerda que toda indexación tiene un pagador: si la pensión sigue al salario mínimo, alguien —una aseguradora, el Estado, los afiliados futuros— asume el riesgo de que ese salario crezca más rápido que lo previsto.",
+      "Hay un principio de justicia intergeneracional que ayuda a ordenar el debate: ninguna generación debería recibir una protección que obligue a la siguiente a renunciar a la suya. Es un principio exigente en ambas direcciones. Prohíbe prometer pensiones que no se pueden financiar, pero también prohíbe dejar a los mayores de hoy sin protección en nombre de un equilibrio futuro. La sostenibilidad no es un valor opuesto a la solidaridad; es la condición para que la solidaridad dure.",
+      "El otro principio es de voz. Las reglas de las pensiones son técnicas —tasas, fórmulas, reservas, parámetros— y eso las aleja del debate público justo cuando deciden más sobre la vida de la gente. Que un tribunal suspenda un decreto por no haber consultado a una autoridad de competencia es una cuestión de procedimiento, pero el procedimiento importa: es la forma en que una sociedad se obliga a escuchar antes de redistribuir riesgos.",
+      "Hipótesis prospectiva, que esta edición no puede demostrar: a medida que la población envejezca y el trabajo se transforme —por la informalidad persistente y, según algunos pronósticos, por la inteligencia artificial—, la legitimidad de los sistemas de pensiones dependerá menos de su rentabilidad y más de que la gente perciba que la promesa es creíble y justa. Comprobarlo exigiría seguir encuestas y reformas en el tiempo, y no lo hemos hecho aquí.",
+      "Lo que sí puede afirmarse es más modesto. Una sociedad dice mucho de sí misma en cómo trata a quienes ya no le son productivos en sentido estrecho. La pensión no es un premio al trabajo bien hecho, ni una dádiva: es la forma institucional de reconocer que la dependencia, en algún momento de la vida, es la condición normal de todo ser humano."
+    ],
+    "firma": "Editorial de TvBioética, redactado con asistencia de IA"
+  },
+  "concepto": {
+    "termino": "Piso de protección social",
+    "definicion": "Según la Recomendación 202 de la Organización Internacional del Trabajo (2012), es un conjunto de garantías básicas de seguridad social definidas en cada país que aseguran, como mínimo, acceso a atención de salud esencial y seguridad básica del ingreso a lo largo de la vida: para la niñez, para las personas en edad activa que no pueden obtener ingresos suficientes y para las personas mayores. Se distingue de los niveles superiores de protección, generalmente contributivos, que buscan mantener el nivel de vida y no solo evitar la pobreza.",
+    "porque": "Aparece esta semana porque las pensiones no contributivas que describe la CEPAL son una de las formas de construir la parte del piso destinada a la vejez. Aplicado a esta edición, el concepto no permite afirmar que la región ya tenga un piso completo: que un tercio de las personas mayores reciba una pensión no contributiva dice algo sobre cobertura, pero nada, por sí solo, sobre si los montos alcanzan para la seguridad básica del ingreso."
+  },
+  "radar": [
+    {
+      "cuando": "24 de noviembre",
+      "titulo": "Cierre de la Semana Mundial de Concienciación sobre la Resistencia a los Antimicrobianos",
+      "detalle": "Del 18 al 24 de noviembre, con el lema «Una sola salud, una sola acción: prevenir la resistencia ahora». Según la OMS, la resistencia antimicrobiana está asociada a más de 4,7 millones de muertes al año.",
+      "url": "https://www.who.int/campaigns/world-amr-awareness-week/world-amr-awareness-week-2026",
+      "fuente": "OMS"
+    },
+    {
+      "cuando": "4 de diciembre",
+      "titulo": "Informe de empleo de noviembre en Estados Unidos",
+      "detalle": "La Oficina de Estadísticas Laborales publica la Situación del Empleo de noviembre a las 8:30 (hora del este). Seguimos el debate sobre IA y empleo.",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "fuente": "BLS"
+    },
+    {
+      "cuando": "Marzo de 2027",
+      "titulo": "OIT: informe sobre la reforma y propuestas de presupuesto 2028–2029",
+      "detalle": "Según la OIT, el Consejo de Administración recibirá en marzo una actualización sobre la reforma de la organización y las propuestas preliminares de presupuesto.",
+      "url": "https://www.ilo.org/resource/news/ilo-governing-body-concludes-its-358th-session",
+      "fuente": "OIT"
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "Panorama Social de América Latina y el Caribe 2026: desafíos de la sostenibilidad de los sistemas de pensiones",
+      "autor": "CEPAL",
+      "donde": "Santiago, noviembre de 2026",
+      "url": "https://www.cepal.org/es/publicaciones/90497-panorama-social-america-latina-caribe-2026-desafios-la-sostenibilidad-sistemas",
+      "nota": "El informe completo detrás de la portada. Para quien trabaja en seguridad social, los capítulos sobre suficiencia y brechas de género son los que más pueden aportar; no lo revisamos completo para esta edición."
+    },
+    {
+      "titulo": "The next phase of artificial intelligence: governing for safety, security and human agency",
+      "autor": "Grupo de Asesores Científicos Principales y Grupo Europeo de Ética (Comisión Europea)",
+      "donde": "Noviembre de 2026",
+      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en",
+      "nota": "Declaración conjunta poco habitual entre científicos y especialistas en ética; la página enlaza el texto completo."
+    },
+    {
+      "titulo": "No bird soars in a calm: therapeutic germline gene editing",
+      "autor": "Cathy Tie, Trends in Genetics",
+      "donde": "2026",
+      "url": "https://www.cell.com/trends/genetics/abstract/S0168-9525(26)00218-0",
+      "nota": "El argumento a favor, en palabras de quien lo defiende. Conviene leerlo junto a la crítica de The Scientist enlazada en la nota de genómica."
+    },
+    {
+      "titulo": "Recomendación sobre los pisos de protección social, 2012 (núm. 202)",
+      "autor": "Organización Internacional del Trabajo",
+      "donde": "Ginebra, 2012",
+      "url": "https://normlex.ilo.org/dyn/nrmlx_es/f?p=NORMLEXPUB:12100:0::NO::P12100_INSTRUMENT_ID:3065524",
+      "nota": "Texto breve y fundacional para el concepto de la semana, en la base normativa NORMLEX de la OIT."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    if(r.url){ d.appendChild(document.createTextNode(' ')); const a=el('a',null,'Fuente oficial: '+(r.fuente||r.url)); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.appendChild(a); }
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>

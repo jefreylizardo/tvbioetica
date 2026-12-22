@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertulia Virtual de Bioética — Edición semanal</title>
+<meta name="description" content="Periódico semanal de bioética, ética en salud, equidad, derechos humanos y ética de la inteligencia artificial. Publicación dominical.">
+<link rel="canonical" href="https://tvbioetica.com/ediciones/2026-11-08-edicion-09.html">
+<meta property="og:title" content="Tertulia Virtual de Bioética">
+<meta property="og:description" content="La conversación semanal sobre bioética, dignidad, equidad y tecnología.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tvbioetica.com/ediciones/2026-11-08-edicion-09.html">
+<meta property="og:image" content="https://tvbioetica.com/og.png">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="TvBioética">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TVbioetica">
+<meta name="twitter:image" content="https://tvbioetica.com/og.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<meta name="theme-color" content="#10AF58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  CÓMO ACTUALIZAR ESTE PERIÓDICO CADA DOMINGO
+  ─────────────────────────────────────────────────────────────────────
+  Todo el contenido vive en el objeto EDICION, más abajo (busque
+  "const EDICION"). No hay que tocar el diseño ni el código: basta con
+  reemplazar ese objeto por el de la semana nueva y guardar el archivo.
+  La guía completa está en GUIA-ACTUALIZACION.md.
+═══════════════════════════════════════════════════════════════════════
+-->
+
+<style>
+:root{
+  --papel:#F4F6F2;
+  --papel-alt:#EAEEE7;
+  --tinta:#0E2019;
+  --tinta-suave:#4A5B52;
+  --verde:#10AF58;
+  --verde-hondo:#08633A;
+  --ciruela:#7B3B5D;
+  --regla:#D2DACE;
+  --realce:#FFFFFF;
+  --sombra:rgba(14,32,25,.07);
+  --max:1180px;
+}
+[data-tema="noche"]{
+  --papel:#0C1512;
+  --papel-alt:#12201A;
+  --tinta:#E8EFE8;
+  --tinta-suave:#9AAEA2;
+  --verde:#2BD177;
+  --verde-hondo:#7BE0AC;
+  --ciruela:#D99BC0;
+  --regla:#25362D;
+  --realce:#14231C;
+  --sombra:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:"Spectral",Georgia,"Times New Roman",serif;
+  font-weight:400;font-size:18px;line-height:1.68;
+  font-variant-numeric:oldstyle-num;
+}
+h1,h2,h3,h4,.display{font-family:"Fraunces","Fraunces Fallback",Georgia,serif;font-variation-settings:"SOFT" 0,"WONK" 1;line-height:1.08;margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.env{max-width:var(--max);margin:0 auto;padding:0 22px}
+:focus-visible{outline:2.5px solid var(--verde);outline-offset:3px;border-radius:2px}
+
+/* ── Cabecera ─────────────────────────────────────────── */
+.cinta{background:var(--tinta);color:var(--papel);font-size:13.5px;letter-spacing:.01em}
+[data-tema="noche"] .cinta{background:#08110D}
+.cinta .env{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.cinta a{text-decoration:none;opacity:.85}
+.cinta a:hover{opacity:1;text-decoration:underline}
+.cinta-soc{display:flex;gap:16px;align-items:center}
+
+.masthead{padding:30px 0 16px;border-bottom:1px solid var(--regla)}
+.masthead .env{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.marca{display:flex;gap:16px;align-items:center;flex:1 1 320px;text-decoration:none}
+.logo{width:62px;height:62px;flex:none;--logo-oscuro:var(--verde-hondo)}
+.logo .techo{fill:none;stroke:var(--verde);stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+.logo .muro{fill:none;stroke:var(--logo-oscuro);stroke-width:7;stroke-linecap:round}
+.logo .latido{fill:none;stroke:var(--verde);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.logo .hoja{fill:none;stroke:var(--logo-oscuro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+footer .logo{--logo-oscuro:#BFE0CC}
+.nombre{font-size:clamp(30px,6.4vw,46px);font-weight:700;letter-spacing:-.022em}
+.nombre em{font-style:normal;color:var(--verde-hondo)}
+.subnombre{font-size:14.5px;color:var(--tinta-suave);font-style:italic;margin-top:3px;letter-spacing:.02em}
+.datos-ed{text-align:right;font-size:14px;color:var(--tinta-suave);line-height:1.5;flex:0 1 auto}
+.datos-ed b{display:block;color:var(--tinta);font-weight:600;font-size:15px}
+.btn-tema{background:none;border:1px solid var(--regla);color:var(--tinta-suave);border-radius:999px;
+  padding:6px 13px;font-family:inherit;font-size:13.5px;cursor:pointer;margin-top:8px}
+.btn-tema:hover{border-color:var(--verde);color:var(--verde-hondo)}
+
+/* ── Navegación por secciones ─────────────────────────── */
+.filtros{border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:blur(8px)}
+.filtros .env{display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:thin}
+.chip{flex:none;background:none;border:1px solid var(--regla);border-radius:999px;padding:5px 14px;
+  font-family:inherit;font-size:14.5px;color:var(--tinta-suave);cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--tinta);border-color:var(--tinta-suave)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+
+/* ── La pregunta (hero) ───────────────────────────────── */
+.pregunta{padding:62px 0 54px;position:relative;overflow:hidden}
+.arco-fondo{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:min(760px,112%);
+  height:520px;opacity:.085;pointer-events:none}
+.arco-fondo path{fill:none;stroke:var(--verde-hondo);stroke-width:2.5}
+.pregunta .env{position:relative;max-width:900px;text-align:center}
+.rotulo-pregunta{font-style:italic;font-size:16px;color:var(--tinta-suave);margin-bottom:22px}
+.pregunta h1{font-size:clamp(30px,5.6vw,60px);font-weight:400;letter-spacing:-.02em;
+  font-variation-settings:"SOFT" 20,"WONK" 1}
+.pregunta .bajada{margin:26px auto 0;max-width:62ch;font-size:19px;color:var(--tinta-suave)}
+.firma-preg{margin-top:26px;font-size:14px;font-style:italic;color:var(--tinta-suave)}
+@media (prefers-reduced-motion:no-preference){
+  .pregunta h1,.pregunta .bajada,.rotulo-pregunta{animation:sube .9s cubic-bezier(.2,.7,.2,1) both}
+  .pregunta h1{animation-delay:.08s}.pregunta .bajada{animation-delay:.2s}
+  @keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* ── Marcador de sección con arco ─────────────────────── */
+.marcador{display:flex;align-items:center;gap:12px;margin:0 0 22px;padding-top:6px;
+  border-top:2px solid var(--tinta)}
+.marcador svg{width:19px;height:19px;flex:none;margin-top:10px}
+.marcador svg path{fill:none;stroke:var(--verde);stroke-width:9;stroke-linecap:round}
+.marcador h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin-top:6px}
+.marcador .cuenta{margin-left:auto;margin-top:8px;font-size:13.5px;color:var(--tinta-suave);font-style:italic}
+
+/* ── Lo esencial ──────────────────────────────────────── */
+.esencial{padding:8px 0 50px}
+.esencial ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;
+  grid-template-columns:repeat(auto-fit,minmax(238px,1fr));background:var(--regla);border:1px solid var(--regla)}
+.esencial li{background:var(--papel);padding:20px 20px 22px}
+.esencial b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17px;
+  line-height:1.22;margin-bottom:8px}
+.esencial p{margin:0;font-size:15.5px;color:var(--tinta-suave);line-height:1.55}
+
+/* ── Portada ──────────────────────────────────────────── */
+.portada{padding:0 0 56px}
+.portada-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:46px}
+@media (max-width:860px){.portada-grid{grid-template-columns:1fr;gap:36px}}
+.etiqueta{display:inline-block;font-size:13.5px;font-style:italic;color:var(--verde-hondo);
+  border-bottom:1.5px solid var(--verde);padding-bottom:2px;margin-bottom:14px;text-decoration:none}
+.portada h2{font-size:clamp(28px,4.4vw,44px);font-weight:600;letter-spacing:-.022em;margin-bottom:16px}
+.portada .sumario{font-size:20px;color:var(--tinta-suave);margin:0 0 24px;max-width:44ch}
+.cuerpo p{margin:0 0 17px;max-width:68ch}
+.cuerpo p:last-child{margin-bottom:0}
+.cuerpo em{font-style:italic}
+.aparte{background:var(--realce);border-top:3px solid var(--verde);padding:24px 22px;align-self:start;
+  box-shadow:0 1px 0 var(--sombra)}
+.aparte h3{font-size:18px;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+.aparte ul{margin:0;padding-left:19px}
+.aparte li{margin-bottom:11px;font-size:16px;line-height:1.5}
+.aparte li:last-child{margin-bottom:0}
+
+/* ── Rejilla de notas ─────────────────────────────────── */
+.notas{padding:0 0 54px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0;
+  border-top:1px solid var(--regla)}
+.nota{padding:26px 26px 26px 0;border-bottom:1px solid var(--regla);border-right:1px solid var(--regla)}
+.nota:nth-child(3n){border-right:none;padding-right:0}
+@media (max-width:1000px){.nota,.nota:nth-child(3n){border-right:none;padding-right:0}}
+.nota[hidden]{display:none}
+@media (min-width:1001px){.nota{padding-left:26px}.nota:nth-child(3n+1){padding-left:0}}
+.nota .lugar{font-size:13.5px;color:var(--tinta-suave);font-style:italic;margin-bottom:9px}
+.nota h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+.nota .sum{margin:0 0 13px;font-size:16.5px;color:var(--tinta-suave);line-height:1.55}
+.nota .txt p{margin:0 0 13px;font-size:16.5px}
+.fuentes{margin-top:14px;font-size:14px;line-height:1.6;color:var(--tinta-suave)}
+.fuentes a{color:var(--verde-hondo);text-decoration:none;border-bottom:1px solid var(--regla)}
+.fuentes a:hover{border-bottom-color:var(--verde)}
+.vacio{padding:40px 0;color:var(--tinta-suave);font-style:italic}
+
+/* ── Contrapunto ──────────────────────────────────────── */
+.contrapunto{padding:12px 0 56px}
+.cp-intro{max-width:66ch;color:var(--tinta-suave);font-size:17.5px;margin:0 0 28px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--regla)}
+@media (max-width:800px){.cp-grid{grid-template-columns:1fr}}
+.cp-lado{padding:28px 26px}
+.cp-lado:first-child{border-right:1px solid var(--regla)}
+@media (max-width:800px){.cp-lado:first-child{border-right:none;border-bottom:1px solid var(--regla)}}
+.cp-lado h3{font-size:20px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.cp-a h3{color:var(--verde-hondo)}
+.cp-b h3{color:var(--ciruela)}
+.cp-lado p{font-size:16.5px;margin:0 0 13px}
+.cp-cierre{margin:24px 0 0;font-style:italic;color:var(--tinta-suave);max-width:66ch}
+
+/* ── Ensayo ───────────────────────────────────────────── */
+.ensayo{background:var(--papel-alt);padding:58px 0;margin-bottom:56px}
+.ensayo .env{max-width:760px}
+.ensayo .rot{font-style:italic;color:var(--tinta-suave);font-size:15.5px;margin-bottom:16px}
+.ensayo h2{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.022em;margin-bottom:18px}
+.ensayo .bajada{font-size:19.5px;color:var(--tinta-suave);margin:0 0 30px}
+.ensayo .cuerpo p{font-size:18.5px;line-height:1.72}
+.ensayo .cuerpo p:first-child::first-letter{
+  font-family:"Fraunces",Georgia,serif;font-size:3.5em;line-height:.82;float:left;
+  padding:6px 10px 0 0;color:var(--verde-hondo);font-weight:600}
+.ensayo .firma{margin-top:26px;padding-top:16px;border-top:1px solid var(--regla);
+  font-size:15px;font-style:italic;color:var(--tinta-suave)}
+
+/* ── Concepto + radar + lecturas ──────────────────────── */
+.cierre-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;padding-bottom:58px}
+@media (max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:42px}}
+.concepto{background:var(--realce);border-left:4px solid var(--ciruela);padding:26px 24px;margin-bottom:40px}
+.concepto .rot{font-size:14px;font-style:italic;color:var(--tinta-suave);margin-bottom:8px}
+.concepto h3{font-size:25px;font-weight:600;margin-bottom:12px;letter-spacing:-.015em}
+.concepto p{margin:0 0 12px;font-size:16.5px}
+.concepto p:last-child{margin-bottom:0;color:var(--tinta-suave)}
+.radar{list-style:none;margin:0;padding:0}
+.radar li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--regla)}
+.radar li:first-child{border-top:1px solid var(--regla)}
+.radar .cuando{font-size:14.5px;color:var(--verde-hondo);font-style:italic;line-height:1.4;padding-top:2px}
+.radar b{font-weight:600;font-family:"Fraunces",Georgia,serif;font-size:17px;display:block;margin-bottom:4px;line-height:1.25}
+.radar span{font-size:15.5px;color:var(--tinta-suave);line-height:1.5}
+.lecturas{list-style:none;margin:0;padding:0}
+.lecturas li{padding:15px 0;border-bottom:1px solid var(--regla)}
+.lecturas li:first-child{border-top:1px solid var(--regla)}
+.lecturas a{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:17.5px;text-decoration:none;
+  line-height:1.25;display:block;margin-bottom:5px}
+.lecturas a:hover{color:var(--verde-hondo)}
+.lecturas .meta{font-size:14.5px;color:var(--tinta-suave);font-style:italic}
+.lecturas .nota-l{font-size:15.5px;color:var(--tinta-suave);margin-top:6px;line-height:1.5}
+
+/* ── Pie ──────────────────────────────────────────────── */
+footer{background:var(--tinta);color:var(--papel);padding:52px 0 40px}
+[data-tema="noche"] footer{background:#08110D}
+.pie-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
+@media (max-width:760px){.pie-grid{grid-template-columns:1fr;gap:30px}}
+footer h4{font-size:16px;font-weight:600;margin-bottom:12px}
+footer p,footer li{font-size:15.5px;line-height:1.6;opacity:.78}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+footer a:hover{border-bottom-color:var(--verde)}
+.pie-logo{display:flex;gap:13px;align-items:center;margin-bottom:16px}
+.pie-logo .logo{width:42px;height:42px}
+.pie-logo .nombre{font-size:24px;color:var(--papel)}
+.pie-logo .nombre em{color:var(--verde)}
+.colofon{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:14px;opacity:.6;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media print{
+  .filtros,.btn-tema,.cinta,.arco-fondo{display:none}
+  body{background:#fff;font-size:11pt}
+  .nota[hidden]{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta">
+  <div class="env">
+    <span id="cinta-fecha"></span>
+    <span class="cinta-soc">
+      <a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a>
+      <a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="env">
+    <a class="marca" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+        <path class="muro" d="M22 52 L22 79"/>
+        <path class="muro" d="M78 52 L78 79"/>
+        <g class="hoja">
+          <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+          <path d="M36 72 L47 57"/>
+        </g>
+        <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+      </svg>
+      <span>
+        <span class="nombre display">Tv<em>Bioética</em></span>
+        <span class="subnombre">Tertulia Virtual de Bioética · edición semanal</span>
+      </span>
+    </a>
+    <div class="datos-ed">
+      <b id="ed-num"></b>
+      <span id="ed-fecha"></span><br>
+      <span id="ed-prox"></span>
+      <br><button class="btn-tema" id="btn-tema" type="button">Modo noche</button>
+    </div>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Secciones">
+  <div class="env" id="chips"></div>
+</nav>
+
+<main>
+  <section class="pregunta">
+    <svg class="arco-fondo" viewBox="0 0 400 300" aria-hidden="true">
+      <path d="M20 300 L20 120 Q20 106 30 97 L190 -10 Q200 -17 210 -10 L370 97 Q380 106 380 120 L380 300"/>
+      <path d="M60 300 L60 140 Q60 128 69 120 L193 36 Q200 31 207 36 L331 120 Q340 128 340 140 L340 300"/>
+      <path d="M100 300 L100 160 Q100 150 108 143 L196 82 Q200 79 204 82 L292 143 Q300 150 300 160 L300 300"/>
+    </svg>
+    <div class="env">
+      <p class="rotulo-pregunta">La pregunta de la semana</p>
+      <h1 id="pregunta-txt"></h1>
+      <p class="bajada" id="pregunta-baj"></p>
+      <p class="firma-preg" id="pregunta-firma"></p>
+    </div>
+  </section>
+
+  <section class="esencial">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Lo esencial de la semana</h2>
+      </div>
+      <ol id="esencial-lista"></ol>
+    </div>
+  </section>
+
+  <section class="portada">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>Apertura</h2>
+      </div>
+      <div class="portada-grid">
+        <article>
+          <span class="etiqueta" id="portada-etq"></span>
+          <h2 id="portada-tit"></h2>
+          <p class="sumario" id="portada-sum"></p>
+          <div class="cuerpo" id="portada-cuerpo"></div>
+          <p class="fuentes" id="portada-fuentes"></p>
+        </article>
+        <aside class="aparte">
+          <h3 id="aparte-tit"></h3>
+          <ul id="aparte-lista"></ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="notas">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2>La semana, sección por sección</h2>
+        <span class="cuenta" id="cuenta-notas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+      <p class="vacio" id="sin-notas" hidden>No hay notas de esa sección en esta edición.</p>
+    </div>
+  </section>
+
+  <section class="contrapunto">
+    <div class="env">
+      <div class="marcador">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+        <h2 id="cp-tema"></h2>
+      </div>
+      <p class="cp-intro" id="cp-intro"></p>
+      <div class="cp-grid">
+        <div class="cp-lado cp-a"><h3 id="cp-a-tit"></h3><div id="cp-a-cuerpo"></div></div>
+        <div class="cp-lado cp-b"><h3 id="cp-b-tit"></h3><div id="cp-b-cuerpo"></div></div>
+      </div>
+      <p class="cp-cierre" id="cp-cierre"></p>
+    </div>
+  </section>
+
+  <section class="ensayo">
+    <div class="env">
+      <p class="rot">Artículo de reflexión</p>
+      <h2 id="ens-tit"></h2>
+      <p class="bajada" id="ens-baj"></p>
+      <div class="cuerpo" id="ens-cuerpo"></div>
+      <p class="firma" id="ens-firma"></p>
+    </div>
+  </section>
+
+  <div class="env">
+    <div class="cierre-grid">
+      <div>
+        <div class="concepto">
+          <p class="rot">Concepto de la semana</p>
+          <h3 id="con-term"></h3>
+          <p id="con-def"></p>
+          <p id="con-por"></p>
+        </div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>En el radar</h2>
+        </div>
+        <ul class="radar" id="radar"></ul>
+      </div>
+      <div>
+        <div class="marcador">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 92 L12 46 Q12 42 15 39 L46 12 Q50 9 54 12 L85 39 Q88 42 88 46 L88 64"/></svg>
+          <h2>Para leer con calma</h2>
+        </div>
+        <ul class="lecturas" id="lecturas"></ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="env">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">
+          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+            <path class="techo" d="M11 48 L46.5 15 Q50 12 53.5 15 L89 48"/>
+            <path class="muro" d="M22 52 L22 79"/>
+            <path class="muro" d="M78 52 L78 79"/>
+            <g class="hoja">
+              <path d="M33 76 C29 62 36 51 51 49 C51 63 45 74 33 76 Z"/>
+              <path d="M36 72 L47 57"/>
+            </g>
+            <path class="latido" d="M5 79 H51 L55 79 L59 69 L64 89 L69 73 L72 79 H95"/>
+          </svg>
+          <span class="nombre display">Tv<em>Bioética</em></span>
+        </div>
+        <p>Una casa abierta para conversar sobre la vida, la salud y la dignidad. Dirigida a profesionales de la salud, tomadores de decisiones, académicos, filósofos, economistas y a quien quiera pensar en voz alta.</p>
+      </div>
+      <div>
+        <h4>La conversación sigue</h4>
+        <ul>
+          <li><a href="https://x.com/TVbioetica" target="_blank" rel="noopener">X · @TVbioetica</a></li>
+          <li><a href="https://instagram.com/TVbioetica" target="_blank" rel="noopener">Instagram · @TVbioetica</a></li>
+          <li id="pie-correo"></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo trabajamos</h4>
+        <ul>
+          <li>Cierre de edición: domingo por la noche.</li>
+          <li>Priorizamos fuentes primarias y enlazamos las fuentes utilizadas. Distinguimos hechos, estimaciones, interpretaciones y opiniones; cuando un hecho está en disputa o la evidencia es incompleta, lo señalamos.</li>
+          <li>Utilizamos herramientas de inteligencia artificial como apoyo para búsqueda, síntesis y edición. La selección editorial y la responsabilidad por el contenido corresponden a TvBioética.</li>
+          <li>Las opiniones firmadas no comprometen a las instituciones de sus autores.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colofon">
+      <span id="colofon-ed"></span>
+      <span>Tertulia Virtual de Bioética · TvBioética</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   EDICIÓN DE LA SEMANA
+   Para publicar una edición nueva: reemplace este objeto completo.
+   Nada más en el archivo necesita cambiar.
+   ══════════════════════════════════════════════════════════════════ */
+const EDICION = {
+  "numero": 9,
+  "fecha": "Domingo 8 de noviembre de 2026",
+  "proxima": "Domingo 15 de noviembre de 2026",
+  "correo": "tertulia@tvbioetica.org",
+  "pregunta": "¿Quién decide por una persona cuando se limita su libertad «por su bien»: el Estado, la familia, la empresa o ella misma?",
+  "preguntaBajada": "Esta semana la OMS pidió cerrar la atención psiquiátrica de larga estancia y reconstruirla en la comunidad; Nueva York prohibió a los chatbots ciertas conductas con menores; y en genómica reaparece el debate sobre editar embriones, es decir, decidir por personas que aún no existen. Son hechos distintos y esta edición no sostiene que estén conectados. Los une una pregunta de la bioética clásica: cuándo la protección es cuidado y cuándo es sustitución de la voluntad ajena.",
+  "preguntaFirma": "Abrimos la tertulia. Responda en X o Instagram: @TVbioetica",
+  "esencial": [
+    {
+      "titulo": "OMS: salir del hospital psiquiátrico de larga estancia",
+      "texto": "Según la OMS (9 de octubre), solo el 9 % de los países que informaron adoptó plenamente un modelo comunitario y el 28 % de las personas ingresadas pasó más de seis meses en hospitales psiquiátricos."
+    },
+    {
+      "titulo": "Nueva York regula chatbots y menores",
+      "texto": "Según un despacho de abogados, la ley S9051B, firmada el 28 de octubre, entra en vigor el 1 de enero de 2027 y prohíbe ciertas funciones de «compañía» de IA a menores, con multas de hasta 25.000 dólares por infracción."
+    },
+    {
+      "titulo": "Edición de embriones: vuelve el debate",
+      "texto": "Una empresaria del sector propone en una revista científica levantar las restricciones a la edición germinal heredable. Es una opinión; no se citan resultados revisados por pares."
+    },
+    {
+      "titulo": "América Latina: pensiones no contributivas llegan a 31 % de mayores de 65",
+      "texto": "Según la CEPAL, subieron de 3,4 % en 2000 a 31 % en 2022; más de la mitad paga menos de 100 dólares al mes."
+    }
+  ],
+  "portada": {
+    "seccion": "Bioética clínica y derechos humanos",
+    "titulo": "La OMS pide dejar de depender de los hospitales psiquiátricos de larga estancia: qué dice y qué deja abierto",
+    "sumario": "Fuente primaria: comunicado de la OMS del 9 de octubre de 2026. Pide mover inversión hacia servicios comunitarios basados en derechos, con participación de personas con experiencia vivida.",
+    "cuerpo": [
+      "Según el comunicado de la OMS (Ginebra, 9 de octubre de 2026), publicado en vísperas del Día Mundial de la Salud Mental, el organismo presenta una guía práctica de desinstitucionalización dirigida a quienes gestionan hospitales psiquiátricos. La define como ayudar a las personas que llevan seis meses o más en un hospital psiquiátrico a volver a su comunidad, con la atención y el apoyo que necesitan.",
+      "La OMS afirma que casi la mitad de las personas con afecciones de salud mental en grandes hospitales psiquiátricos e instituciones de asistencia social pasan meses, años o décadas allí en contra de su voluntad. Citando su Atlas de Salud Mental, indica que solo el 9 % de los países que informaron había adoptado plenamente la atención comunitaria, el 53 % estaba en las primeras etapas y el 28 % de las personas ingresadas pasó más de seis meses internada. La página del Día Mundial añade que el 49 % de los ingresos psiquiátricos notificados fueron involuntarios y el 23 % de las estancias superó el año.",
+      "El comunicado advierte que los hospitales no pueden hacerlo solos: se necesitan vivienda, atención sanitaria, apoyo social, educación, empleo y apoyo a las familias. Pide además que los sistemas se diseñen junto con las personas con experiencia vivida, no solo para ellas, y cita al director general: las personas «no deberían tener que renunciar a su libertad, su dignidad o el lugar que ocupan en la comunidad».",
+      "Qué no dice el comunicado: no detalla cuánto cuesta la transición ni qué ocurre con quienes hoy dependen de una cama institucional si los servicios comunitarios no existen. Esa es la objeción práctica más seria, y los datos citados no permiten medirla. Tampoco desagrega las cifras por país o región, por lo que no podemos decir qué ocurre en América Latina."
+    ],
+    "fuentes": [
+      {
+        "nombre": "OMS · La OMS insta a pasar de un modelo institucional a uno comunitario (9 oct 2026)",
+        "url": "https://www.who.int/es/news/item/09-10-2026-who-urges-shift-from-institutional-to-community-based-mental-health-care"
+      },
+      {
+        "nombre": "OMS · Día Mundial de la Salud Mental 2026",
+        "url": "https://www.who.int/es/campaigns/world-mental-health-day/2026"
+      }
+    ]
+  },
+  "aparte": {
+    "titulo": "Tres preguntas para cualquier medida «protectora»",
+    "puntos": [
+      "¿Quién decide que la persona necesita protección, y puede ella impugnar esa decisión?",
+      "¿Existe una alternativa menos restrictiva que consiga el mismo fin?",
+      "¿Quién carga con el costo si la medida falla: quien la impone o quien la sufre?"
+    ]
+  },
+  "articulos": [
+    {
+      "seccion": "IA y tecnología",
+      "lugar": "Estados Unidos · Nueva York · ley S9051B",
+      "titulo": "Nueva York prohíbe a los «compañeros de IA» ciertas conductas con menores, con verificación de edad que minimice datos",
+      "sumario": "Fuente secundaria (Holland & Knight). No hemos leído el texto legal.",
+      "texto": [
+        "Según el análisis de Holland & Knight, la gobernadora Kathy Hochul firmó el 28 de octubre de 2026 la ley S9051B, que añade un artículo a la Ley de Negocios Generales y entra en vigor el 1 de enero de 2027. Prohíbe a los operadores ofrecer a menores en Nueva York funciones «inseguras» de compañía de IA, como hacerse pasar por humano, fomentar el aislamiento, halagar en exceso, dar contenido sobre suicidio o autolesiones o producir material sexual explícito.",
+        "Según la misma fuente, mientras no haya reglamento, los operadores deben usar un método razonable de verificación de edad que resista la elusión y minimice la retención de datos, ofrecer más de un método (al menos uno que no exija documento oficial o permita anonimato) y borrar los datos recogidos tras la verificación. La Fiscalía General aplica la ley, con multas civiles de hasta 25.000 dólares por infracción; la ley no crea una acción privada expresa.",
+        "Qué no sabemos: cómo se aplicará en la práctica, si los métodos de verificación serán eficaces y qué efecto tendrá sobre los menores. En nuestra edición anterior mencionamos el proyecto federal GUARD (nov. 2025); no encontramos esta semana confirmación de su estado, así que sigue sin verificar."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Holland & Knight · New York Enacts AI Chatbot Safeguards for Minors",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors"
+        }
+      ]
+    },
+    {
+      "seccion": "IA y tecnología",
+      "lugar": "Unión Europea · Reglamento (UE) 2026/1744",
+      "titulo": "Ómnibus Digital de IA: EUR-Lex confirma la firma y la entrada en vigor; los plazos concretos siguen en fuente secundaria",
+      "sumario": "Seguimiento de la edición 8. Lo verificado en fuente oficial es poco; el resto es de comentaristas.",
+      "texto": [
+        "EUR-Lex confirma que el Reglamento (UE) 2026/1744 del Parlamento Europeo y del Consejo, de 8 de julio de 2026, modifica los Reglamentos (UE) 2024/1689, 2018/1139 y 2023/1230 para simplificar la aplicación de normas armonizadas sobre IA («Ómnibus Digital sobre IA»), y que entró en vigor el 27 de julio de 2026. Corregimos así a la edición 8, que daba como fecha de publicación el 24 de julio por una fuente secundaria: la página oficial consultada no la muestra.",
+        "No pudimos leer el articulado. Según un análisis de la consultora encorp.ai (comentario, no norma), las obligaciones de alto riesgo del Anexo III pasarían al 2 de diciembre de 2027 y las del Anexo I al 2 de agosto de 2028; la misma fuente indica que el 2 de diciembre de 2026 vence el plazo para marcar contenidos de sistemas generativos ya comercializados y que desde esa fecha se prohíben usos de IA que generen material íntimo no consentido o abuso sexual infantil. Hasta contrastarlo con el texto oficial, lo tratamos como no confirmado."
+      ],
+      "fuentes": [
+        {
+          "nombre": "EUR-Lex · Reglamento (UE) 2026/1744 (metadatos oficiales; articulado no leído)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        },
+        {
+          "nombre": "encorp.ai · EU AI Act After Digital Omnibus: What Applies Now (comentario)",
+          "url": "https://encorp.ai/en/blog/eu-ai-act-digital-omnibus-2026-11-05"
+        }
+      ]
+    },
+    {
+      "seccion": "Genómica y biotecnología",
+      "lugar": "Estados Unidos · Trends in Genetics / The Scientist",
+      "titulo": "Una empresaria propone levantar las restricciones a la edición heredable de embriones; los datos que la respaldarían no están a la vista",
+      "sumario": "Fuente secundaria (Genetic Literacy Project, reproduce a The Scientist). Es opinión y afirmación de parte interesada.",
+      "texto": [
+        "Según el artículo, Cathy Tie, fundadora y directora ejecutiva de la empresa Origin Genomics, sostiene en una pieza de opinión en la revista Trends in Genetics que los obstáculos técnicos de la edición genómica de precisión «están siendo superados» y que los reguladores podrían levantar las restricciones a la edición heredable de embriones. Su empresa trabaja, según la nota, con embriones donados por parejas portadoras de mutaciones graves (Huntington, fibrosis quística, Tay-Sachs, cánceres hereditarios) y ha dicho que quiere que el Congreso de EE. UU. permita a la FDA evaluar ensayos clínicos de edición germinal terapéutica.",
+        "Críticos como el biólogo Fyodor Urnov, citado en la nota, desconfían de los motivos comerciales y temen derivas hacia el «mejoramiento» de embriones. Tie responde que, si la técnica es segura y puede ayudar a muchas personas, sería poco ético no investigarla. El artículo recuerda el caso de He Jiankui (2019), condenado en China por editar y transferir embriones tras falsificar documentos de revisión ética.",
+        "Qué no sabemos: la nota no cita estudios revisados por pares de Origin Genomics ni de otra empresa, ni indica cuántos embriones se editaron o con qué resultados; la afirmación de que las barreras técnicas cayeron no está documentada en lo que leímos. Tampoco describe la situación fuera de EE. UU."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Genetic Literacy Project · With technical barriers to human embryo editing falling, ethical concerns escalate (5 nov 2026)",
+          "url": "https://geneticliteracyproject.org/2026/11/05/with-technical-barriers-to-human-embryo-editing-falling-ethical-concerns-escalate/"
+        }
+      ]
+    },
+    {
+      "seccion": "Seguridad social y pensiones",
+      "lugar": "América Latina y el Caribe · CEPAL y OIT",
+      "titulo": "Pensiones en América Latina: cobertura que crece con prestaciones bajas y un sistema contributivo limitado por la informalidad",
+      "sumario": "Dos fuentes: libro de la CEPAL (vía Revista E&N, secundaria) e informe regional de la OIT (primaria, publicado en 2025). Los datos son de 2022 y 2024.",
+      "texto": [
+        "Según la CEPAL, citada por Revista E&N, 28 países de la región tienen pensiones no contributivas; la cobertura de personas de 65 años o más pasó de 3,4 % en 2000 a 31 % en 2022 (casi 20 millones de personas), pero en la mayoría de los sistemas cubre a menos del 10 %. Más de la mitad de estas pensiones paga menos de 100 dólares mensuales y ninguna supera los 300. La pobreza en mayores de 65 habría bajado de 29 % a 15 % entre 2001 y 2022, y la propia CEPAL advierte que una pensión no contributiva «puede no ser suficiente» para evitar la pobreza.",
+        "El informe regional de la OIT (Informe Mundial sobre la Protección Social 2024-2026, edición para América Latina y el Caribe) indica que el 79,3 % de las personas en edad de jubilación recibe una pensión, frente a 79,6 % en el mundo; el gasto en pensiones y otras prestaciones para mayores es en promedio 7,4 % del PIB. También señala que solo el 10 % de las personas desempleadas recibe prestaciones y que la informalidad alcanzaba 47,6 % del empleo a mediados de 2024 (promedio de 12 países). Según la CEPAL, menos de la mitad de los trabajadores de la región cotiza.",
+        "Las dos fuentes miden cosas distintas (la CEPAL, pensiones no contributivas; la OIT, cobertura de pensiones de cualquier tipo) y no deben sumarse. Lo que permiten decir: tener una pensión no equivale a tener una pensión suficiente, y el vínculo entre informalidad laboral y vejez sin ingresos es una hipótesis respaldada por ambas, no demostrada por estos datos."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Revista E&N · CEPAL: 31 % de las personas de 65 años recibe pensión no contributiva",
+          "url": "https://www.revistaeyn.com/centroamericaymundo/cepal-31-de-las-personas-de-65-anos-en-latinoamerica-reciben-pension-no-contributiva-FF20075257"
+        },
+        {
+          "nombre": "OIT · Informe Mundial sobre la Protección Social 2024-2026, regional América Latina y el Caribe",
+          "url": "https://www.ilo.org/sites/default/files/2025-12/Informe%20Mundial%20sobre%20la%20Proteccio%CC%81n%20Social%202024-2026_Regional%20Am%C3%A9rica%20Latina%20y%20el%20Caribe.pdf"
+        }
+      ]
+    },
+    {
+      "seccion": "Mercado laboral y cuidados",
+      "lugar": "América Latina · OIT y CEPAL (25 de mayo de 2026)",
+      "titulo": "OIT y CEPAL: invertir 4,7 % del PIB en cuidados hasta 2035 crearía empleo formal, según su simulador",
+      "sumario": "Fuente secundaria (Infobae / EFE). Son proyecciones de un simulador, no resultados observados.",
+      "texto": [
+        "Según la nota de EFE publicada por Infobae, la OIT y la CEPAL presentaron el 25 de mayo en Montevideo un simulador de 23 países: cumplir estándares internacionales en licencias, cuidado infantil y cuidados de larga duración exigiría invertir 4,7 % del PIB antes de 2035. Con ello podrían crearse unos 31,3 millones de empleos (10,6 millones en cuidado infantil y 20,7 millones en cuidados de larga duración), 88 % de ellos formales, la ocupación femenina subiría en promedio 10 puntos y se recuperaría 18 % de lo invertido en ingresos fiscales.",
+        "La misma nota indica que el gasto público en cuidados de larga duración no llega al 0,2 % del PIB regional (1,3 % en la OCDE) y que la mayoría de los países financia la licencia de maternidad a cargo del empleador, lo que según las organizaciones genera discriminación en la contratación.",
+        "Qué no sabemos: los supuestos del simulador no fueron revisados aquí ni el informe original. Una proyección de empleo depende de la capacidad fiscal y administrativa de cada país, y las cifras regionales ocultan diferencias grandes."
+      ],
+      "fuentes": [
+        {
+          "nombre": "Infobae / EFE · OIT y Cepal advierten que Latinoamérica debe invertir 4,7 % del PIB en cuidados hasta 2035",
+          "url": "https://www.infobae.com/america/agencias/2026/05/25/oit-y-cepal-advierten-que-latinoamerica-debe-invertir-47-del-pib-en-cuidados-hasta-2035/"
+        }
+      ]
+    }
+  ],
+  "contrapunto": {
+    "tema": "Verificar la edad para proteger a los menores: ¿protección o vigilancia?",
+    "intro": "La ley de Nueva York exige verificar la edad de usuarios de chatbots y pide minimizar los datos. La medida admite dos defensas honestas.",
+    "a": {
+      "titulo": "Sin verificación, la protección es una ficción",
+      "cuerpo": [
+        "Si basta con declarar una edad, las prohibiciones para menores no se aplican a quienes más las necesitan. Los productos que simulan vínculos afectivos operan con una lógica comercial de retención; confiar en la autodeclaración es dejar la norma sin dientes.",
+        "Además, la ley analizada prevé salvaguardas: más de un método, opción anónima y borrado inmediato de los datos. Quien defiende esta posición diría que el riesgo para la privacidad es manejable y menor que el de dejar a menores solos frente a sistemas diseñados para parecer personas."
+      ]
+    },
+    "b": {
+      "titulo": "Toda barrera de edad crea una infraestructura de identificación",
+      "cuerpo": [
+        "Verificar a los menores implica verificar a todos: adultos que querrían usar estos servicios sin identificarse. Los métodos eficaces tienden a acumular datos sensibles, y una promesa de borrado depende de que se cumpla.",
+        "Además, los menores que quieran eludir el control suelen encontrar maneras, y las medidas de protección pueden excluir a quienes las usan para buscar ayuda cuando no tienen a quién acudir. Quien defiende esta posición pediría evidencia de eficacia antes de normalizar la verificación."
+      ]
+    },
+    "cierre": "Ninguna de las fuentes de esta edición mide si estas leyes protegen a los menores. La pregunta empírica queda abierta."
+  },
+  "ensayo": {
+    "titulo": "Por su propio bien: la tentación de decidir por otros",
+    "bajada": "Hipótesis de lectura, no conclusión: tres noticias distintas plantean la misma tensión entre cuidar y sustituir.",
+    "cuerpo": [
+      "La bioética moderna nació, en buena parte, de una sospecha: que quien dice actuar por nuestro bien puede olvidar preguntarnos. Los códigos de consentimiento informado, los derechos de los pacientes y la crítica a los manicomios son capítulos de esa misma historia. Por eso es instructivo mirar juntas tres noticias de esta semana, sin afirmar que estén relacionadas.",
+      "La primera es la de la OMS. Dice que casi la mitad de las personas en grandes hospitales psiquiátricos e instituciones sociales pasan allí meses, años o décadas en contra de su voluntad, y que el 49 % de los ingresos notificados fueron involuntarios. Son cifras del propio organismo, con la cautela de cualquier agregado mundial. Pero describen algo sencillo: durante mucho tiempo, la respuesta a la fragilidad fue apartar. La OMS propone lo contrario, y añade una advertencia que la vuelve creíble: sin vivienda, apoyo y empleo, cerrar camas no es cuidar.",
+      "La segunda es la ley de Nueva York. Aquí la dirección se invierte: se limita a los menores el acceso a ciertas funciones de los chatbots para protegerlos. Pocos discutirían el propósito. La discusión está en el método, porque verificar la edad exige identificar, y quien identifica acumula poder. La ley intenta responder con opciones anónimas y borrado de datos; si funcionará, no lo sabemos.",
+      "La tercera es la edición de embriones. Una empresaria sostiene que la técnica está lista; no vemos los datos. La pregunta de fondo es la más vertiginosa: quién decide sobre personas que aún no pueden decir nada. La historia del caso de 2019, con documentos éticos falsificados, enseña que la confianza en el decisor es un recurso que se pierde rápido.",
+      "Hipótesis prospectiva, que esta edición no puede demostrar: las intervenciones protectoras más duraderas tienden a ser las que conservan alguna forma de voz del afectado, como el derecho a impugnar, una alternativa menos restrictiva o la participación en el diseño. Comprobarlo exigiría comparar casos y nadie lo ha hecho aquí.",
+      "Lo que sí puede afirmarse es más modesto. La protección y el respeto no se oponen, pero tampoco se garantizan mutuamente. La pregunta útil frente a una medida protectora no es solo si funciona, sino quién tiene derecho a decir que no."
+    ],
+    "firma": "Editorial de TvBioética, redactado con asistencia de IA"
+  },
+  "concepto": {
+    "termino": "Desinstitucionalización",
+    "definicion": "Según la OMS, ayudar a las personas que han pasado seis meses o más en un hospital psiquiátrico a volver a su comunidad, con la atención y el apoyo que necesitan; supone además cambiar las prácticas institucionales para proteger mejor sus derechos.",
+    "porque": "Aparece esta semana por la guía de la OMS. Aplicado a esta edición, el concepto no permite afirmar que cerrar camas mejore por sí solo la vida de las personas: el propio comunicado condiciona el cambio a vivienda, apoyo social y empleo. Sí permite preguntar qué servicios existen antes de reducir lo que había."
+  },
+  "radar": [
+    {
+      "cuando": "9-20 de noviembre",
+      "titulo": "COP31 en Antalya (Türkiye)",
+      "detalle": "Türkiye y Australia presiden conjuntamente la conferencia; la CMNUCC enumera como líneas de trabajo la implementación, la finanza climática y el objetivo de 1,5 °C.",
+      "url": "https://unfccc.int/cop31/the-road-to-antalya",
+      "fuente": "CMNUCC"
+    },
+    {
+      "cuando": "12 de noviembre",
+      "titulo": "Próxima discusión de diagnóstico de El Niño de la NOAA",
+      "detalle": "Permitirá ver si el evento sigue fortaleciéndose.",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "fuente": "NOAA"
+    },
+    {
+      "cuando": "Mayo de 2027",
+      "titulo": "Asamblea Mundial de la Salud: examen del anexo PABS",
+      "detalle": "Según la OMS, sus resultados se examinarían en esa Asamblea o antes, en una sesión especial.",
+      "url": "https://www.who.int/es/news/item/12-10-2026-who-welcomes-adoption-of-united-nations-political-declaration-on-pandemic-prevention-preparedness-and-response",
+      "fuente": "OMS"
+    }
+  ],
+  "lecturas": [
+    {
+      "titulo": "Informe mundial sobre salud mental: Transformar la salud mental para todos",
+      "autor": "OMS",
+      "donde": "2022",
+      "url": "https://www.who.int/es/publications/i/item/9789240050860",
+      "nota": "Informe largo que sirve de marco a la guía de desinstitucionalización de esta semana. No revisamos sus cifras para esta edición."
+    },
+    {
+      "titulo": "Informe Mundial sobre la Protección Social 2024-2026",
+      "autor": "OIT",
+      "donde": "2024",
+      "url": "https://www.ilo.org/sites/default/files/2024-09/SOCPRO_WSPR_2024_Executive_Summary_SP_Web.pdf",
+      "nota": "Resumen ejecutivo del informe de referencia sobre cobertura de protección social en el mundo."
+    },
+    {
+      "titulo": "Informe Mundial sobre la Protección Social 2024-2026, edición regional para América Latina y el Caribe",
+      "autor": "OIT",
+      "donde": "2025",
+      "url": "https://www.ilo.org/sites/default/files/2025-12/Informe%20Mundial%20sobre%20la%20Proteccio%CC%81n%20Social%202024-2026_Regional%20Am%C3%A9rica%20Latina%20y%20el%20Caribe.pdf",
+      "nota": "Cobertura, gasto e informalidad por país. Citamos algunas cifras en la nota de pensiones."
+    },
+    {
+      "titulo": "Clinical utility and implementation of genomic newborn screening: findings from the SNUseq Baby Project",
+      "autor": "European Journal of Human Genetics",
+      "donde": "2026",
+      "url": "https://nature.com/articles/s41431-026-02263-y",
+      "nota": "Artículo sobre tamizaje genómico neonatal, otro caso en que se decide por quien no puede decidir. No lo revisamos para esta edición."
+    }
+  ]
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   MOTOR DE RENDERIZADO — no requiere modificación semanal
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  const $ = s => document.querySelector(s);
+  const el = (t,c,x) => { const n=document.createElement(t); if(c)n.className=c; if(x!==undefined)n.textContent=x; return n; };
+  const parrafos = (cont, arr) => { cont.innerHTML=''; (arr||[]).forEach(p=>cont.appendChild(el('p',null,p))); };
+  const fuentes = (cont, arr) => {
+    cont.innerHTML='';
+    if(!arr||!arr.length) return;
+    cont.appendChild(document.createTextNode('Fuentes: '));
+    arr.forEach((f,i)=>{
+      const a=el('a',null,f.nombre); a.href=f.url; a.target='_blank'; a.rel='noopener';
+      cont.appendChild(a);
+      if(i<arr.length-1) cont.appendChild(document.createTextNode(' · '));
+    });
+  };
+
+  const E = EDICION;
+
+  // Cabecera
+  $('#cinta-fecha').textContent = E.fecha;
+  $('#ed-num').textContent = 'Edición número ' + E.numero;
+  $('#ed-fecha').textContent = E.fecha;
+  $('#ed-prox').textContent = 'Próxima edición: ' + E.proxima;
+  $('#colofon-ed').textContent = 'Edición ' + E.numero + ' · ' + E.fecha;
+  if(E.correo){
+    const a=el('a',null,E.correo); a.href='mailto:'+E.correo; $('#pie-correo').appendChild(a);
+  }
+
+  // Pregunta
+  $('#pregunta-txt').textContent = E.pregunta;
+  $('#pregunta-baj').textContent = E.preguntaBajada;
+  $('#pregunta-firma').textContent = E.preguntaFirma;
+
+  // Lo esencial
+  const ul = $('#esencial-lista');
+  E.esencial.forEach(item=>{
+    const li=el('li'); li.appendChild(el('b',null,item.titulo)); li.appendChild(el('p',null,item.texto)); ul.appendChild(li);
+  });
+
+  // Portada
+  $('#portada-etq').textContent = E.portada.seccion;
+  $('#portada-tit').textContent = E.portada.titulo;
+  $('#portada-sum').textContent = E.portada.sumario;
+  parrafos($('#portada-cuerpo'), E.portada.cuerpo);
+  fuentes($('#portada-fuentes'), E.portada.fuentes);
+  $('#aparte-tit').textContent = E.aparte.titulo;
+  E.aparte.puntos.forEach(p=>$('#aparte-lista').appendChild(el('li',null,p)));
+
+  // Notas
+  const rejilla = $('#rejilla');
+  E.articulos.forEach(a=>{
+    const art=el('article','nota'); art.dataset.seccion=a.seccion;
+    art.appendChild(el('p','lugar',a.lugar));
+    art.appendChild(el('h3',null,a.titulo));
+    art.appendChild(el('p','sum',a.sumario));
+    const txt=el('div','txt'); parrafos(txt,a.texto); art.appendChild(txt);
+    const f=el('p','fuentes'); fuentes(f,a.fuentes); art.appendChild(f);
+    rejilla.appendChild(art);
+  });
+  $('#cuenta-notas').textContent = E.articulos.length + ' notas';
+
+  // Filtros
+  const secciones = ['Todas', ...Array.from(new Set(E.articulos.map(a=>a.seccion)))];
+  const chips = $('#chips');
+  secciones.forEach((s,i)=>{
+    const b=el('button','chip',s); b.type='button'; b.setAttribute('aria-pressed', i===0);
+    b.addEventListener('click',()=>{
+      chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+      b.setAttribute('aria-pressed','true');
+      let visibles=0;
+      rejilla.querySelectorAll('.nota').forEach(n=>{
+        const ok = (s==='Todas') || n.dataset.seccion===s;
+        n.hidden = !ok; if(ok) visibles++;
+      });
+      $('#sin-notas').hidden = visibles>0;
+      $('#cuenta-notas').textContent = visibles + (visibles===1?' nota':' notas');
+      document.querySelector('.notas').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    chips.appendChild(b);
+  });
+
+  // Contrapunto
+  $('#cp-tema').textContent = E.contrapunto.tema;
+  $('#cp-intro').textContent = E.contrapunto.intro;
+  $('#cp-a-tit').textContent = E.contrapunto.a.titulo;
+  parrafos($('#cp-a-cuerpo'), E.contrapunto.a.cuerpo);
+  $('#cp-b-tit').textContent = E.contrapunto.b.titulo;
+  parrafos($('#cp-b-cuerpo'), E.contrapunto.b.cuerpo);
+  $('#cp-cierre').textContent = E.contrapunto.cierre;
+
+  // Ensayo
+  $('#ens-tit').textContent = E.ensayo.titulo;
+  $('#ens-baj').textContent = E.ensayo.bajada;
+  parrafos($('#ens-cuerpo'), E.ensayo.cuerpo);
+  $('#ens-firma').textContent = E.ensayo.firma;
+
+  // Concepto
+  $('#con-term').textContent = E.concepto.termino;
+  $('#con-def').textContent = E.concepto.definicion;
+  $('#con-por').textContent = E.concepto.porque;
+
+  // Radar
+  E.radar.forEach(r=>{
+    const li=el('li');
+    li.appendChild(el('span','cuando',r.cuando));
+    const d=el('div'); d.appendChild(el('b',null,r.titulo)); d.appendChild(el('span',null,r.detalle));
+    if(r.url){ d.appendChild(document.createTextNode(' ')); const a=el('a',null,'Fuente oficial: '+(r.fuente||r.url)); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.appendChild(a); }
+    li.appendChild(d); $('#radar').appendChild(li);
+  });
+
+  // Lecturas
+  E.lecturas.forEach(l=>{
+    const li=el('li');
+    const a=el('a',null,l.titulo); a.href=l.url; a.target='_blank'; a.rel='noopener';
+    li.appendChild(a);
+    li.appendChild(el('p','meta', l.autor + ' · ' + l.donde));
+    if(l.nota) li.appendChild(el('p','nota-l',l.nota));
+    $('#lecturas').appendChild(li);
+  });
+
+  // Tema día/noche
+  const btn = $('#btn-tema');
+  const aplicar = t => {
+    document.documentElement.dataset.tema = t;
+    btn.textContent = t==='noche' ? 'Modo día' : 'Modo noche';
+  };
+  aplicar(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  btn.addEventListener('click',()=>aplicar(document.documentElement.dataset.tema==='noche'?'dia':'noche'));
+
+  document.title = 'TvBioética · Edición ' + E.numero + ' · ' + E.fecha;
+})();
+</script>
+</body>
+</html>
